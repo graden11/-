@@ -32,7 +32,7 @@
 | 位置 | 示例路径 | 用途 |
 | --- | --- | --- |
 | 宿主机 | `/models/MiniMax-H3` | 模型来源，只读挂载 |
-| 宿主机 | `/root/guojiangwei/experiments/h3-prob-data` | 日志与结果，创建容器前可改 |
+| 宿主机 | `/data/h3-prob` | 日志与结果，创建容器前可改 |
 | 容器内 | `/models/MiniMax-H3/FL2VA` | 服务和请求客户端使用的模型路径 |
 | 容器内 | `/experiment-data` | 对应上面的宿主日志目录 |
 | 容器内 | `/opt/h3-prob` | 本仓库、框架源码及兼容代码 |
@@ -51,7 +51,7 @@
 ```bash
 export H3_CONTAINER_NAME=h3-prob-clean
 export H3_MODEL_HOST_DIR=/models/MiniMax-H3
-export H3_EXPERIMENT_HOST_DIR=/root/guojiangwei/experiments/h3-prob-data
+export H3_EXPERIMENT_HOST_DIR=/data/h3-prob
 mkdir -p "$H3_EXPERIMENT_HOST_DIR"
 ```
 
