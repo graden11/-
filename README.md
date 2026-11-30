@@ -70,16 +70,16 @@ cat /usr/local/Ascend/driver/version.info
 下文均为容器内bash。按原路径安装，避免改变原env.sh和启动链的路径约定；目标目录必须尚不存在。逐段执行，任何一步失败先停止、保存输出，不要跳过错误或静默改版本。
 
 ```bash
-mkdir -p /workspace/codex
+mkdir -p /workspace
 git clone --depth 1 --branch main --single-branch \
-  https://github.com/graden11/-.git /workspace/codex/h3-prob
-cd /workspace/codex/h3-prob
+  https://github.com/graden11/-.git /workspace/h3-prob
+cd /workspace/h3-prob
 sha256sum -c SHA256SUMS
 
 source /usr/local/Ascend/ascend-toolkit/set_env.sh
 source /usr/local/Ascend/nnal/atb/set_env.sh
-/usr/local/python3.12.13/bin/python3 -m venv /workspace/codex/.venv-h3-prob
-source /workspace/codex/.venv-h3-prob/bin/activate
+/usr/local/python3.12.13/bin/python3 -m venv /workspace/.venv-h3-prob
+source /workspace/.venv-h3-prob/bin/activate
 python -m pip install --index-url https://mirrors.huaweicloud.com/repository/pypi/simple pip==26.3
 python -m pip install --no-deps \
   --index-url https://mirrors.huaweicloud.com/repository/pypi/simple \
@@ -88,7 +88,9 @@ python -m pip install --no-deps \
 
 锁文件是历史venv完整快照，包含通用依赖与诊断工具，不是最小依赖集合。`--no-deps`用于按快照重建而非重新求解，不能视为依赖天然完整。需要可访问对应版本的ARM64 wheel源。CANN的te/hccl/ge等由source脚本提供，不从过期的安装临时selfgz路径pip安装。torch metadata2.10.0与runtime后缀+cpu的差异不代表没有NPU扩展。
 
-仓库默认分支 `main` 仅保存补丁和安装说明。也可从Release下载精简补丁包；解压到 `/workspace/codex/h3-prob` 后按相同步骤操作。旧源码归档、视频和原始日志不作为当前Release附件提供；本地实验归档保留。不重写已有Git历史。
+仓库默认分支 `main` 仅保存补丁和安装说明。也可从Release下载精简补丁包；解压到 `/workspace/h3-prob` 后按相同步骤操作。旧源码归档、视频和原始日志不作为当前Release附件提供；本地实验归档保留。不重写已有Git历史。
+
+项目路径为 `/workspace/h3-prob`，独立venv为 `/workspace/.venv-h3-prob`。本次路径调整适用于新安装；已有venv及editable安装不要直接移动目录，应在新路径重新建立环境并安装三项框架。旧容器不需要随仓库更新迁移。
 
 ## 4. 从上游安装固定源码，应用补丁
 
@@ -148,7 +150,7 @@ AdaLN结果缓存不等于权重卸载。本次未启用AdaLN独立权重CPU卸�
 终端A（八卡和18089端口需空闲），`/experiment-data`应已绑定到宿主实验工作目录：
 
 ```bash
-cd /workspace/codex/h3-prob
+cd /workspace/h3-prob
 source env.sh
 export MODEL_DIR=/models/MiniMax-H3/FL2VA
 export ARTIFACT_ROOT=/experiment-data/experiments/h3-patch-validation
@@ -160,7 +162,7 @@ bash optimizations-768p/start-recorded-single.sh > "$ARTIFACT_ROOT/run-smoke-001
 终端B，等待health成功再提交：
 
 ```bash
-cd /workspace/codex/h3-prob
+cd /workspace/h3-prob
 source env.sh
 export ARTIFACT_ROOT=/experiment-data/experiments/h3-patch-validation
 curl --fail http://127.0.0.1:18089/health
