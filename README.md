@@ -1,5 +1,7 @@
 # MiniMax-H3：Ascend910ProB 环境部署与适配补丁
 
+文件与框架改动解读：[按 GitHub 目录顺序逐项说明](FILES_EXPLAINED.md)。
+
 本仓库用于 **8×Ascend910ProB、numeric SoC103、aarch64** 上的 MiniMax-H3 FL2VA 纯文字生成音视频（T2VA）。910B/A2 的部署方案仅作参考，本仓库保留独立的 ProB 硬件识别和兼容路径。
 
 仓库提供补丁、运行时适配代码、启动脚本和版本清单。基础镜像、Python 依赖、三套框架源码及模型由使用者分别准备，不包含框架源码压缩包、wheel、模型权重、编译缓存、视频或原始实验日志。
