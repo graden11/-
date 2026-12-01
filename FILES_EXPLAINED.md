@@ -2,7 +2,7 @@
 
 本文按 GitHub 文件列表的顺序说明各目录和文件：文件夹优先，随后是根目录文件。对应 Ascend910ProB、运行时 SoC103 的 MiniMax-H3 部署版本。
 
-本仓库直接保存部署包。提交到 [luoyc123/vllm-omni 的 PR #1](https://github.com/luoyc123/vllm-omni/pull/1) 时，这套部署文件放在 `deployment/ascend910-prob/` 下；这里描述的是该次部署版本，不是本机全部最新优化的快照。
+
 
 部署适配分为两部分：`patches/` 修改固定版本框架的已有源码；`compat/` 等目录在启动时加载外部兼容代码。模型权重保持原格式，计算中按需选择 FP16、FP32，不能理解为把模型整体转成 FP16。
 
