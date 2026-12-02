@@ -1,0 +1,10 @@
+{
+  "lifecycle_passed": true,
+  "output_bitwise_equal": true,
+  "output_295_chunks_median_ms": {
+    "original": 125.61979808378965,
+    "direct": 15.561921522021294
+  },
+  "discard_first_rounds": 3,
+  "scope": "output assembly only; preallocated FP32 inputs; not model speedup"
+}

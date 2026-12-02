@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "ranks": [
+    {
+      "rank": 0,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 53.975084787933156,
+        "original": 3.6710500840563327
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 1,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 53.13689256203361,
+        "original": 3.320105724968016
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 2,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 56.88226866093464,
+        "original": 3.399606087943539
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 3,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 56.55506865005009,
+        "original": 3.594878055853769
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 4,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 52.415830152109265,
+        "original": 3.383353278040886
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 5,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 56.5272403920535,
+        "original": 3.595829303143546
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 6,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 54.9384014159441,
+        "original": 3.4762675610836595
+      },
+      "reduction_comparison_passed": true
+    },
+    {
+      "rank": 7,
+      "all_passed": true,
+      "writes": 295,
+      "attention_seconds": {
+        "direct": 50.759965965058655,
+        "original": 3.3899134371895343
+      },
+      "reduction_comparison_passed": true
+    }
+  ],
+  "order": "direct_first_then_original",
+  "shape": [
+    1,
+    7,
+    37760,
+    128
+  ],
+  "timing_caveat": "Includes first compilation and native stack sampling; not speedup evidence",
+  "model_fix_verified": false
+}

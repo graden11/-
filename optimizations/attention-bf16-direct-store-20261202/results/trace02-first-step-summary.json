@@ -1,0 +1,105 @@
+{
+  "first_step_passed_all8": true,
+  "step2_not_started": true,
+  "blocks_per_rank": 50,
+  "kernel_writes_total": 118000,
+  "startup_seconds": 352.3017873764038,
+  "ranks": [
+    {
+      "rank": 0,
+      "peak_allocated_gib": 26.62101650238037,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 62.059771596919745,
+      "attention_following_median_s": 2.202684044605121,
+      "layer2_block_total_s": 5.614214524161071,
+      "step_wall_s": 411.3485887669958
+    },
+    {
+      "rank": 1,
+      "peak_allocated_gib": 26.621020793914795,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 61.573322406969965,
+      "attention_following_median_s": 2.201900894055143,
+      "layer2_block_total_s": 5.711464659078047,
+      "step_wall_s": 411.3971385990735
+    },
+    {
+      "rank": 2,
+      "peak_allocated_gib": 26.62102222442627,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 63.768338764086366,
+      "attention_following_median_s": 2.203288028948009,
+      "layer2_block_total_s": 5.709882667986676,
+      "step_wall_s": 411.28410658589564
+    },
+    {
+      "rank": 3,
+      "peak_allocated_gib": 26.62101936340332,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 64.53847374091856,
+      "attention_following_median_s": 2.203157343552448,
+      "layer2_block_total_s": 5.72914450080134,
+      "step_wall_s": 411.53790072887205
+    },
+    {
+      "rank": 4,
+      "peak_allocated_gib": 26.621020793914795,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 57.05300442012958,
+      "attention_following_median_s": 2.201931868563406,
+      "layer2_block_total_s": 5.754734491929412,
+      "step_wall_s": 410.55979076307267
+    },
+    {
+      "rank": 5,
+      "peak_allocated_gib": 26.62101650238037,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 62.16337503003888,
+      "attention_following_median_s": 2.2025560134788975,
+      "layer2_block_total_s": 5.736916129011661,
+      "step_wall_s": 411.35443126084283
+    },
+    {
+      "rank": 6,
+      "peak_allocated_gib": 26.62102222442627,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 63.86460624309257,
+      "attention_following_median_s": 2.2043681970098987,
+      "layer2_block_total_s": 5.715387357864529,
+      "step_wall_s": 411.5289215920493
+    },
+    {
+      "rank": 7,
+      "peak_allocated_gib": 26.621017932891846,
+      "blocks": 50,
+      "custom_writes": 14750,
+      "attention_first_s": 63.50659482204355,
+      "attention_following_median_s": 2.2026365644996986,
+      "layer2_block_total_s": 5.700639809016138,
+      "step_wall_s": 411.6211130998563
+    }
+  ],
+  "profile_raw_collected": true,
+  "profile_analysis": "offline_completed_operator_scope_verified_memory_and_step_limitations",
+  "raw_profile_bytes": 61178519,
+  "copied_files_sha256_verified": 207,
+  "service_stop": {
+    "server_returncode": 0,
+    "client_returncode": -15,
+    "remaining_server_group_members": [],
+    "time": 1796193996.072163
+  },
+  "full8_not_started": true,
+  "step_timing_scope": "Denoise loop excluding direct.prepare; includes first compilation, original synchronized checks/timing, and layer2 profiling overhead",
+  "shutdown_log_exceptions": "SIGTERM/EOFError/ConnectionRefusedError after intentional stop; preserved, not presented as model compute failure",
+  "npu_after_stop": "all8_AICore0_HBM0_no_processes",
+  "profile_review": "trace02-profile-review.json",
+  "profile_ai_core_direct_store_count": 295
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "uploaded": "source/kernel/build_store.py",
+    "local_experiment_relative": "handoff/experiments/bf16-direct-store-20261130/build_store.py",
+    "sha256": "483b7b5a726435c68d7e4be8cfbb651b44f37798eb67e746ea182c50ffeb347b",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/kernel/direct_store.py",
+    "local_experiment_relative": "handoff/experiments/bf16-direct-store-20261130/direct_store.py",
+    "sha256": "68cdad30d1eaa0dd67fc351768264326e158ff20e6c5aa3cf72f93e3ef1c7997",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/kernel/attention_adapter.py",
+    "local_experiment_relative": "handoff/experiments/bf16-direct-store-20261130/attention_adapter.py",
+    "sha256": "acd75f44754771a4c799048d6607999f3f356ff5269083cae69cc7eb0c2b332b",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/repairs/gil-release/queued_store.cpp",
+    "local_experiment_relative": "repairs/gil-release/queued_store.cpp",
+    "sha256": "c97aac9834211c4abc95c7940c2f2dc247bed1e156e4a94ce177e220b49adadc",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/repairs/gil-release/queued_store.py",
+    "local_experiment_relative": "repairs/gil-release/queued_store.py",
+    "sha256": "abb5294e57f0eeff18fd2ad7a82d301506f950039d73a0a0da81904d5b41a6d3",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/original-bridge/queued_store.cpp",
+    "local_experiment_relative": "handoff/experiments/bf16-direct-store-20261130/queued_store.cpp",
+    "sha256": "0ad17896d4b20c4bcda80552f303c198422ac7aa9066e5df4e455dcd3dba754a",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/overlay/prob_direct_output.py",
+    "local_experiment_relative": "overlay-gil-release/prob_direct_output.py",
+    "sha256": "4198c490e8ca5633f46164424f0f9e655dc61143eca683784a120f16ce90fe0c",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/overlay/sitecustomize.py",
+    "local_experiment_relative": "overlay-gil-release/sitecustomize.py",
+    "sha256": "95378da9ef154c38ffd6e41a3f86d816e870f05f0b7de59cb57518d620c77057",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/overlay/experiment_hooks.py",
+    "local_experiment_relative": "overlay-gil-release/experiment_hooks.py",
+    "sha256": "ab45a5d7612dd8d13c0911ae6d4df21552d8b60db540b764eeea76751e77b23e",
+    "byte_identical_to_tested_source": true
+  },
+  {
+    "uploaded": "source/overlay/prob_stage_release.py",
+    "local_experiment_relative": "overlay-gil-release/prob_stage_release.py",
+    "sha256": "869597cde0a9eff9b76fe6d21dc773502a5360599ebfe7e09ce955c5b075f888",
+    "byte_identical_to_tested_source": true
+  }
+]

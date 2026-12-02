@@ -1,0 +1,58 @@
+{
+  "source": "post-run summarize_full02.py, not model execution",
+  "assertion": "len(attention_diagnostics) == 8",
+  "actual_records": 24,
+  "records_by_pid": {
+    "3757066": 3,
+    "3757067": 3,
+    "3757068": 3,
+    "3757069": 3,
+    "3757070": 3,
+    "3757071": 3,
+    "3757072": 3,
+    "3757073": 3
+  },
+  "shapes": {
+    "[[1, 8, 35, 128], [1, 8, 35, 128], [1, 8, 35, 128]]": 8,
+    "[[1, 7, 35, 128], [1, 7, 35, 128], [1, 7, 35, 128]]": 8,
+    "[[1, 7, 37760, 128], [1, 7, 37760, 128], [1, 7, 37760, 128]]": 8
+  },
+  "finite_checks_flags": {
+    "True": 24
+  },
+  "model_outcome": {
+    "completed": true,
+    "client_returncode": 0,
+    "validation": {
+      "path": "${EXPERIMENT_ROOT}/run-full-02/request/output.mp4",
+      "bytes": 5671482,
+      "server_inference_s": 2776.219719272107,
+      "client_total_s": 2791.4451682928484,
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "duration": 5.166666666666667
+        },
+        {
+          "type": "audio",
+          "codec": "aac",
+          "duration": 5.175
+        }
+      ],
+      "frames": 124,
+      "sizes": [
+        [
+          1344,
+          768
+        ]
+      ],
+      "audio_samples_per_channel": 165600,
+      "first_frame_rgb_std": 35.86632826722706,
+      "peak_memory_mb_api": 27890.0
+    },
+    "time": 1796198151.0977793
+  },
+  "summary_script_aborted_before_new_result": true,
+  "runtime_log_archive_not_started_due_to_previous_shell_and_chain": true
+}

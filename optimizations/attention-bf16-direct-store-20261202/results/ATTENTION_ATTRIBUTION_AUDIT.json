@@ -1,0 +1,198 @@
+{
+  "historical": {
+    "run": "${HISTORICAL_RUN}",
+    "job_id": "video_gen_afaa94c7f4d54c71aecea9fb67de41b3",
+    "warm_rank0_steps3_to8": {
+      "attention_kernel": {
+        "n": 300,
+        "mean_s": 2.3507242399733514,
+        "median_s": 2.3500121629913338,
+        "sum_s": 705.2172719920054
+      },
+      "attention_out": {
+        "n": 300,
+        "mean_s": 0.43147401507400596,
+        "median_s": 0.43203210399951786,
+        "sum_s": 129.4422045222018
+      },
+      "qkv": {
+        "n": 300,
+        "mean_s": 0.2339662334412181,
+        "median_s": 0.2341545729432255,
+        "sum_s": 70.18987003236543
+      },
+      "mlp_up_gate": {
+        "n": 300,
+        "mean_s": 0.2485947856543741,
+        "median_s": 0.248725091048982,
+        "sum_s": 74.57843569631223
+      },
+      "mlp_down": {
+        "n": 300,
+        "mean_s": 0.4434031220327597,
+        "median_s": 0.4438933589262888,
+        "sum_s": 133.0209366098279
+      },
+      "block_total": {
+        "n": 300,
+        "mean_s": 5.947269967160343,
+        "median_s": 5.94448238395853,
+        "sum_s": 1784.1809901481029
+      }
+    },
+    "server_inference_s": 3315.0213112590136,
+    "stage_durations": {
+      "MiniMaxH3Pipeline.encode_prompt": 23.19627141300589,
+      "MiniMaxH3Pipeline._encode_local_media": 0.9433659629430622,
+      "MiniMaxH3Pipeline.diffuse": 2555.883796306909,
+      "MiniMaxH3Pipeline.video_vae.decode_latent": 383.9764561619377,
+      "MiniMaxH3Pipeline.audio_vae.decode_latent": 334.33056461205706,
+      "MiniMaxH3Pipeline.decode": 723.3160642960574,
+      "queue_wait_ms": 0.3847730113193393,
+      "stage_0_gen_ms": 3313706.865787506
+    },
+    "timing_sha256": {
+      "denoise-timings/denoise-728904.jsonl": "a83aeea75d4132e0662166d6ef20f80f62185f711f1f6ce17e4ce01628ff805a",
+      "denoise-timings/denoise-728905.jsonl": "e62636cd93ce18b057e18a6aaaf476c720261b9cb5b57b4ea35733ed3c7cc809",
+      "denoise-timings/denoise-728906.jsonl": "b3d6e82bff22525a2473941468e0b17b28eb9baa146e9ae4f71a8813c63231ea",
+      "denoise-timings/denoise-728907.jsonl": "d037d7a6d3ad6650492083233d4eb4834163567e46570f23ec5b6209138772c9",
+      "denoise-timings/denoise-728908.jsonl": "4a28bec2630dde70a2bc096078abaae287374ebf0da5688e531ff87074331e8e",
+      "denoise-timings/denoise-728909.jsonl": "e84c5de3f6fe4795835c8f6f552dfe702d8469ae17af674b3a75abf979079f55",
+      "denoise-timings/denoise-728910.jsonl": "fb8856ad514141285bb628b4dad8007f121c11a22501391e095d8e138f4c906e",
+      "denoise-timings/denoise-728911.jsonl": "7ed90a58240a900e45c5cf7c71003c0fd3a05fcf9b6cc12a62d372f284ab0701"
+    }
+  },
+  "current": {
+    "run": "${EXPERIMENT_ROOT}/run-full-02",
+    "job_id": "video_gen_89d72461663d4706a88466bf040584b3",
+    "warm_rank0_steps3_to8": {
+      "attention_kernel": {
+        "n": 300,
+        "mean_s": 2.1975394331407734,
+        "median_s": 2.200330512947403,
+        "sum_s": 659.261829942232
+      },
+      "attention_out": {
+        "n": 300,
+        "mean_s": 0.4007468182919547,
+        "median_s": 0.4005676085362211,
+        "sum_s": 120.22404548758641
+      },
+      "qkv": {
+        "n": 300,
+        "mean_s": 0.23644392712196957,
+        "median_s": 0.2367887208238244,
+        "sum_s": 70.93317813659087
+      },
+      "mlp_up_gate": {
+        "n": 300,
+        "mean_s": 0.2513954141479917,
+        "median_s": 0.2515925260959193,
+        "sum_s": 75.4186242443975
+      },
+      "mlp_down": {
+        "n": 300,
+        "mean_s": 0.43979490268354615,
+        "median_s": 0.4396906665060669,
+        "sum_s": 131.93847080506384
+      },
+      "block_total": {
+        "n": 300,
+        "mean_s": 5.793594847985854,
+        "median_s": 5.7908996739424765,
+        "sum_s": 1738.0784543957561
+      }
+    },
+    "server_inference_s": 2776.219719272107,
+    "stage_durations": {
+      "MiniMaxH3Pipeline.encode_prompt": 21.358433621004224,
+      "MiniMaxH3Pipeline._encode_local_media": 0.8649307158775628,
+      "MiniMaxH3Pipeline.diffuse": 2489.4441673341207,
+      "MiniMaxH3Pipeline.video_vae.decode_latent": 178.70963745913468,
+      "MiniMaxH3Pipeline.audio_vae.decode_latent": 42.92670667893253,
+      "MiniMaxH3Pipeline.decode": 259.9335313590709,
+      "queue_wait_ms": 0.7028949912637472,
+      "stage_0_gen_ms": 2775030.129671097
+    },
+    "timing_sha256": {
+      "denoise-timings/denoise-3757066.jsonl": "688d8861cdc730b59d60e58c8ac2bcee136c53997b4be95b486a20920c66f55d",
+      "denoise-timings/denoise-3757067.jsonl": "a7a5693c937289b394a1e9c83de03510e5e77a8a0680e0a9177f18fe9136d56e",
+      "denoise-timings/denoise-3757068.jsonl": "ddb178e7aa68032e8fa5316499030503329fd8e70e09ac36f51f5f8841bb2697",
+      "denoise-timings/denoise-3757069.jsonl": "760e1683517e29d75ed98b7ccea278c843478fade4b8a3e552cfcce7bf05f250",
+      "denoise-timings/denoise-3757070.jsonl": "69026efcde3031eb74820f5e24a967a55dffb6fee0bcd79d236b9b8a6b80eedd",
+      "denoise-timings/denoise-3757071.jsonl": "d5465fc723395f164183b1c1b9047f72f4b51563c8e82f9158c83aa7e750bd2f",
+      "denoise-timings/denoise-3757072.jsonl": "8b9913c6973302c8dcbc73d014dbe24bfb8d752d087396890793485174138550",
+      "denoise-timings/denoise-3757073.jsonl": "8f597abbf965326b7b21f01f8148ec1bd257ce4db7bc9d81943eaed061b2c1c2"
+    }
+  },
+  "comparisons": {
+    "attention_kernel": {
+      "historical_mean_s": 2.3507242399733514,
+      "current_mean_s": 2.1975394331407734,
+      "observed_reduction_s": 0.15318480683257807,
+      "observed_reduction_percent": 6.516494118183536
+    },
+    "attention_out": {
+      "historical_mean_s": 0.43147401507400596,
+      "current_mean_s": 0.4007468182919547,
+      "observed_reduction_s": 0.03072719678205127,
+      "observed_reduction_percent": 7.121447806487483
+    },
+    "qkv": {
+      "historical_mean_s": 0.2339662334412181,
+      "current_mean_s": 0.23644392712196957,
+      "observed_reduction_s": -0.0024776936807514582,
+      "observed_reduction_percent": -1.0589962680977878
+    },
+    "mlp_up_gate": {
+      "historical_mean_s": 0.2485947856543741,
+      "current_mean_s": 0.2513954141479917,
+      "observed_reduction_s": -0.0028006284936176185,
+      "observed_reduction_percent": -1.1265837641145795
+    },
+    "mlp_down": {
+      "historical_mean_s": 0.4434031220327597,
+      "current_mean_s": 0.43979490268354615,
+      "observed_reduction_s": 0.0036082193492135706,
+      "observed_reduction_percent": 0.8137559637992324
+    },
+    "block_total": {
+      "historical_mean_s": 5.947269967160343,
+      "current_mean_s": 5.793594847985854,
+      "observed_reduction_s": 0.15367511917448962,
+      "observed_reduction_percent": 2.583960708409967
+    }
+  },
+  "stage_differences": {
+    "MiniMaxH3Pipeline.diffuse": {
+      "historical_s": 2555.883796306909,
+      "current_s": 2489.4441673341207,
+      "observed_reduction_s": 66.43962897278834,
+      "observed_reduction_percent": 2.599477686301287
+    },
+    "MiniMaxH3Pipeline.decode": {
+      "historical_s": 723.3160642960574,
+      "current_s": 259.9335313590709,
+      "observed_reduction_s": 463.38253293698654,
+      "observed_reduction_percent": 64.06363079851651
+    },
+    "MiniMaxH3Pipeline.video_vae.decode_latent": {
+      "historical_s": 383.9764561619377,
+      "current_s": 178.70963745913468,
+      "observed_reduction_s": 205.266818702803,
+      "observed_reduction_percent": 53.45817833587018
+    },
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": {
+      "historical_s": 334.33056461205706,
+      "current_s": 42.92670667893253,
+      "observed_reduction_s": 291.4038579331245,
+      "observed_reduction_percent": 87.16040014805621
+    }
+  },
+  "conclusion": "Historical Attention timing is lower in current run; independent controlled A/B is still absent",
+  "vae_difference_root_cause": "Not established; do not attribute to the Attention output optimization or assert cache as proven",
+  "timing_scope": "Original synchronized attention_kernel forward includes QK/PV/softmax/output preparation/checks; not pure device matmul time",
+  "control_limit": "Runs on different dates; matching selected compat hashes does not prove all runtime/cache/system conditions identical",
+  "new_inference_run": false,
+  "implementation_or_environment_modified": false
+}

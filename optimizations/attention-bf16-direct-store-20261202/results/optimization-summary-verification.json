@@ -1,0 +1,13 @@
+{
+  "summary": "OPTIMIZATION_SUMMARY.md",
+  "referenced_artifacts_exist": true,
+  "output_assembly_reduction_percent": 87.61188780797009,
+  "output_assembly_speed_ratio": 8.072254952965041,
+  "historical_attention_reduction_percent": 6.516494118183536,
+  "full8_blocks_verified": true,
+  "custom_writes": 944000,
+  "controlled_full_attention_ab_completed": false,
+  "vae_causal_attribution": "not established",
+  "summary_script_assertion_patch": "not applied",
+  "new_inference_run": false
+}

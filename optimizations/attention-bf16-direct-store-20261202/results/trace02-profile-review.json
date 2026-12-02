@@ -1,0 +1,57 @@
+{
+  "layer_operator_review_passed": true,
+  "selection": {
+    "rank": 0,
+    "block_0based": 1,
+    "layer_1based": 2,
+    "step_1based": 1,
+    "started": 1796193688.2741048
+  },
+  "trace_events": 832470,
+  "device_kernel_rows": 21594,
+  "layer_cpu_scope_ms": 5615.22224,
+  "layer_synchronized_wall_s": 5.614214524161071,
+  "attention_synchronized_wall_s": 2.2067714049480855,
+  "ai_core_direct_store_count": 295,
+  "direct_store_device_total_us": 4755.13,
+  "direct_store_device_median_us": 16.13,
+  "host_bridge_calls": 295,
+  "batch_matmul_count_in_attention": 590,
+  "fp32_to_bf16_pv_chunk_casts": 0,
+  "aten_cat_calls_in_attention": 0,
+  "other_casts_in_full_layer": {
+    "AI_CPU": 4403,
+    "AI_CORE": 1780
+  },
+  "full_shape_fp32_to_bf16_casts_before_first_store": 1,
+  "full_shape_cast_note": "Occurs before first output store; not a repeated PV output cast. Do not claim the full layer has no Cast.",
+  "memory_incomplete_records": 4,
+  "standard_profiler_step_available": false,
+  "scope_evidence": "custom named layer event + selection/completed + synchronized per-layer timing",
+  "limitations": [
+    "4 incomplete memory records; full memory-event timeline not proven complete",
+    "No standard ProfilerStep; step_trace_time not suitable for whole-step timing",
+    "No same-conditions baseline layer trace; not a model speedup measurement",
+    "Registered kernel name has s0; destination offsets are runtime arguments, not encoded in names"
+  ],
+  "parser_log_issues": [
+    {
+      "file": "hostname-v01bo.foreman.pxe_3203741_20261202064128277_ascend_pt/logs/profiler_20261202065408_3756154_TraceStepTimeParser.log",
+      "message": "[2026-12-02-06:54:08.772] [WARNING] [AscendProfiler_TraceStepTimeParser:69] Get step range failed, the step node list is empty."
+    },
+    {
+      "file": "hostname-v01bo.foreman.pxe_3203741_20261202064128277_ascend_pt/logs/profiler_20261202065408_3756156_KernelViewParser.log",
+      "message": "[2026-12-02-06:54:08.822] [WARNING] [AscendProfiler_KernelViewParser:69] Get step range failed, the step node list is empty."
+    },
+    {
+      "file": "hostname-v01bo.foreman.pxe_3203741_20261202064128277_ascend_pt/logs/profiler_20261202065408_3756156_KernelViewParser.log",
+      "message": "[2026-12-02-06:54:08.822] [WARNING] [AscendProfiler_KernelViewParser:82] Kernel view get step range failed, the step range is empty."
+    },
+    {
+      "file": "hostname-v01bo.foreman.pxe_3203741_20261202064128277_ascend_pt/logs/profiler_20261202065413_3756161_CommunicationParser.log",
+      "message": "[2026-12-02-06:54:13.076] [WARNING] [AscendProfiler_CommunicationParser:69] Get step range failed, the step node list is empty."
+    }
+  ],
+  "model_rerun": false,
+  "full8_started": false
+}

@@ -1,0 +1,12 @@
+{
+  "passed_bitwise": true,
+  "median_ms": {
+    "original_bridge": 6.109800655394793,
+    "gil_release_bridge": 6.889406591653824
+  },
+  "gil_release_over_original": 1.1275992426316985,
+  "scope": "warm 295-block output only, preallocated inputs; same process interleaved",
+  "discard_first_rounds": 5,
+  "rounds": 21,
+  "implementation_modified": false
+}
