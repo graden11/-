@@ -1,0 +1,38 @@
+{
+  "base_commit": "3d0b2da60e21a77cbffd3560c351a0fd6c395012",
+  "core_sources": [
+    {
+      "deployed": "compat/native_attention/build_native.py",
+      "original_experiment_source": "experiments/native-attention-20261203/build_native.py",
+      "original_sha256": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+      "deployed_sha256": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+      "changes": "Byte-identical to completed model experiment"
+    },
+    {
+      "deployed": "compat/native_attention/queued_native.cpp",
+      "original_experiment_source": "experiments/native-attention-20261203/queued_native.cpp",
+      "original_sha256": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b",
+      "deployed_sha256": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b",
+      "changes": "Byte-identical to completed model experiment"
+    },
+    {
+      "deployed": "compat/native_attention/native_operator.py",
+      "original_experiment_source": "experiments/native-attention-20261203/native_operator.py",
+      "original_sha256": "df27fe3730d0dc2710dd74ab7eecbc7bfb2f7866f3cb8a2de571ecd9e803adff",
+      "deployed_sha256": "d66d9559d1a3664acd3237cdfe3d72e5d823a07ebcf88bc38c875269b985bc82",
+      "changes": "Default cache directory only"
+    },
+    {
+      "deployed": "compat/prob_native_attention.py",
+      "original_experiment_source": "compat/prob_native_attention.py",
+      "original_sha256": "d04c9efa0fd7820a79fe0d1fcbe19400444f1855beff22c7394d774c4cf2fb2f",
+      "deployed_sha256": "1cb561f5179eb0105d8349d00ed114d1b59a5b2080e83dec2e38a0cccc0d0b10",
+      "changes": "Import relocated runtime through native_attention package; algorithm and routing rules retained"
+    }
+  ],
+  "bf16_package_unchanged_from_v02": true,
+  "other_v02_runtime_unchanged_except_sitecustomize": true,
+  "original_experiment_profile_differs_from_v03_defaults": true,
+  "new_packaging_tests": "results/packaging-20261203/summary.json",
+  "source_note": "Original model run and source relocation are distinct evidence; no new full model run claimed."
+}

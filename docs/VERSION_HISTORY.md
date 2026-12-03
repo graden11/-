@@ -7,6 +7,7 @@
 | `h3-prob-v0.1-baseline` | 原基础部署及已回收的完整8步证据；逐块BF16转换后cat | 按该标签README启动 |
 | `h3-prob-bf16-experiment-20261202` | 上次只发布BF16写回实验资料的原提交，尚未集成 | 仅作历史审阅；其部署runtime仍是基础版 |
 | `h3-prob-v0.2-bf16-direct-store` | 本次把GIL安全的BF16直接写回接入根`compat/`，支持环境变量回退 | 按当前根README启动 |
+| `h3-prob-v0.3-native-attention` | 在v0.2上增加独立C100的QK/在线Softmax/PV融合，默认关闭，保留BF16写回 | 按根README显式设置`H3_PROB_NATIVE_ATTN=1` |
 
 基础版标签对应`2167a8101f267f96c720e71dedf2da25524e8312`；实验资料标签对应`00c0921beadafe02d9404799c36ff629a27ba780`。v0.2标签对应本次集成提交，不把之前的资料发布追认为已集成。
 
@@ -33,3 +34,16 @@ git diff h3-prob-v0.1-baseline h3-prob-v0.2-bf16-direct-store -- compat/
 - 新QK/在线Softmax/PV融合、启动预热和连续请求权重恢复尚未接入本版本。
 
 本次检查结果见[集成说明](optimizations/bf16-direct-store-20261202/README.md)。历史完整生成及性能报告明确保留其当时版本和测量范围，不能由单次打包更新变成新容器完整推理验收。
+
+## v0.3范围
+
+在v0.2同一套根运行代码上接入`compat/prob_native_attention.py`和`compat/native_attention/`。融合默认关闭；启用后在支持形状及验证过的mask语义下运行，不支持条件回退。原BF16写回、精度保护及单请求阶段卸载保留。
+
+原实验已完成八卡真实首步和完整768P八步；包内导入与缓存目录调整后另做根入口及八rank复测。没有新建干净容器或重跑完整模型，也没有接入启动预热、改动框架补丁或增加连续请求权重恢复。
+
+报告和精简结果见[v0.3说明](optimizations/native-attention-20261203/README.md)。历史对照的整单低16.35%和diffuse低34.11%存在跨机器、缓存和诊断配置差异，不代表融合的独立因果收益。
+
+```bash
+git clone --branch h3-prob-v0.3-native-attention --single-branch https://github.com/graden11/-.git h3-prob
+git diff h3-prob-v0.2-bf16-direct-store h3-prob-v0.3-native-attention -- compat/
+```

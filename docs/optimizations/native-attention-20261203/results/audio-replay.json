@@ -1,0 +1,41 @@
+{
+  "pid": 3974189,
+  "device": 0,
+  "load_s": 16.042652177158743,
+  "latent_shape": [
+    2,
+    32,
+    207
+  ],
+  "latent_dtype": "torch.float32",
+  "torch_threads": 1,
+  "is_jit_compile_false": false,
+  "scope": "One NPU, same shape/FP32 decoder; synthetic random latent, existing disk cache, no DiT or eight-rank contention",
+  "records": [
+    {
+      "iteration": 1,
+      "started_at_unix": 1796285423.5973258,
+      "finished_at_unix": 1796285467.274491,
+      "decode_s": 43.673953882884234,
+      "output_shape": [
+        1,
+        2,
+        165600
+      ],
+      "finite": true
+    },
+    {
+      "iteration": 2,
+      "started_at_unix": 1796285467.2750463,
+      "finished_at_unix": 1796285467.4676435,
+      "decode_s": 0.19055525120347738,
+      "output_shape": [
+        1,
+        2,
+        165600
+      ],
+      "finite": true
+    }
+  ],
+  "completed_utc": "2026-12-03T08:11:07.467861+00:00"
+}

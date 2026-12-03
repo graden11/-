@@ -1,0 +1,132 @@
+[
+  {
+    "case": "dense",
+    "native": true,
+    "error": {
+      "relative_rms": 0.001537816715426743,
+      "maximum_absolute": 0.001953125,
+      "bitwise_equal": false
+    },
+    "counters": {
+      "native": 1,
+      "fallback": 0
+    }
+  },
+  {
+    "case": "prefix",
+    "native": true,
+    "error": {
+      "relative_rms": 0.001485995715484023,
+      "maximum_absolute": 0.001953125,
+      "bitwise_equal": false
+    },
+    "counters": {
+      "native": 1,
+      "fallback": 0
+    }
+  },
+  {
+    "case": "all_masked",
+    "native": true,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 1,
+      "fallback": 0
+    }
+  },
+  {
+    "case": "nonprefix",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  },
+  {
+    "case": "wrong_metadata",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  },
+  {
+    "case": "full_mask",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  },
+  {
+    "case": "short",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  },
+  {
+    "case": "causal",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  },
+  {
+    "case": "gqa",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  },
+  {
+    "case": "fp32",
+    "native": false,
+    "error": {
+      "relative_rms": 0.0,
+      "maximum_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "counters": {
+      "native": 0,
+      "fallback": 1
+    }
+  }
+]

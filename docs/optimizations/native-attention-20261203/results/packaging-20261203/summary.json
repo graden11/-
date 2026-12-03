@@ -1,0 +1,378 @@
+{
+  "passed": true,
+  "routing": {
+    "passed": true,
+    "cases": 10,
+    "nonfinite_inputs_rejected": 9,
+    "environment_disable_bitwise_equal": true,
+    "installed_via_sitecustomize": true,
+    "runtime_package": "compat/native_attention/"
+  },
+  "default_off": {
+    "passed": true,
+    "environment_native_attention": "0",
+    "native_hook_installed": false,
+    "native_runtime_imported": false,
+    "scope": "Fresh process startup with native fusion disabled; no model request"
+  },
+  "tp8": {
+    "passed": true,
+    "ranks": 8,
+    "hccl": true,
+    "real_full_tested": false,
+    "scope": "Concurrent rank-local attention plus synthetic projection/all-reduce, not model service"
+  },
+  "tp8_ranks": [
+    {
+      "rank": 0,
+      "device": 0,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0014861365780234337,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 1,
+      "device": 1,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0014897208893671632,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 2,
+      "device": 2,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0014764821389690042,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 3,
+      "device": 3,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0014665861381217837,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 4,
+      "device": 4,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0014954814687371254,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 5,
+      "device": 5,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0014912852784618735,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 6,
+      "device": 6,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0015104517806321383,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    },
+    {
+      "rank": 7,
+      "device": 7,
+      "phase": "synthetic",
+      "shape": [
+        1,
+        7,
+        129,
+        128
+      ],
+      "valid_keys": 497,
+      "vs_retained": {
+        "relative_rms": 0.0015026867622509599,
+        "maximum_absolute": 0.001953125,
+        "bitwise_equal": false
+      },
+      "hccl_projection_reduce_error": {
+        "relative_rms": 0.0015370126347988844,
+        "maximum_absolute": 0.000362396240234375,
+        "bitwise_equal": false
+      },
+      "timings_max_rank_ms": {
+        "retained": {
+          "median_ms": 7.227064609527588,
+          "samples_ms": [
+            7.165843963623047,
+            11.10415267944336,
+            7.227064609527588
+          ]
+        },
+        "native": {
+          "median_ms": 5.615077018737793,
+          "samples_ms": [
+            5.920467853546143,
+            5.615077018737793,
+            5.4297661781311035
+          ]
+        }
+      },
+      "existing_bf16_direct_store": true,
+      "real_inputs_same_saved_rank_on_each_device": false
+    }
+  ],
+  "core_source_sha256": {
+    "build_native.py": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+    "queued_native.cpp": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b"
+  },
+  "source_identity_checked": 41,
+  "source_identity_mismatches": [],
+  "idle_npu_count_after_tests": 8,
+  "full_model_run_for_this_packaging": false,
+  "fresh_container_install": false,
+  "runtime_package": "compat/native_attention/",
+  "scope": "Root deployed package after import/cache relocation; original full8 experiment is separate",
+  "limits": [
+    "No additional full generation or fresh-container installation for the packaged tag",
+    "Only synthetic shape in this new eight-rank run; earlier saved full-shape and model evidence preserved separately"
+  ]
+}

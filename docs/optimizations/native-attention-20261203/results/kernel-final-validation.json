@@ -1,0 +1,116 @@
+{
+  "implementation_written_independently": true,
+  "validation": {
+    "passed": true,
+    "case_count": 12,
+    "rejected_inputs": 9,
+    "long_key_tested": true,
+    "real_input_tested": true,
+    "full_query_tested": false,
+    "model_service_started": false,
+    "source_sha256": {
+      "compat/prob_attention.py": "4c8aa3e4cc65992c1c2d440f7e9e0474f546241d6059d023a6851d79987bcd11",
+      "compat/prob_direct_output.py": "710137717565c818b093f1c5d60ac84399879fc1c912ccc6cf70a8839b1c947e",
+      "compat/prob_checks.py": "36621a481419b47c6cee0a5d2937a3cb35c4ec48776000c6f1905907dfab8438"
+    }
+  },
+  "supplement_passed": true,
+  "existing_bf16_store_retained": true,
+  "formal_sources_unchanged": true,
+  "model_service_started": false,
+  "new_sources_sha256": {
+    "experiments/native-attention-20261203/build_native.py": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+    "experiments/native-attention-20261203/native_operator.py": "c9767b1f8ac68aabc5f3ae0aad3c03d57b6d7ff34c8ee6969ebe47300821694d",
+    "experiments/native-attention-20261203/profile_native.py": "f94290ed08707ba3ae8767a373aeed27dc9dd964d3f105ccf7145c9e5729e610",
+    "experiments/native-attention-20261203/queued_native.cpp": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b",
+    "experiments/native-attention-20261203/replay_full_native.py": "d6a390b1db2015d011cc043c45d7bd4dab40805c5bd4d0c57c3291b0dca4414c",
+    "experiments/native-attention-20261203/summarize_native.py": "0ca007f2784ddbc9158e853a4c86fb6ff2fa8e75ea3a4c8396d518461b62693a",
+    "experiments/native-attention-20261203/validate_native.py": "e4afa1aa1ff1a495f0533b3f7c2e2723eb56be112ddd3b88109d88885b01219c"
+  },
+  "full_query_validation": {
+    "correctness_passed": true,
+    "shape": [
+      1,
+      7,
+      37760,
+      128
+    ],
+    "valid_keys": 37745,
+    "captured_real_inputs": true,
+    "vs_retained": {
+      "relative_rms": 0.001460669212974608,
+      "maximum_absolute": 0.03125,
+      "bitwise_equal": false
+    },
+    "cpu_fp32_samples": [
+      {
+        "start": 0,
+        "stop": 16,
+        "head": 0,
+        "error": {
+          "relative_rms": 0.0016440034378319979,
+          "maximum_absolute": 0.007923126220703125,
+          "bitwise_equal": false
+        }
+      },
+      {
+        "start": 18880,
+        "stop": 18896,
+        "head": 0,
+        "error": {
+          "relative_rms": 0.0016781598096713424,
+          "maximum_absolute": 0.007707834243774414,
+          "bitwise_equal": false
+        }
+      },
+      {
+        "start": 37744,
+        "stop": 37760,
+        "head": 0,
+        "error": {
+          "relative_rms": 0.001597198424860835,
+          "maximum_absolute": 0.006786346435546875,
+          "bitwise_equal": false
+        }
+      }
+    ],
+    "existing_bf16_store_bitwise_equal": true,
+    "source_sha256": {
+      "compat/prob_attention.py": "4c8aa3e4cc65992c1c2d440f7e9e0474f546241d6059d023a6851d79987bcd11",
+      "compat/prob_direct_output.py": "710137717565c818b093f1c5d60ac84399879fc1c912ccc6cf70a8839b1c947e",
+      "compat/prob_checks.py": "36621a481419b47c6cee0a5d2937a3cb35c4ec48776000c6f1905907dfab8438"
+    },
+    "model_service_started": false,
+    "timings": {
+      "retained": {
+        "median_ms": 2161.039197118953,
+        "samples_ms": [
+          2161.039197118953,
+          2160.192213021219,
+          2161.3188988994807
+        ]
+      },
+      "native_standard": {
+        "median_ms": 1588.5941770393401,
+        "samples_ms": [
+          1598.3148328959942,
+          1582.680607913062,
+          1588.5941770393401
+        ]
+      },
+      "native_existing_bf16_store": {
+        "median_ms": 1598.824956221506,
+        "samples_ms": [
+          1598.824956221506,
+          1603.0736861284822,
+          1575.3475131932646
+        ]
+      }
+    },
+    "timing_scope": "Single process, three alternating hot samples per variant; exploratory"
+  },
+  "profile_kernel_names": [
+    "prob_native_h7_q128_k512_v497_1a334aaa3c__kernel0"
+  ],
+  "validation_revision_note": "Core suite and trace precede the conditional full-length output DMA fix; the fixed branch is covered by full-query replay, and the unchanged short branch by final smoke"
+}

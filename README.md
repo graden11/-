@@ -1,6 +1,6 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
-**当前版本：v0.2，BF16直接写回已接入根`compat/`。** 部署继续使用本README的同一安装和启动入口，不需要复制优化资料包。支持的受保护FP16 Attention默认使用GIL安全的AI_CORE输出写回；设`H3_PROB_ATTN_DIRECT_STORE=0`可恢复原Cast/cat。[版本演进与历史标签](docs/VERSION_HISTORY.md) · [本项优化、复测和历史结果](docs/optimizations/bf16-direct-store-20261202/README.md)。QK/在线Softmax/PV新融合尚未接入本版本。
+**当前版本：v0.3，完整融合Attention已接入根`compat/`，默认关闭。** 部署继续使用同一安装和启动入口；`H3_PROB_NATIVE_ATTN=1`启用支持形状的QK/在线Softmax/PV融合，不支持情况回退。v0.2的GIL安全BF16直接写回仍默认启用，设`H3_PROB_ATTN_DIRECT_STORE=0`可关闭输出写回优化。[版本演进](docs/VERSION_HISTORY.md) · [融合Attention总结、完整8步数据及编译核查](docs/optimizations/native-attention-20261203/README.md) · [BF16写回历史](docs/optimizations/bf16-direct-store-20261202/README.md)。
 
 ## 1. 项目介绍与适用范围
 
@@ -53,6 +53,11 @@
 ```text
 .
 ├── compat/
+│   ├── native_attention/
+│   │   ├── __init__.py
+│   │   ├── build_native.py
+│   │   ├── native_operator.py
+│   │   └── queued_native.cpp
 │   ├── bf16_direct_store/
 │   │   ├── __init__.py
 │   │   ├── build_store.py
@@ -65,11 +70,14 @@
 │   ├── prob_denoise_timing.py
 │   ├── prob_linear.py
 │   ├── prob_linear_reference.py
+│   ├── prob_native_attention.py
 │   ├── prob_t2va_idle_cpu.py
 │   └── sitecustomize.py
 ├── docs/
 │   ├── VERSION_HISTORY.md
-│   └── optimizations/bf16-direct-store-20261202/
+│   └── optimizations/
+│       ├── bf16-direct-store-20261202/
+│       └── native-attention-20261203/
 ├── optimizations-768p/
 │   ├── prob_stage_release.py
 │   ├── sitecustomize.py
@@ -84,6 +92,9 @@
 ├── tests/
 │   ├── check_bf16_direct_store.py
 │   ├── check_bf16_tp8.py
+│   ├── check_native_attention.py
+│   ├── check_native_tp8.py
+│   ├── native_helpers.py
 │   └── probe_queue_lifecycle.py
 ├── .gitignore
 ├── env.sh
@@ -103,6 +114,8 @@
 | `prob_attention.py` | Attention 适配主体。SoC103 上使用分块计算，Query 每块128；开启FP16后，对Q/K/V做二次幂缩放，QK、PV使用FP16矩阵乘，softmax和缩放恢复使用FP32。v0.2在满足保护和形状条件时，直接写入预分配BF16输出；关闭开关则逐块转换后cat。 |
 | `prob_direct_output.py` | BF16写回路由、形状/设备缓存及目标块定位，不依赖历史实验目录。 |
 | `bf16_direct_store/` | FP32→BF16整数RNE TIK内核、动态构建/注册及GIL安全的任务队列桥接。Tensor捕获和recordStream保留，生成内容写入`runtime/`。 |
+| `native_attention/` | SoC103独立QK/在线Softmax/PV TIK融合及队列桥接，保留现有BF16写回；默认缓存位于`runtime/native-attention/`。 |
+| `prob_native_attention.py` | 默认关闭的SDPA入口路由，逐次核验前缀mask；不支持的dtype、形状、causal/GQA等条件回退。 |
 | `prob_checks.py` | 数值保护。检查 NaN、Inf、FP16 范围及饱和边界，发现异常时报错。 |
 | `prob_denoise_timing.py` | 耗时统计。包装 DiT 各层，记录 QKV、Attention、输出投影、MLP、整层等同步耗时。测量本身会增加同步开销，嵌套计时不能直接相加。 |
 | `prob_linear.py` | Linear 的选择性 FP16 适配。包装 vLLM 的 `UnquantizedLinearMethod.apply`，只处理选定的 H3 QKV、Attention 输出、MLP up/gate、MLP down。保留 BF16 权重，计算时缩放并转 FP16，再恢复输出。 |
@@ -259,6 +272,8 @@ vLLM 没有源码补丁，但 `prob_linear.py` 会包装其 `UnquantizedLinearMe
 | Attention FP16 | `H3_PROB_ATTN_FP16` | `0` | 设置为 `1` |
 | Attention 数值检查 | `H3_PROB_ATTN_FP16_CHECK` | `0` | 设置为 `1` |
 | BF16直接写回 | `H3_PROB_ATTN_DIRECT_STORE` | `1`，只在受保护FP16及支持形状启用 | 不覆盖用户设置；设`0`恢复旧Cast/cat |
+| 完整Attention融合 | `H3_PROB_NATIVE_ATTN` | `0` | 不覆盖用户设置；设`1`显式启用支持路径 |
+| 融合局部参考抽样 | `H3_PROB_NATIVE_VALIDATE` | `0` | 可选；开启会增加实际推理工作和计时 |
 | QKV FP16 | `H3_PROB_QKV_FP16` | `0` | 设置为 `1` |
 | MLP up/gate FP16 | `H3_PROB_MLP_UP_FP16` | `0` | 设置为 `1` |
 | MLP down FP16 | `H3_PROB_MLP_DOWN_FP16` | `0` | 设置为 `1` |
@@ -805,6 +820,21 @@ python scripts/benchmark_baseline_tp8.py \
 2026-12-03把之前只作为资料发布的BF16写回接入根兼容层，并用待发布runtime复测10类Attention对照、9类异常输入、48次stream/生命周期及八rank/HCCL。验证入口与结果见[BF16接入说明](docs/optimizations/bf16-direct-store-20261202/README.md)。
 
 历史远端实验overlay曾完整生成124帧768P八步音视频，但本次部署接入没有新建干净容器或重跑完整版；不把两种集成方式混作同一验收。`MANIFEST.json`记录本版本文件身份，根`SHA256SUMS`覆盖当前可分发文件。原标签与历史报告保留各自版本和测量口径。
+
+### 8.6 v0.3融合Attention部署接入
+
+独立编写的C100融合以32行Query、128个Key为tile，在片上执行QK、前缀mask、在线FP32 Softmax及PV累积。输入准备和最终BF16直接写回仍在融合内核外；不包含QKV/输出投影、通信、MLP或VAE。适用范围、开关、原实验和本次包内复测见[融合Attention说明](docs/optimizations/native-attention-20261203/README.md)。
+
+```bash
+H3_PROB_NATIVE_ATTN=1 H3_PROB_ATTN_DIRECT_STORE=1 \
+  bash optimizations-768p/start-stage-release.sh
+```
+
+当日原实验完整768P八步耗时2322.313秒，diffuse1640.183秒；124帧和音频完整解码通过，8卡各400次融合命中。与历史记录相比整单低16.35%、diffuse低34.11%，但存在跨机器、缓存、同步诊断及FP32条件gather差异，不能宣称这些比例是融合独立收益。相同机器真实层Attention中位数2196.4→1606.8ms，是另一范围的证据。
+
+本次根部署只接入融合，不改变v0.2的Linear/调制配置；因此原实验时长不能承诺为新标签安装后的固定性能。本次包装后另做入口/回退/异常输入和八rank/HCCL复测，没有新建干净容器或重跑模型。
+
+解码比历史多387.452秒，核查指向首次CANN编译和图准备，音频相同形状缓存重放已支持这一判断；不把解码差异归到去噪融合。视频差额未完整单独复现。启动预热和连续多请求恢复尚未实现，仍按每进程一请求使用。
 
 ## 9. 已知限制与常见问题
 

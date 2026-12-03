@@ -1,0 +1,58 @@
+{
+  "completed_utc": "2026-12-03T08:12:22.998438+00:00",
+  "primary_finding": "First-use CANN compilation/preparation and disk-cache state dominate the decode slowdown",
+  "full_request_decode_additional_s": 387.4518378798384,
+  "decomposition": {
+    "decode": {
+      "historical_s": 259.9335313590709,
+      "native_s": 647.3853692389093,
+      "additional_s": 387.4518378798384
+    },
+    "video_vae.decode_latent": {
+      "historical_s": 178.70963745913468,
+      "native_s": 313.2973759318702,
+      "additional_s": 134.5877384727355
+    },
+    "audio_vae.decode_latent": {
+      "historical_s": 42.92670667893253,
+      "native_s": 330.4032357870601,
+      "additional_s": 287.4765291081276
+    },
+    "decode_other": {
+      "historical_s": 38.297187221003696,
+      "native_s": 3.68475751997903,
+      "additional_s": -34.612429701024666
+    }
+  },
+  "audio_replay": {
+    "original_full_run_s": 330.4032356739044,
+    "cached_new_process_s": 43.673953882884234,
+    "warm_same_process_s": 0.19055525120347738,
+    "original_compile_s": 329.335471842,
+    "cached_compile_s": 42.644173545,
+    "saved_wall_s": 286.7292817910202,
+    "saved_compile_s": 286.691298297,
+    "ordered_compile_op_sequences_equal": true,
+    "compile_op_count_both": 266,
+    "all_outputs_finite": true,
+    "same_shape": [
+      2,
+      32,
+      207
+    ],
+    "same_fp32": true,
+    "scope_limit": "Synthetic random latent on one NPU, no eight-rank contention; original generated latent not saved"
+  },
+  "video_compile_s": 272.451474991,
+  "video_as_strided_compile_s": 164.85183139499998,
+  "native_attention_in_decode": false,
+  "numerical_compute_modified": false,
+  "full_generation_rerun": false,
+  "npu_idle_count_after_audit": 8,
+  "limits": [
+    "Stage boundaries inferred from stage-release file mtime and rank0 synchronized profiler durations; subsecond boundaries approximate",
+    "Original historical baseline plogs are absent from the local archive, so exact extra compile seconds across hosts are not established",
+    "Compile intervals overlap device work; do not add them to stage time or infer warm runtime by subtracting them",
+    "No DiT or original full-model baseline was rerun"
+  ]
+}

@@ -33,7 +33,7 @@
     "compat/prob_linear.py": "d251c0589c41d85cabff242e4a4456be9957266e8f9827c8f2fc959d6b3af9a7",
     "compat/prob_linear_reference.py": "9abc026baab3aa591f9839b1ca901d852e86758cf9a7700854f232fef6894dcf",
     "compat/prob_t2va_idle_cpu.py": "6694fc152cdd5899f6d31320de12e9db8068f31dd82e7b64cc4b6340ff1c371e",
-    "compat/sitecustomize.py": "507bb7e5e177d4d665c2f3effb6987722f3a64bddd6d5b980016ba22379532c2",
+    "compat/sitecustomize.py": "a32733549fcb3405ec3f5b421227ffb6170b0e0eeaa9905f9f649b746cb143c5",
     "optimizations-768p/prob_stage_release.py": "869597cde0a9eff9b76fe6d21dc773502a5360599ebfe7e09ce955c5b075f888",
     "optimizations-768p/sitecustomize.py": "a61b0304d0222658de53538ae6e21ef97ec5f623788ca7818958fd9794ae7a9a",
     "optimizations-768p/start-recorded-single.sh": "4e70332eec494a9fd56f68c19394b1daff58f9d9fcd18ea24696448a7dd87be6",
@@ -43,21 +43,39 @@
     "compat/bf16_direct_store/build_store.py": "483b7b5a726435c68d7e4be8cfbb651b44f37798eb67e746ea182c50ffeb347b",
     "compat/bf16_direct_store/direct_store.py": "84e134fdec8732a079825e57d4076439e102ecdf9e8c0a1de96a319de77dbf8d",
     "compat/bf16_direct_store/queued_store.cpp": "c97aac9834211c4abc95c7940c2f2dc247bed1e156e4a94ce177e220b49adadc",
-    "compat/bf16_direct_store/queued_store.py": "daa97817b6a2aba76238069e5e03670733d75b067e82e271a7f1c8b29e001da1"
+    "compat/bf16_direct_store/queued_store.py": "daa97817b6a2aba76238069e5e03670733d75b067e82e271a7f1c8b29e001da1",
+    "compat/prob_native_attention.py": "1cb561f5179eb0105d8349d00ed114d1b59a5b2080e83dec2e38a0cccc0d0b10",
+    "compat/native_attention/__init__.py": "2ee174a0a3a7bdf91eb123fda6c2c83f1e744fc91d76acd9725f6179806333f8",
+    "compat/native_attention/build_native.py": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+    "compat/native_attention/native_operator.py": "d66d9559d1a3664acd3237cdfe3d72e5d823a07ebcf88bc38c875269b985bc82",
+    "compat/native_attention/queued_native.cpp": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b"
   },
   "historical_success_job": "video_gen_afaa94c7f4d54c71aecea9fb67de41b3",
   "runtime_modified_during_repository_slimming": false,
   "fresh_install_and_inference_verified": false,
-  "deployment_version": "0.2-bf16-direct-store",
+  "deployment_version": "0.3-native-attention",
   "baseline_tag": "h3-prob-v0.1-baseline",
-  "release_tag": "h3-prob-v0.2-bf16-direct-store",
+  "release_tag": "h3-prob-v0.3-native-attention",
   "runtime_integration": {
     "optimization": "GIL-safe FP32 to BF16 Attention direct output",
     "default_enabled": true,
     "disable": "H3_PROB_ATTN_DIRECT_STORE=0",
-    "new_qk_softmax_pv_fusion": false,
     "fresh_container_full_model_validation": false,
     "historical_full_run_scope": "Earlier remote experimental overlay; not this packaged runtime",
     "source_notes": "docs/optimizations/bf16-direct-store-20261202/README.md"
+  },
+  "previous_release_tag": "h3-prob-v0.2-bf16-direct-store",
+  "native_attention_integration": {
+    "default_enabled": false,
+    "enable": "H3_PROB_NATIVE_ATTN=1",
+    "disable": "H3_PROB_NATIVE_ATTN=0",
+    "bf16_direct_store_retained": true,
+    "startup_warmup_implemented": false,
+    "continuous_request_weight_reload": false,
+    "fresh_container_full_generation_for_packaged_code": false,
+    "historical_model_evidence": "docs/optimizations/native-attention-20261203/results/full8-result.json",
+    "packaging_evidence": "docs/optimizations/native-attention-20261203/results/packaging-20261203/summary.json",
+    "kernel_scope": "QK, prefix mask, online FP32 Softmax statistics and PV; input/output preparation separate",
+    "reports": "docs/optimizations/native-attention-20261203/README.md"
   }
 }

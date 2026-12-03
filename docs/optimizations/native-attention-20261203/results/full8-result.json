@@ -1,0 +1,272 @@
+{
+  "completed": true,
+  "job_id": "video_gen_6749e77484264765b2459762c6dbefab",
+  "native_only": true,
+  "server_inference_s": 2322.3129164250568,
+  "client_total_s": 2325.9943015691824,
+  "startup_s": 348.0283637046814,
+  "stage_durations": {
+    "MiniMaxH3Pipeline.encode_prompt": 21.71931812702678,
+    "MiniMaxH3Pipeline._encode_local_media": 0.9918039389885962,
+    "MiniMaxH3Pipeline.diffuse": 1640.1828265350778,
+    "MiniMaxH3Pipeline.video_vae.decode_latent": 313.2973759318702,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 330.4032357870601,
+    "MiniMaxH3Pipeline.decode": 647.3853692389093,
+    "queue_wait_ms": 0.8591040968894958,
+    "stage_0_gen_ms": 2321388.979434967
+  },
+  "comparison": {
+    "server_total": {
+      "historical_s": 2776.219719272107,
+      "native_s": 2322.3129164250568,
+      "saved_s": 453.90680284705013,
+      "reduction_percent": 16.349815531389545,
+      "speedup": 1.195454626134444
+    },
+    "MiniMaxH3Pipeline.encode_prompt": {
+      "historical_s": 21.358433621004224,
+      "native_s": 21.71931812702678,
+      "saved_s": -0.3608845060225576,
+      "reduction_percent": -1.6896581108254027,
+      "speedup": 0.9833841696174851
+    },
+    "MiniMaxH3Pipeline._encode_local_media": {
+      "historical_s": 0.8649307158775628,
+      "native_s": 0.9918039389885962,
+      "saved_s": -0.12687322311103344,
+      "reduction_percent": -14.66859955161926,
+      "speedup": 0.8720783230197554
+    },
+    "MiniMaxH3Pipeline.diffuse": {
+      "historical_s": 2489.4441673341207,
+      "native_s": 1640.1828265350778,
+      "saved_s": 849.261340799043,
+      "reduction_percent": 34.11449639814555,
+      "speedup": 1.5177845585623684
+    },
+    "MiniMaxH3Pipeline.video_vae.decode_latent": {
+      "historical_s": 178.70963745913468,
+      "native_s": 313.2973759318702,
+      "saved_s": -134.5877384727355,
+      "reduction_percent": -75.31084522708605,
+      "speedup": 0.5704153663195601
+    },
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": {
+      "historical_s": 42.92670667893253,
+      "native_s": 330.4032357870601,
+      "saved_s": -287.4765291081276,
+      "reduction_percent": -669.6915541606518,
+      "speedup": 0.12992217396623243
+    },
+    "MiniMaxH3Pipeline.decode": {
+      "historical_s": 259.9335313590709,
+      "native_s": 647.3853692389093,
+      "saved_s": -387.4518378798384,
+      "reduction_percent": -149.05804412921793,
+      "speedup": 0.4015128294676455
+    }
+  },
+  "baseline": {
+    "updated_utc": "2026-12-03T07:13:49.062055+00:00",
+    "execution": "Native-only full rerun with pre-VAE DiT/text stage release; retained baseline not rerun",
+    "native_run": "native",
+    "baseline_path": "reports/remote-bf16-gil-20261202/H3_BF16_DIRECT_STORE_GIL_FIXED_20261202/reports/full02-result.json",
+    "baseline_sha256": "59948db155b25dc1910572dba13eee0c882ca50c50be7cfccc8bf20e2ed6b1a7",
+    "baseline_server_inference_s": 2776.219719272107,
+    "baseline_diffuse_s": 2489.4441673341207,
+    "baseline_features": [
+      "FP32-to-BF16 direct store",
+      "queued-store GIL release",
+      "TP8",
+      "768P",
+      "124 frames",
+      "8 steps",
+      "seed 1101"
+    ],
+    "comparison_limits": [
+      "Historical baseline ran on host historical-reference-host; current run is on local host",
+      "Historical baseline used synchronized layer timing and sampled references; current run disables extra sampling/timing",
+      "Historical baseline used pre-VAE DiT/text stage release; decode timing differences must not be attributed to Attention",
+      "Historical baseline modulation FP32 gather was disabled; native run retains the tested FP32 gather optimization"
+    ],
+    "aborted_retained_arm": "retained; no request submitted",
+    "previous_cancelled_native_run": "logs/native-full8-20261203/native",
+    "stage_release": "Same completed-stage CPU transfer as historical baseline, now opt-in via compat/prob_stage_release.py"
+  },
+  "ranks": [
+    {
+      "rank": 0,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 1,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 2,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 3,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 4,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 5,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 6,
+      "native_calls": 400,
+      "fallback_calls": 16
+    },
+    {
+      "rank": 7,
+      "native_calls": 400,
+      "fallback_calls": 16
+    }
+  ],
+  "native_calls_total": 3200,
+  "media_validation": {
+    "path": "LOCAL_EXPERIMENT_ROOT/logs/native-full8-20261203-rerun/native/request/output.mp4",
+    "bytes": 5656162,
+    "server_inference_s": 2322.3129164250568,
+    "client_total_s": 2325.9943015691824,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": 5.166666666666667
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": 5.175
+      }
+    ],
+    "frames": 124,
+    "sizes": [
+      [
+        1344,
+        768
+      ]
+    ],
+    "audio_samples_per_channel": 165600,
+    "first_frame_rgb_std": 36.36072143645727,
+    "peak_memory_mb_api": 29398.0
+  },
+  "output_sha256": "96de748a3012b29f37a38721bbd9289b2f1c2aa0f5c4b69709a04af7c7de87ba",
+  "stage_release": [
+    {
+      "rank": "0",
+      "device": 0,
+      "seconds": 3.668634092900902,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "1",
+      "device": 1,
+      "seconds": 3.6578430810477585,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "2",
+      "device": 2,
+      "seconds": 3.763359575998038,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "3",
+      "device": 3,
+      "seconds": 3.5212792770471424,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "4",
+      "device": 4,
+      "seconds": 3.702234503813088,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "5",
+      "device": 5,
+      "seconds": 3.7125373729504645,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "6",
+      "device": 6,
+      "seconds": 3.3844955328386277,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    },
+    {
+      "rank": "7",
+      "device": 7,
+      "seconds": 3.7874940319452435,
+      "allocated_before_bytes": 26953063424,
+      "allocated_after_bytes": 12230500864,
+      "all_dit_text_cpu": true
+    }
+  ],
+  "sampled_hbm_peak_mb_by_rank": {
+    "0": 31690,
+    "1": 31474,
+    "2": 31474,
+    "3": 31472,
+    "4": 31474,
+    "5": 31474,
+    "6": 31472,
+    "7": 31474
+  },
+  "api_peak_memory_mb": 29398.0,
+  "source_snapshot_hashes_verified": true,
+  "service_stop": {
+    "server_pid": 3151796,
+    "server_returncode": 0,
+    "stopped_at_unix": 1796285008.6154926,
+    "reason": "Experiment client finished or supervisor encountered error."
+  },
+  "remaining_server_group_members": [],
+  "idle_npu_count": 8,
+  "pre_completion_error_matches": [],
+  "shutdown_notes": "CANN TBE manager EOF/ConnectionRefused finalizer tracebacks after successful content download and intentional service termination; service returned 0",
+  "limitations": [
+    "Historical baseline ran on host historical-reference-host; current run is on local host",
+    "Historical baseline used synchronized layer timing and sampled references; current run disables extra sampling/timing",
+    "Historical baseline used pre-VAE DiT/text stage release; decode timing differences must not be attributed to Attention",
+    "Historical baseline modulation FP32 gather was disabled; native run retains the tested FP32 gather optimization",
+    "One request only; pre-VAE CPU transfers require weight reload before serving another request",
+    "Full media decode and finite checks passed; this is not a full-video numerical or visual quality equivalence proof",
+    "Pipeline diffuse scope includes preparation outside the 27:02 denoise progress loop",
+    "NPU samples are 60 seconds apart; observed maxima do not guarantee instantaneous peak capture",
+    "Nested timing scopes overlap; do not add decode and its children"
+  ],
+  "decode_followup_audit": {
+    "report": "DECODE_SLOWDOWN_AUDIT_20261203.md",
+    "summary": "logs/decode-audit-20261203/summary.json",
+    "finding": "First-use CANN compilation/preparation and disk-cache state; audio shape replay 43.674s then 0.191s vs full-run 330.403s; video exact extra latency not fully isolated"
+  }
+}

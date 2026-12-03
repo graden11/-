@@ -65,3 +65,8 @@ if os.environ.get("H3_PROB_T2VA_IDLE_CPU", "0") == "1":
     from prob_t2va_idle_cpu import install as install_t2va_idle_cpu
 
     install_t2va_idle_cpu()
+
+if os.environ.get("H3_PROB_NATIVE_ATTN", "0") == "1":
+    from prob_native_attention import install as install_native_attention
+
+    install_native_attention()
