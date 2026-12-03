@@ -7,10 +7,10 @@ import torch
 import torch_npu
 from torch.utils.cpp_extension import load
 
-from direct_store import DirectStore, ROOT
+from .direct_store import DirectStore, ROOT
 
-OUT = ROOT / 'logs/bf16-queued-store-gil-release-20261202'
-OUT.mkdir(exist_ok=True)
+OUT = ROOT / 'runtime/bf16-direct-store'
+OUT.mkdir(parents=True, exist_ok=True)
 BUILD = OUT / 'extension-build'
 BUILD.mkdir(exist_ok=True)
 NPU = Path(torch_npu.__file__).resolve().parent
@@ -20,7 +20,7 @@ _EXTENSION = None
 def extension():
     global _EXTENSION
     if _EXTENSION is None:
-        _EXTENSION = load(name='prob_queued_store_gil_release_20261202',
+        _EXTENSION = load(name='prob_compat_bf16_store_gil_20261202',
             sources=[str(Path(__file__).with_suffix('.cpp'))],
             extra_include_paths=[str(NPU / 'include'), '/usr/local/Ascend/cann-9.1.0/include'],
             extra_cflags=['-O2', '-g0'],
@@ -44,6 +44,10 @@ class QueuedStore(DirectStore):
             raise ValueError('Expected one NPU device')
         if torch.npu.get_soc_version() != 103 or torch.npu.current_device() != source.device.index:
             raise ValueError('Requires current SoC103 device matching tensors')
+        if source.device.index != self.device:
+            raise ValueError('Kernel belongs to another device')
+        if self.start < 0 or self.start + self.shape[-2] > self.output_shape[-2]:
+            raise ValueError('Target region out of bounds')
         if source.dtype != torch.float32 or destination.dtype != torch.bfloat16:
             raise ValueError('Expected FP32 input and BF16 destination')
         if tuple(source.shape) != self.shape or tuple(destination.shape) != self.output_shape:
@@ -59,6 +63,8 @@ class QueuedStore(DirectStore):
 
     def close(self):
         if not self.closed:
+            if torch.npu.current_device() != self.device:
+                raise ValueError('Close on the owning device')
             torch.npu.synchronize()
             self.check(self.lib.rtDevBinaryUnRegister, self.handle)
             self.closed = True

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "same_stream",
+      "repeats": 12,
+      "passed": true,
+      "per_chunk_synchronization": false
+    },
+    {
+      "case": "secondary_stream",
+      "repeats": 12,
+      "passed": true,
+      "per_chunk_synchronization": false
+    },
+    {
+      "case": "released_inputs",
+      "repeats": 12,
+      "passed": true,
+      "per_chunk_synchronization": false
+    },
+    {
+      "case": "released_output",
+      "repeats": 12,
+      "passed": true,
+      "per_chunk_synchronization": false
+    }
+  ],
+  "new_model_run": false,
+  "mechanism": "OpCommand::RunOpApi, tensor captures, allocator recordStream"
+}

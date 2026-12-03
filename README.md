@@ -1,5 +1,7 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
+**当前版本：v0.2，BF16直接写回已接入根`compat/`。** 部署继续使用本README的同一安装和启动入口，不需要复制优化资料包。支持的受保护FP16 Attention默认使用GIL安全的AI_CORE输出写回；设`H3_PROB_ATTN_DIRECT_STORE=0`可恢复原Cast/cat。[版本演进与历史标签](docs/VERSION_HISTORY.md) · [本项优化、复测和历史结果](docs/optimizations/bf16-direct-store-20261202/README.md)。QK/在线Softmax/PV新融合尚未接入本版本。
+
 ## 1. 项目介绍与适用范围
 
 本仓库提供 **8×Ascend910ProB、运行时 SoC103、aarch64** 上运行 MiniMax-H3 FL2VA 纯文字生成音视频（T2VA）的部署补丁、兼容代码和启动脚本。910B/A2 方案仅作参考；本适配使用独立的 ProB 硬件识别与兼容路径。
@@ -51,13 +53,23 @@
 ```text
 .
 ├── compat/
+│   ├── bf16_direct_store/
+│   │   ├── __init__.py
+│   │   ├── build_store.py
+│   │   ├── direct_store.py
+│   │   ├── queued_store.cpp
+│   │   └── queued_store.py
 │   ├── prob_attention.py
 │   ├── prob_checks.py
+│   ├── prob_direct_output.py
 │   ├── prob_denoise_timing.py
 │   ├── prob_linear.py
 │   ├── prob_linear_reference.py
 │   ├── prob_t2va_idle_cpu.py
 │   └── sitecustomize.py
+├── docs/
+│   ├── VERSION_HISTORY.md
+│   └── optimizations/bf16-direct-store-20261202/
 ├── optimizations-768p/
 │   ├── prob_stage_release.py
 │   ├── sitecustomize.py
@@ -69,6 +81,10 @@
 ├── scripts/
 │   ├── benchmark_baseline_tp8.py
 │   └── smoke_request.py
+├── tests/
+│   ├── check_bf16_direct_store.py
+│   ├── check_bf16_tp8.py
+│   └── probe_queue_lifecycle.py
 ├── .gitignore
 ├── env.sh
 ├── MANIFEST.json
@@ -84,7 +100,9 @@
 
 | 文件 | 解读 |
 | --- | --- |
-| `prob_attention.py` | Attention 适配主体。SoC103 上使用分块计算，Query 每块 128；开启 FP16 后，对 Q/K/V 做二次幂缩放，QK、PV 使用 FP16 矩阵乘，softmax 和缩放恢复使用 FP32，最后返回 BF16。该部署版本仍是各块转 BF16 后 `cat`。 |
+| `prob_attention.py` | Attention 适配主体。SoC103 上使用分块计算，Query 每块128；开启FP16后，对Q/K/V做二次幂缩放，QK、PV使用FP16矩阵乘，softmax和缩放恢复使用FP32。v0.2在满足保护和形状条件时，直接写入预分配BF16输出；关闭开关则逐块转换后cat。 |
+| `prob_direct_output.py` | BF16写回路由、形状/设备缓存及目标块定位，不依赖历史实验目录。 |
+| `bf16_direct_store/` | FP32→BF16整数RNE TIK内核、动态构建/注册及GIL安全的任务队列桥接。Tensor捕获和recordStream保留，生成内容写入`runtime/`。 |
 | `prob_checks.py` | 数值保护。检查 NaN、Inf、FP16 范围及饱和边界，发现异常时报错。 |
 | `prob_denoise_timing.py` | 耗时统计。包装 DiT 各层，记录 QKV、Attention、输出投影、MLP、整层等同步耗时。测量本身会增加同步开销，嵌套计时不能直接相加。 |
 | `prob_linear.py` | Linear 的选择性 FP16 适配。包装 vLLM 的 `UnquantizedLinearMethod.apply`，只处理选定的 H3 QKV、Attention 输出、MLP up/gate、MLP down。保留 BF16 权重，计算时缩放并转 FP16，再恢复输出。 |
@@ -188,6 +206,8 @@
 
 表中的三个测试文件用于回归验证；本次文档更新没有重新运行完整框架测试集。源码校验、依赖检查和推理验收的区别见第 8 节。
 
+`tests/`为当前部署的BF16写回数值、异步生命周期及八rank/HCCL检查。`docs/optimizations/`只保存说明和结果，运行时代码只维护在根`compat/`；旧实验源码快照通过历史标签获取。`runtime/`为首次使用时生成的内核和扩展缓存，不进入Git或校验包。
+
 ## 4. 适配原理与功能开关
 
 ### 4.1 安装补丁与运行时加载的区别
@@ -238,6 +258,7 @@ vLLM 没有源码补丁，但 `prob_linear.py` 会包装其 `UnquantizedLinearMe
 | --- | --- | --- | --- |
 | Attention FP16 | `H3_PROB_ATTN_FP16` | `0` | 设置为 `1` |
 | Attention 数值检查 | `H3_PROB_ATTN_FP16_CHECK` | `0` | 设置为 `1` |
+| BF16直接写回 | `H3_PROB_ATTN_DIRECT_STORE` | `1`，只在受保护FP16及支持形状启用 | 不覆盖用户设置；设`0`恢复旧Cast/cat |
 | QKV FP16 | `H3_PROB_QKV_FP16` | `0` | 设置为 `1` |
 | MLP up/gate FP16 | `H3_PROB_MLP_UP_FP16` | `0` | 设置为 `1` |
 | MLP down FP16 | `H3_PROB_MLP_DOWN_FP16` | `0` | 设置为 `1` |
@@ -720,7 +741,7 @@ python scripts/benchmark_baseline_tp8.py \
 
 ### 8.1 新容器实测证据（2026-11-30）
 
-2026-11-30 从镜像创建独立容器，实测部署包提交为 `3528f1240383e9ae0ab0fad8d9ead16e7de7ddb5`。后续到本次文档整理，锁定依赖、框架补丁、兼容代码和启动脚本不变；文档和文件校验清单随整理更新。复现时仍保存自己实际获取的仓库提交。
+2026-11-30 从镜像创建独立容器，实测部署包提交为 `3528f1240383e9ae0ab0fad8d9ead16e7de7ddb5`。下表对应基础版的当时证据；基础版可通过`h3-prob-v0.1-baseline`标签获取。v0.2增加BF16直接写回并更新身份清单，不能把本次接入追认为那次新容器已验证的runtime。复现时保存自己实际获取的提交或标签。
 
 | 验证项目 | 实际结果 | 边界 |
 | --- | --- | --- |
@@ -769,15 +790,21 @@ python scripts/benchmark_baseline_tp8.py \
 
 该轮解码前阶段释放使每卡 allocator allocated 从约 22.996 GiB 降至 9.285 GiB，减少约 13.711 GiB；此差值包含迁移和衍生缓存清理，不能全部算作权重。各卡同步、搬运、清缓存和记录耗时约 4.52–7.16 秒，八卡并发，不相加；两类 VAE 均完成，没有 OOM。
 
-重新对照历史 `source-snapshot`，七个 `compat/*.py` 文件和 `prob_stage_release.py` 均与当前发布文件逐字节一致；路径和启动编排由打包脚本整理，不能据此声称所有历史目录文件完全相同。九份 CPU 局部参考记录全部通过。
+当时重新对照历史`source-snapshot`，七个`compat/*.py`文件和`prob_stage_release.py`均与基础版发布文件逐字节一致；v0.2的`prob_attention.py`已增加写回路由，不再宣称与旧快照完全相同。路径和启动编排由打包脚本整理，不能据此声称所有历史目录文件完全相同。九份CPU局部参考记录全部通过。
 
 证据包括当次 `request.json`、`status.json`、`validation.json`、`result.json`、服务日志、八卡分层计时和实际 MP4，均已保留于实验归档。记录证明历史版本完成过一次完整生成，但不代表与其他精度路径的最终 latent 或主观画质等价，也不证明持续多请求服务或无诊断热态性能。第 8.1 节的新容器当次仍只验收到首步，二者分别陈述。
 
-### 8.4 本次 README 整理的核查范围
+### 8.4 历史README整理的核查范围
 
 此次只合并说明、调整章节和校验清单，不改变已实测的安装与验收启动命令、依赖、框架补丁或运行代码。核查命令语法、文件与变量引用、固定提交与源码校验记录，并对照新容器安装日志和首步结果。关闭诊断入口另行与原启动器做无模型的参数/环境核对。
 
-本次不重新安装依赖、不运行新的 768P 或完整八步请求，也不声称完整框架测试、所有性能工具或视频质量验证通过。当前部署未包含后来的 Attention 分组输出、FP32 预分配写回和位视图搬运实验。
+该次文档整理没有重新安装依赖、运行新的768P或完整八步请求，也没有声称完整框架测试、所有性能工具或视频质量验证通过。当时基础版不包含后来的Attention分组输出、FP32预分配写回等实验；v0.2接入情况另列如下。
+
+### 8.5 v0.2 BF16写回部署接入
+
+2026-12-03把之前只作为资料发布的BF16写回接入根兼容层，并用待发布runtime复测10类Attention对照、9类异常输入、48次stream/生命周期及八rank/HCCL。验证入口与结果见[BF16接入说明](docs/optimizations/bf16-direct-store-20261202/README.md)。
+
+历史远端实验overlay曾完整生成124帧768P八步音视频，但本次部署接入没有新建干净容器或重跑完整版；不把两种集成方式混作同一验收。`MANIFEST.json`记录本版本文件身份，根`SHA256SUMS`覆盖当前可分发文件。原标签与历史报告保留各自版本和测量口径。
 
 ## 9. 已知限制与常见问题
 

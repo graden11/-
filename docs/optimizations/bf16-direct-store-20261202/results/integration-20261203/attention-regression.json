@@ -1,0 +1,62 @@
+[
+  {
+    "case": "dense",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017398602794855833,
+    "direct_eligible": true
+  },
+  {
+    "case": "causal",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0016394483391195536,
+    "direct_eligible": true
+  },
+  {
+    "case": "bool_mask",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.001765636377967894,
+    "direct_eligible": true
+  },
+  {
+    "case": "additive_mask",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017515185754746199,
+    "direct_eligible": true
+  },
+  {
+    "case": "gqa",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017731121042743325,
+    "direct_eligible": true
+  },
+  {
+    "case": "strided",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017713914858177304,
+    "direct_eligible": true
+  },
+  {
+    "case": "value_width",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017444451805204153,
+    "direct_eligible": false
+  },
+  {
+    "case": "broadcast",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017595862736925483,
+    "direct_eligible": true
+  },
+  {
+    "case": "large_value",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.0017479433445259929,
+    "direct_eligible": true
+  },
+  {
+    "case": "short_query",
+    "bitwise_equal_to_retained": true,
+    "relative_rms_vs_cpu_fp32": 0.001784446882084012,
+    "direct_eligible": false
+  }
+]

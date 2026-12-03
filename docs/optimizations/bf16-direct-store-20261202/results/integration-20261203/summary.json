@@ -1,0 +1,239 @@
+{
+  "passed": true,
+  "single_card": {
+    "passed": true,
+    "device": 1,
+    "attention_cases": 10,
+    "input_guards": 9,
+    "lifecycle_repeats": 48,
+    "model_run": false,
+    "qk_softmax_pv_fusion": false,
+    "runtime_source": "compat/prob_attention.py"
+  },
+  "tp8": {
+    "passed": true,
+    "ranks": [
+      {
+        "rank": 0,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 4,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 5,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 6,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      },
+      {
+        "rank": 7,
+        "bitwise_equal_to_retained": true,
+        "tail_rows": 1,
+        "heads": 7,
+        "hccl_sum": 36,
+        "passed": true
+      }
+    ],
+    "scope": "Small Attention shape with Q129 tail and FP32 HCCL SUM; not full model inference"
+  },
+  "source_identity_checked": 36,
+  "source_identity_mismatches": [],
+  "python_syntax_files": [
+    "verify_sources.py",
+    "compat/prob_checks.py",
+    "compat/prob_denoise_timing.py",
+    "compat/prob_attention.py",
+    "compat/sitecustomize.py",
+    "compat/prob_linear.py",
+    "compat/prob_linear_reference.py",
+    "compat/prob_t2va_idle_cpu.py",
+    "compat/prob_direct_output.py",
+    "optimizations-768p/prob_stage_release.py",
+    "optimizations-768p/sitecustomize.py",
+    "scripts/benchmark_baseline_tp8.py",
+    "scripts/smoke_request.py",
+    "tests/check_bf16_direct_store.py",
+    "tests/probe_queue_lifecycle.py",
+    "tests/check_bf16_tp8.py",
+    "compat/bf16_direct_store/__init__.py",
+    "compat/bf16_direct_store/build_store.py",
+    "compat/bf16_direct_store/direct_store.py",
+    "compat/bf16_direct_store/queued_store.py"
+  ],
+  "shell_syntax_files": [
+    "env.sh",
+    "optimizations-768p/start-recorded-single.sh",
+    "optimizations-768p/start-stage-release.sh"
+  ],
+  "markdown_bash_blocks_checked": 34,
+  "launcher_env_and_args": {
+    "passed": true,
+    "cases": [
+      {
+        "direct_store": "unset",
+        "args": [
+          "serve",
+          "/models/MiniMax-H3/FL2VA",
+          "--omni",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18089",
+          "--trust-remote-code",
+          "--task-type",
+          "fl2va",
+          "--num-gpus",
+          "8",
+          "--tensor-parallel-size",
+          "8",
+          "--usp",
+          "1",
+          "--ring",
+          "1",
+          "--text-encoder-tp-size",
+          "8",
+          "--dtype",
+          "float16",
+          "--vae-parallel-mode",
+          "tile",
+          "--vae-use-tiling",
+          "--vae-patch-parallel-size",
+          "8",
+          "--enforce-eager",
+          "--enable-diffusion-pipeline-profiler",
+          "--diffusion-attention-backend",
+          "TORCH_SDPA"
+        ]
+      },
+      {
+        "direct_store": "0",
+        "args": [
+          "serve",
+          "/models/MiniMax-H3/FL2VA",
+          "--omni",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18089",
+          "--trust-remote-code",
+          "--task-type",
+          "fl2va",
+          "--num-gpus",
+          "8",
+          "--tensor-parallel-size",
+          "8",
+          "--usp",
+          "1",
+          "--ring",
+          "1",
+          "--text-encoder-tp-size",
+          "8",
+          "--dtype",
+          "float16",
+          "--vae-parallel-mode",
+          "tile",
+          "--vae-use-tiling",
+          "--vae-patch-parallel-size",
+          "8",
+          "--enforce-eager",
+          "--enable-diffusion-pipeline-profiler",
+          "--diffusion-attention-backend",
+          "TORCH_SDPA"
+        ]
+      },
+      {
+        "direct_store": "1",
+        "args": [
+          "serve",
+          "/models/MiniMax-H3/FL2VA",
+          "--omni",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18089",
+          "--trust-remote-code",
+          "--task-type",
+          "fl2va",
+          "--num-gpus",
+          "8",
+          "--tensor-parallel-size",
+          "8",
+          "--usp",
+          "1",
+          "--ring",
+          "1",
+          "--text-encoder-tp-size",
+          "8",
+          "--dtype",
+          "float16",
+          "--vae-parallel-mode",
+          "tile",
+          "--vae-use-tiling",
+          "--vae-patch-parallel-size",
+          "8",
+          "--enforce-eager",
+          "--enable-diffusion-pipeline-profiler",
+          "--diffusion-attention-backend",
+          "TORCH_SDPA"
+        ]
+      }
+    ],
+    "model_launched": false
+  },
+  "idle_npu_count_after_tests": 8,
+  "full_model_run": false,
+  "fresh_container_install": false,
+  "native_qk_softmax_pv_fusion": false,
+  "runtime_provenance": {
+    "selected_kernel_package_matches_local_formal_integration": true
+  },
+  "limits": [
+    "No new 768P full generation or clean container install for this exact packaged integration",
+    "Numerical and queue regressions do not establish full video quality equivalence",
+    "Historical remote full-generation evidence used its experiment overlay, not this deployment tree"
+  ]
+}

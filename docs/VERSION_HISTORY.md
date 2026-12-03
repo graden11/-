@@ -1,0 +1,35 @@
+# 部署版本演进
+
+`main`维护唯一一套当前部署代码。每项优化在该代码上独立提交，已发布阶段用不可覆盖的Git标签保存；历史报告位于`docs/optimizations/`，不再提供需要手动拼装的另一套runtime。
+
+| 标签 | 版本内容 | 获取后的运行方式 |
+|---|---|---|
+| `h3-prob-v0.1-baseline` | 原基础部署及已回收的完整8步证据；逐块BF16转换后cat | 按该标签README启动 |
+| `h3-prob-bf16-experiment-20261202` | 上次只发布BF16写回实验资料的原提交，尚未集成 | 仅作历史审阅；其部署runtime仍是基础版 |
+| `h3-prob-v0.2-bf16-direct-store` | 本次把GIL安全的BF16直接写回接入根`compat/`，支持环境变量回退 | 按当前根README启动 |
+
+基础版标签对应`2167a8101f267f96c720e71dedf2da25524e8312`；实验资料标签对应`00c0921beadafe02d9404799c36ff629a27ba780`。v0.2标签对应本次集成提交，不把之前的资料发布追认为已集成。
+
+获取指定版本：
+
+```bash
+git clone --branch h3-prob-v0.2-bf16-direct-store --single-branch https://github.com/graden11/-.git h3-prob
+```
+
+比较版本：
+
+```bash
+git diff h3-prob-v0.1-baseline h3-prob-v0.2-bf16-direct-store -- compat/
+```
+
+已经部署v0.2时，设置`H3_PROB_ATTN_DIRECT_STORE=0`可在同一代码版本恢复原Cast/cat路径。这是运行时回退，不等同于切换到基础版：源码、文档及诊断字段仍属于v0.2。
+
+## v0.2范围
+
+- 原QK/PV矩阵乘、Softmax、mask、缩放及数值检查不变，只替换受保护FP16 Attention的输出整理。
+- 根`compat/prob_attention.py`调用`prob_direct_output.py`及`bf16_direct_store/`，不依赖历史实验目录或其sys.path覆盖。
+- 默认在支持的SoC103 BF16推理形状启用；关掉开关或不满足条件则保留旧路径。
+- 核心转换内核和GIL释放队列来自本机已验证集成版本，构建产物写入忽略的`runtime/`目录。新进程首次形状仍可能编译和注册。
+- 新QK/在线Softmax/PV融合、启动预热和连续请求权重恢复尚未接入本版本。
+
+本次检查结果见[集成说明](optimizations/bf16-direct-store-20261202/README.md)。历史完整生成及性能报告明确保留其当时版本和测量范围，不能由单次打包更新变成新容器完整推理验收。

@@ -1,6 +1,7 @@
-"""Bounded experimental C100 binary launcher; caller orders the NPU stream."""
+"""C100 binary registration shared by queued BF16 output stores."""
 
 import ctypes
+import fcntl
 import json
 from pathlib import Path
 import subprocess
@@ -9,7 +10,7 @@ import sys
 import torch
 
 ROOT = Path(__file__).resolve().parents[2]
-BUILD = ROOT / 'logs/bf16-direct-store-20261130/build'
+BUILD = ROOT / 'runtime/bf16-direct-store/build'
 
 
 class Binary(ctypes.Structure):
@@ -19,6 +20,7 @@ class Binary(ctypes.Structure):
 
 class DirectStore:
     def __init__(self, heads, rows, total_rows, width, start):
+        self.device = torch.npu.current_device()
         if not (heads > 0 and rows > 0 and total_rows >= start + rows and start >= 0
                 and width > 0 and width % 16 == 0):
             raise ValueError('Prototype requires positive dimensions and width divisible by 16')
@@ -35,12 +37,14 @@ class DirectStore:
         name = f'prob_bf16_store_h{heads}_r{rows}_t{total_rows}_w{width}_s{start}'
         metadata_path = BUILD / 'kernel_meta' / (name + '.json')
         BUILD.mkdir(parents=True, exist_ok=True)
-        if not metadata_path.exists():
-            with (BUILD / (name + '.log')).open('w') as log:
-                subprocess.run([sys.executable, str(Path(__file__).with_name('build_store.py')),
-                    '--heads', str(heads), '--rows', str(rows), '--total-rows', str(total_rows),
-                    '--width', str(width), '--start', str(start)], cwd=BUILD, stdout=log,
-                    stderr=subprocess.STDOUT, check=True, timeout=180)
+        with (BUILD / (name + '.lock')).open('a') as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            if not metadata_path.exists():
+                with (BUILD / (name + '.log')).open('w') as log:
+                    subprocess.run([sys.executable, str(Path(__file__).with_name('build_store.py')),
+                        '--heads', str(heads), '--rows', str(rows), '--total-rows', str(total_rows),
+                        '--width', str(width), '--start', str(start)], cwd=BUILD, stdout=log,
+                        stderr=subprocess.STDOUT, check=True, timeout=180)
         self.metadata = json.loads(metadata_path.read_text())
         blob = metadata_path.with_suffix('.o').read_bytes()
         self.buffer = ctypes.create_string_buffer(blob)
@@ -48,8 +52,12 @@ class DirectStore:
         self.handle = ctypes.c_void_p()
         self.stub = ctypes.create_string_buffer(self.metadata['kernelName'].encode())
         self.check(self.lib.rtDevBinaryRegister, ctypes.byref(descriptor), ctypes.byref(self.handle))
-        self.check(self.lib.rtFunctionRegister, self.handle, ctypes.cast(self.stub, ctypes.c_void_p),
-                   self.metadata['kernelName'].encode(), ctypes.cast(self.stub, ctypes.c_void_p), 0)
+        try:
+            self.check(self.lib.rtFunctionRegister, self.handle, ctypes.cast(self.stub, ctypes.c_void_p),
+                       self.metadata['kernelName'].encode(), ctypes.cast(self.stub, ctypes.c_void_p), 0)
+        except Exception:
+            self.check(self.lib.rtDevBinaryUnRegister, self.handle)
+            raise
         self.closed = False
 
     @staticmethod
