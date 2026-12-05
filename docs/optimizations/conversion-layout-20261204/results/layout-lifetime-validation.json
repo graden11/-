@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "residency-roundtrip-0",
+      "passed": true
+    },
+    {
+      "case": "residency-roundtrip-1",
+      "passed": true
+    },
+    {
+      "case": "residency-roundtrip-2",
+      "passed": true
+    },
+    {
+      "case": "async-copy-0",
+      "passed": true
+    },
+    {
+      "case": "async-copy-1",
+      "passed": true
+    },
+    {
+      "case": "async-copy-2",
+      "passed": true
+    },
+    {
+      "case": "async-copy-3",
+      "passed": true
+    },
+    {
+      "case": "async-copy-4",
+      "passed": true
+    },
+    {
+      "case": "async-copy-5",
+      "passed": true
+    },
+    {
+      "case": "async-copy-6",
+      "passed": true
+    },
+    {
+      "case": "async-copy-7",
+      "passed": true
+    },
+    {
+      "case": "async-copy-8",
+      "passed": true
+    },
+    {
+      "case": "async-copy-9",
+      "passed": true
+    },
+    {
+      "case": "async-copy-10",
+      "passed": true
+    },
+    {
+      "case": "async-copy-11",
+      "passed": true
+    },
+    {
+      "case": "async-copy-12",
+      "passed": true
+    },
+    {
+      "case": "async-copy-13",
+      "passed": true
+    },
+    {
+      "case": "async-copy-14",
+      "passed": true
+    },
+    {
+      "case": "async-copy-15",
+      "passed": true
+    }
+  ]
+}

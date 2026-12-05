@@ -1,0 +1,542 @@
+{
+  "ranks": 8,
+  "all_intermediate_and_final_outputs_bitwise_equal": true,
+  "original": {
+    "count": 12,
+    "median_ms": 3070.7810685271397,
+    "min_ms": 3050.7677388377488,
+    "max_ms": 3090.4648459982127,
+    "p25_ms": 3065.8579349983484,
+    "p75_ms": 3081.4214960555546
+  },
+  "candidate": {
+    "count": 12,
+    "median_ms": 2990.8594904700294,
+    "min_ms": 2960.248790914193,
+    "max_ms": 3011.521192966029,
+    "p25_ms": 2979.1024497244507,
+    "p75_ms": 2994.1425183205865
+  },
+  "latency_reduction_percent": 2.6026465669024,
+  "paired_savings_ms": [
+    83.12738290987909,
+    83.98438594304025,
+    90.51894792355597,
+    91.19257098063827,
+    93.04983983747661,
+    62.34369403682649,
+    106.32244311273098,
+    92.31422515586019,
+    68.04968207143247,
+    77.26212590932846,
+    94.75570707581937,
+    84.90257197991014
+  ],
+  "positive_pairs": 12,
+  "samples": [
+    {
+      "label": "pair-0",
+      "candidate": false,
+      "max_rank_ms": 3073.514865944162,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-0",
+      "candidate": true,
+      "max_rank_ms": 2990.387483034283,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-1",
+      "candidate": true,
+      "max_rank_ms": 2985.387820051983,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-1",
+      "candidate": false,
+      "max_rank_ms": 3069.3722059950233,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-2",
+      "candidate": false,
+      "max_rank_ms": 3050.7677388377488,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-2",
+      "candidate": true,
+      "max_rank_ms": 2960.248790914193,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-3",
+      "candidate": true,
+      "max_rank_ms": 2999.2722750175744,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-3",
+      "candidate": false,
+      "max_rank_ms": 3090.4648459982127,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-4",
+      "candidate": false,
+      "max_rank_ms": 3089.4717320334166,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-4",
+      "candidate": true,
+      "max_rank_ms": 2996.42189219594,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-5",
+      "candidate": true,
+      "max_rank_ms": 2991.331497905776,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-5",
+      "candidate": false,
+      "max_rank_ms": 3053.6751919426024,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-6",
+      "candidate": false,
+      "max_rank_ms": 3070.917284116149,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-6",
+      "candidate": true,
+      "max_rank_ms": 2964.594841003418,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-7",
+      "candidate": true,
+      "max_rank_ms": 2973.0753619223833,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-7",
+      "candidate": false,
+      "max_rank_ms": 3065.3895870782435,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-8",
+      "candidate": false,
+      "max_rank_ms": 3079.5708750374615,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-8",
+      "candidate": true,
+      "max_rank_ms": 3011.521192966029,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-9",
+      "candidate": true,
+      "max_rank_ms": 2993.382727028802,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-9",
+      "candidate": false,
+      "max_rank_ms": 3070.6448529381305,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-10",
+      "candidate": false,
+      "max_rank_ms": 3086.973359109834,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-10",
+      "candidate": true,
+      "max_rank_ms": 2992.2176520340145,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-11",
+      "candidate": true,
+      "max_rank_ms": 2981.1114789918065,
+      "peak_allocated_bytes": 29847685120
+    },
+    {
+      "label": "pair-11",
+      "candidate": false,
+      "max_rank_ms": 3066.0140509717166,
+      "peak_allocated_bytes": 29847685120
+    }
+  ],
+  "trace": {
+    "expand_block_original": {
+      "scope_wall_ms": 3086.3270899999998,
+      "kernel_types": {
+        "Swish": {
+          "count": 2,
+          "device_ms": 0.8065479999999999
+        },
+        "Cast": {
+          "count": 1235,
+          "device_ms": 876.9880180000006
+        },
+        "Mul": {
+          "count": 304,
+          "device_ms": 6.221044000000002
+        },
+        "MatMul": {
+          "count": 297,
+          "device_ms": 51.12754900000005
+        },
+        "Add": {
+          "count": 151,
+          "device_ms": 0.6177849999999987
+        },
+        "hcom_allGather_": {
+          "count": 1,
+          "device_ms": 0.03286
+        },
+        "Square": {
+          "count": 148,
+          "device_ms": 2.75213
+        },
+        "ReduceMeanD": {
+          "count": 148,
+          "device_ms": 1.7562799999999996
+        },
+        "Rsqrt": {
+          "count": 148,
+          "device_ms": 0.17775999999999995
+        },
+        "prob_affine_r512_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 146,
+          "device_ms": 93.06951
+        },
+        "prob_affine_r384_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 2,
+          "device_ms": 0.9544490000000001
+        },
+        "ConcatD": {
+          "count": 14,
+          "device_ms": 0.740587
+        },
+        "Equal": {
+          "count": 302,
+          "device_ms": 34.884772000000005
+        },
+        "ReduceAllD": {
+          "count": 1197,
+          "device_ms": 59.100151000000054
+        },
+        "Abs": {
+          "count": 1198,
+          "device_ms": 20.100703000000017
+        },
+        "LessEqual": {
+          "count": 596,
+          "device_ms": 10.201904000000006
+        },
+        "ReduceMaxD": {
+          "count": 303,
+          "device_ms": 25.21146
+        },
+        "RealDiv": {
+          "count": 303,
+          "device_ms": 3.9962789999999995
+        },
+        "Pack": {
+          "count": 96,
+          "device_ms": 0.26228000000000007
+        },
+        "Less": {
+          "count": 301,
+          "device_ms": 5.282456000000007
+        },
+        "BF16FiniteBits": {
+          "count": 296,
+          "device_ms": 6.272773999999997
+        },
+        "AsStrided": {
+          "count": 13,
+          "device_ms": 1.981908
+        },
+        "RmsNorm": {
+          "count": 2,
+          "device_ms": 3.413724
+        },
+        "TileD": {
+          "count": 4,
+          "device_ms": 0.05069
+        },
+        "Slice": {
+          "count": 4,
+          "device_ms": 1.164402
+        },
+        "Transpose": {
+          "count": 13,
+          "device_ms": 2.3213410000000003
+        },
+        "ViewCopy": {
+          "count": 3,
+          "device_ms": 22.342943
+        },
+        "Fill": {
+          "count": 3,
+          "device_ms": 0.0032500000000000003
+        },
+        "MemSet": {
+          "count": 3,
+          "device_ms": 0.0033100000000000004
+        },
+        "PadV3": {
+          "count": 3,
+          "device_ms": 0.42380300000000004
+        },
+        "prob_native_h7_q37760_k37760_v37745_31e0c14493__kernel0": {
+          "count": 1,
+          "device_ms": 1539.902744
+        },
+        "prob_bf16_store_h7_r37760_t37760_w128_s0__kernel0": {
+          "count": 1,
+          "device_ms": 4.879029
+        },
+        "hcom_allReduce_": {
+          "count": 2,
+          "device_ms": 70.648515
+        },
+        "prob_gate_r37760_w5376_g3_s32256_58c08cef78__kernel0": {
+          "count": 2,
+          "device_ms": 81.754807
+        }
+      },
+      "casts": {
+        "FLOAT -> DT_BF16": {
+          "count": 339,
+          "device_ms": 508.18230600000015
+        },
+        "DT_BF16 -> FLOAT": {
+          "count": 291,
+          "device_ms": 361.83852700000006
+        },
+        "INT32 -> FLOAT": {
+          "count": 4,
+          "device_ms": 0.00865
+        },
+        "FLOAT -> FLOAT16": {
+          "count": 303,
+          "device_ms": 3.0503309999999972
+        },
+        "FLOAT16 -> FLOAT": {
+          "count": 296,
+          "device_ms": 3.318228000000002
+        },
+        "INT64 -> FLOAT": {
+          "count": 2,
+          "device_ms": 0.589976
+        }
+      },
+      "synchronization_events": {
+        "aten::_local_scalar_dense": 763,
+        "aten::item": 763,
+        "AscendCL@aclrtSynchronizeDeviceWithTimeout": 2,
+        "AscendCL@aclrtSynchronizeStreamWithTimeout": 97
+      },
+      "kernel_count": 7242
+    },
+    "expand_block_candidate": {
+      "scope_wall_ms": 3024.8015299999997,
+      "kernel_types": {
+        "Swish": {
+          "count": 2,
+          "device_ms": 0.806738
+        },
+        "Cast": {
+          "count": 1087,
+          "device_ms": 810.3332140000003
+        },
+        "Mul": {
+          "count": 304,
+          "device_ms": 6.415116000000005
+        },
+        "MatMul": {
+          "count": 297,
+          "device_ms": 51.11491000000002
+        },
+        "Add": {
+          "count": 151,
+          "device_ms": 0.6182539999999987
+        },
+        "hcom_allGather_": {
+          "count": 1,
+          "device_ms": 0.35207299999999997
+        },
+        "prob_bf16_expand_n2752512_65c4ff99a3__kernel0": {
+          "count": 146,
+          "device_ms": 10.623522999999999
+        },
+        "Square": {
+          "count": 148,
+          "device_ms": 1.6522299999999994
+        },
+        "ReduceMeanD": {
+          "count": 148,
+          "device_ms": 1.749229999999999
+        },
+        "Rsqrt": {
+          "count": 148,
+          "device_ms": 0.17818999999999993
+        },
+        "prob_affine_r512_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 146,
+          "device_ms": 87.12859299999997
+        },
+        "prob_bf16_expand_n2064384_65c4ff99a3__kernel0": {
+          "count": 2,
+          "device_ms": 0.109601
+        },
+        "prob_affine_r384_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 2,
+          "device_ms": 0.8917889999999999
+        },
+        "ConcatD": {
+          "count": 14,
+          "device_ms": 0.7463770000000002
+        },
+        "Equal": {
+          "count": 302,
+          "device_ms": 40.67115500000001
+        },
+        "ReduceAllD": {
+          "count": 1197,
+          "device_ms": 59.100576999999916
+        },
+        "Abs": {
+          "count": 1198,
+          "device_ms": 20.118323000000025
+        },
+        "LessEqual": {
+          "count": 596,
+          "device_ms": 10.189773
+        },
+        "ReduceMaxD": {
+          "count": 303,
+          "device_ms": 25.212093999999983
+        },
+        "RealDiv": {
+          "count": 303,
+          "device_ms": 3.9952200000000024
+        },
+        "Pack": {
+          "count": 96,
+          "device_ms": 0.26267999999999997
+        },
+        "Less": {
+          "count": 301,
+          "device_ms": 5.283086000000004
+        },
+        "BF16FiniteBits": {
+          "count": 296,
+          "device_ms": 6.273930000000005
+        },
+        "AsStrided": {
+          "count": 13,
+          "device_ms": 1.962958
+        },
+        "RmsNorm": {
+          "count": 2,
+          "device_ms": 3.4200039999999996
+        },
+        "TileD": {
+          "count": 4,
+          "device_ms": 0.050359999999999995
+        },
+        "Slice": {
+          "count": 4,
+          "device_ms": 1.163872
+        },
+        "Transpose": {
+          "count": 13,
+          "device_ms": 2.3271640000000002
+        },
+        "ViewCopy": {
+          "count": 3,
+          "device_ms": 22.426102999999998
+        },
+        "Fill": {
+          "count": 3,
+          "device_ms": 0.0030399999999999997
+        },
+        "MemSet": {
+          "count": 3,
+          "device_ms": 0.0033500000000000005
+        },
+        "PadV3": {
+          "count": 3,
+          "device_ms": 0.42373399999999994
+        },
+        "prob_native_h7_q37760_k37760_v37745_31e0c14493__kernel0": {
+          "count": 1,
+          "device_ms": 1517.49218
+        },
+        "prob_bf16_store_h7_r37760_t37760_w128_s0__kernel0": {
+          "count": 1,
+          "device_ms": 4.876479000000001
+        },
+        "hcom_allReduce_": {
+          "count": 2,
+          "device_ms": 66.948358
+        },
+        "prob_gate_r37760_w5376_g3_s32256_58c08cef78__kernel0": {
+          "count": 2,
+          "device_ms": 81.751306
+        }
+      },
+      "casts": {
+        "FLOAT -> DT_BF16": {
+          "count": 339,
+          "device_ms": 517.3972199999998
+        },
+        "DT_BF16 -> FLOAT": {
+          "count": 143,
+          "device_ms": 286.05421899999993
+        },
+        "INT32 -> FLOAT": {
+          "count": 4,
+          "device_ms": 0.008709999999999999
+        },
+        "FLOAT -> FLOAT16": {
+          "count": 303,
+          "device_ms": 2.973159
+        },
+        "FLOAT16 -> FLOAT": {
+          "count": 296,
+          "device_ms": 3.2844599999999984
+        },
+        "INT64 -> FLOAT": {
+          "count": 2,
+          "device_ms": 0.6154459999999999
+        }
+      },
+      "synchronization_events": {
+        "aten::_local_scalar_dense": 763,
+        "aten::item": 763,
+        "AscendCL@aclrtSynchronizeDeviceWithTimeout": 2,
+        "AscendCL@aclrtSynchronizeStreamWithTimeout": 97
+      },
+      "kernel_count": 7242
+    }
+  },
+  "removed_bf16_to_fp32_casts": 148,
+  "synchronization_events_identical": true
+}

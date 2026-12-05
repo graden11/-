@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "all-high-bits-low-0",
+      "bitwise_equal": true
+    },
+    {
+      "case": "all-high-bits-low-1",
+      "bitwise_equal": true
+    },
+    {
+      "case": "all-high-bits-low-32767",
+      "bitwise_equal": true
+    },
+    {
+      "case": "all-high-bits-low-32768",
+      "bitwise_equal": true
+    },
+    {
+      "case": "all-high-bits-low-32769",
+      "bitwise_equal": true
+    },
+    {
+      "case": "all-high-bits-low-65535",
+      "bitwise_equal": true
+    },
+    {
+      "case": "round-512-2688",
+      "bitwise_equal": true
+    },
+    {
+      "case": "round-512-3584",
+      "bitwise_equal": true
+    },
+    {
+      "case": "round-512-5376",
+      "bitwise_equal": true
+    },
+    {
+      "case": "round-384-5376",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-32-256-512",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-output-stride-32-256",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-37760-1792-3584",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-output-stride-37760-1792",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-37760-896-2688",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-output-stride-37760-896",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-264320-96-128",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-output-stride-264320-96",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-264320-32-128",
+      "bitwise_equal": true
+    },
+    {
+      "case": "copy-output-stride-264320-32",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-0",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-1",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-2",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-3",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-4",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-5",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-6",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-7",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-8",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-9",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-10",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-11",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-12",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-13",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-14",
+      "bitwise_equal": true
+    },
+    {
+      "case": "async-round-15",
+      "bitwise_equal": true
+    }
+  ]
+}

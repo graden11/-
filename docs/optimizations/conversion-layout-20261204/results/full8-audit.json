@@ -1,0 +1,427 @@
+{
+  "completed": true,
+  "server_inference_s": 1399.7195022460073,
+  "stage_durations": {
+    "MiniMaxH3Pipeline.encode_prompt": 22.14958821912296,
+    "MiniMaxH3Pipeline._encode_local_media": 0.990333282854408,
+    "MiniMaxH3Pipeline.diffuse": 1213.542149350047,
+    "MiniMaxH3Pipeline.video_vae.decode_latent": 108.43646427593194,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 46.40253662900068,
+    "MiniMaxH3Pipeline.decode": 158.39153149398044,
+    "queue_wait_ms": 0.9061640594154596,
+    "stage_0_gen_ms": 1398410.6726646423
+  },
+  "media": {
+    "path": "/opt/h3-prob/logs/cumulative-acceptance-20261204/full8/request/output.mp4",
+    "bytes": 5733879,
+    "num_inference_steps": 8,
+    "server_inference_s": 1399.7195022460073,
+    "client_total_s": 1410.7064033839852,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": 5.166666666666667
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": 5.175
+      }
+    ],
+    "frames": 124,
+    "sizes": [
+      [
+        1344,
+        768
+      ]
+    ],
+    "audio_samples_per_channel": 165600,
+    "first_frame_rgb_std": 36.30749144065641,
+    "peak_memory_mb_api": 29138.0,
+    "5090_reference_s": 60.582,
+    "ratio_vs_5090": 23.104544291142705
+  },
+  "startup_s": 330.3817181587219,
+  "ranks": {
+    "0": {
+      "pid": 3260146,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.775896906852722,
+      "step_boundaries_s": [
+        19.29971194267273,
+        9.561463594436646,
+        7.894332408905029,
+        7.879485368728638,
+        8.049263715744019,
+        7.933992862701416,
+        7.593925476074219
+      ],
+      "release": {
+        "rank": "0",
+        "device": 0,
+        "seconds": 3.5322386100888252,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260146_20261204083344883.log",
+          "sha256": "88152fc965ab0062816a25688b3dcadf46683d2efdfee88b3f186f0fb469d061"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260146_20261204090112476.log",
+          "sha256": "2db6a9c4ad78d3cf3e65d50c4fac99f54892d997b5527c8f7724fa4fdee672ad"
+        }
+      ]
+    },
+    "2": {
+      "pid": 3260148,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.775184750556946,
+      "step_boundaries_s": [
+        19.304032802581787,
+        9.56653904914856,
+        7.893533706665039,
+        7.880355358123779,
+        8.04962968826294,
+        7.934867858886719,
+        7.597647190093994
+      ],
+      "release": {
+        "rank": "2",
+        "device": 2,
+        "seconds": 3.5956604671664536,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260148_20261204083344806.log",
+          "sha256": "3933b77f93d08d138afce01085c73262c92dd8742ed37de1f772066e997e9204"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260148_20261204090109994.log",
+          "sha256": "b999d4cc90191aed36e8aaf0d542d6bc77ab4ebe62856da771462b23016a9fac"
+        }
+      ]
+    },
+    "1": {
+      "pid": 3260147,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.7753597497940063,
+      "step_boundaries_s": [
+        19.31093406677246,
+        9.564626455307007,
+        7.8931803703308105,
+        7.8720703125,
+        8.050394296646118,
+        7.935158967971802,
+        7.595123052597046
+      ],
+      "release": {
+        "rank": "1",
+        "device": 1,
+        "seconds": 3.393565740901977,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260147_20261204083344723.log",
+          "sha256": "df4381dd65e1c2b3638da0627a19c11eb19cafcc603e819a9553702852ca4203"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260147_20261204090112409.log",
+          "sha256": "7c730369d2b8b2e690000ccaf0bae33fb7669016d4f62c89a206587a593b98dd"
+        }
+      ]
+    },
+    "5": {
+      "pid": 3260151,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.7756298780441284,
+      "step_boundaries_s": [
+        19.301854133605957,
+        9.568016290664673,
+        7.893561124801636,
+        7.8790059089660645,
+        8.049182415008545,
+        7.933483839035034,
+        7.595165252685547
+      ],
+      "release": {
+        "rank": "5",
+        "device": 5,
+        "seconds": 3.4735522370319813,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260151_20261204083344704.log",
+          "sha256": "f8020e720f33869804f7aa558cc02078fb9baa4fc15cbfd6a515fc1dc8e9a212"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260151_20261204090114200.log",
+          "sha256": "9bc05c046c0ca8b10f596a51fd3fa8b6d977b8c424245968752ba1435c98d019"
+        }
+      ]
+    },
+    "3": {
+      "pid": 3260149,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.7757151126861572,
+      "step_boundaries_s": [
+        19.304420948028564,
+        9.564595222473145,
+        7.892132520675659,
+        7.878192901611328,
+        8.049860954284668,
+        7.93544602394104,
+        7.594776630401611
+      ],
+      "release": {
+        "rank": "3",
+        "device": 3,
+        "seconds": 3.4732316159643233,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260149_20261204083344746.log",
+          "sha256": "9efd885cb1ebc2863ede76cdf80421d04c72db1066f13e0a1e18f2229584eb90"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260149_20261204090111082.log",
+          "sha256": "6d54846d980b9e2b3afcd3a4723b8ba45fca2cc0c669a18f2b752a2d865b7c57"
+        }
+      ]
+    },
+    "4": {
+      "pid": 3260150,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.7756327390670776,
+      "step_boundaries_s": [
+        19.3044695854187,
+        9.56669306755066,
+        7.891165018081665,
+        7.878959894180298,
+        8.051204681396484,
+        7.935729503631592,
+        7.596330165863037
+      ],
+      "release": {
+        "rank": "4",
+        "device": 4,
+        "seconds": 3.3249289381783456,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260150_20261204083344862.log",
+          "sha256": "8ff8a3536fb76e6acda18f08d1aed3ff10ecb379c4e88607e8b4fb6bf84ea16b"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260150_20261204090112619.log",
+          "sha256": "a35655b18da43433e0aeed37382b077afa4995c953ad5af226240840b175d0c8"
+        }
+      ]
+    },
+    "7": {
+      "pid": 3260153,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.77605938911438,
+      "step_boundaries_s": [
+        19.29461932182312,
+        9.564755201339722,
+        7.893289089202881,
+        7.873072147369385,
+        8.053516387939453,
+        7.935280799865723,
+        7.595972061157227
+      ],
+      "release": {
+        "rank": "7",
+        "device": 7,
+        "seconds": 3.3900490240193903,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260153_20261204083344740.log",
+          "sha256": "979e28e1f8532fb6d73c1eb4e776a03eedd8ee9ce72f1db64fb653a299b73a82"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260153_20261204090112634.log",
+          "sha256": "87e931b39fb91b0461ca225b1eb6e645c3d7c930b7545b806f62c8eafe2ac41d"
+        }
+      ]
+    },
+    "6": {
+      "pid": 3260152,
+      "attention_calls": 400,
+      "regular_layer_interval_median_s": 2.7756292819976807,
+      "step_boundaries_s": [
+        19.30331254005432,
+        9.565465688705444,
+        7.894788026809692,
+        7.8788275718688965,
+        8.049905061721802,
+        7.933391094207764,
+        7.595807075500488
+      ],
+      "release": {
+        "rank": "6",
+        "device": 6,
+        "seconds": 3.653554426971823,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 30553407488,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 30553407488,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/root/ascend/log/run/plog/plog-3260152_20261204083344747.log",
+          "sha256": "601eb0e4e798f8327d02863affc56bc13e3a02b8e8b34c38c02708b1349e80d7"
+        },
+        {
+          "path": "/root/ascend/log/debug/plog/plog-3260152_20261204090113037.log",
+          "sha256": "ae7c5b92e3f22060f2874723ee96f3b6cdc6d3f7eeae7c13a0cfe0d243c6a4b7"
+        }
+      ]
+    }
+  },
+  "sampled_hbm_peak_mb": {
+    "0": 31844,
+    "1": 31628,
+    "2": 31626,
+    "3": 31626,
+    "4": 31628,
+    "5": 31628,
+    "6": 31628,
+    "7": 31628
+  },
+  "comparison": {
+    "server_inference_s": {
+      "historical_s": 1581.7954176210333,
+      "current_s": 1399.7195022460073,
+      "saved_s": 182.07591537502594,
+      "reduction_percent": 11.510712026771575
+    },
+    "MiniMaxH3Pipeline.encode_prompt": {
+      "historical_s": 21.841684865998104,
+      "current_s": 22.14958821912296,
+      "saved_s": -0.30790335312485695,
+      "reduction_percent": -1.4097051349925005
+    },
+    "MiniMaxH3Pipeline._encode_local_media": {
+      "historical_s": 0.8714588861912489,
+      "current_s": 0.990333282854408,
+      "saved_s": -0.11887439666315913,
+      "reduction_percent": -13.64084967710928
+    },
+    "MiniMaxH3Pipeline.diffuse": {
+      "historical_s": 1384.317218489945,
+      "current_s": 1213.542149350047,
+      "saved_s": 170.77506913989782,
+      "reduction_percent": 12.336411543459992
+    },
+    "MiniMaxH3Pipeline.video_vae.decode_latent": {
+      "historical_s": 123.87493471195921,
+      "current_s": 108.43646427593194,
+      "saved_s": 15.438470436027274,
+      "reduction_percent": 12.462949402900314
+    },
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": {
+      "historical_s": 43.415158943040296,
+      "current_s": 46.40253662900068,
+      "saved_s": -2.9873776859603822,
+      "reduction_percent": -6.880955313050352
+    },
+    "MiniMaxH3Pipeline.decode": {
+      "historical_s": 170.71854777703993,
+      "current_s": 158.39153149398044,
+      "saved_s": 12.327016283059493,
+      "reduction_percent": 7.220666086709393
+    },
+    "queue_wait_ms": {
+      "historical_s": 1.0093951132148504,
+      "current_s": 0.9061640594154596,
+      "saved_s": 0.10323105379939079,
+      "reduction_percent": 10.227021356444588
+    },
+    "stage_0_gen_ms": {
+      "historical_s": 1580718.0161476135,
+      "current_s": 1398410.6726646423,
+      "saved_s": 182307.3434829712,
+      "reduction_percent": 11.533198307391634
+    }
+  },
+  "output_sha256": "0a7083615e87824fc623f4e9ddbf7290f02df9130bcb1d8209a0900b9077e021",
+  "source_snapshot_hashes_verified": true,
+  "limits": [
+    "Historical reference is a single different-process run with different cache state.",
+    "Decode changes cannot be attributed to denoising changes.",
+    "Media validity does not establish full-output numerical equivalence.",
+    "Host interval logs are not exclusive device timings.",
+    "Sampled HBM may miss transient peaks; allocator metrics exclude some external allocations."
+  ]
+}

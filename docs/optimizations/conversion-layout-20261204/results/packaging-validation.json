@@ -1,0 +1,11 @@
+{
+  "files": 158,
+  "python_checked": 61,
+  "shell_checked": 4,
+  "markdown_blocks_checked": 46,
+  "forbidden_artifacts": false,
+  "host_path_residue": false,
+  "checksums": true,
+  "npu_integration_test": "passed tests/validate_integration.py",
+  "source_evidence": "existing TP8 and full 8-step records"
+}

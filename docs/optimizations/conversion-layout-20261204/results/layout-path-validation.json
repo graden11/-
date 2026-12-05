@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "blocks.1.attn.qkv_proj",
+      "bitwise_equal": true
+    },
+    {
+      "case": "blocks.1.attn.out_proj",
+      "bitwise_equal": true
+    },
+    {
+      "case": "blocks.1.mlp.fc1",
+      "bitwise_equal": true
+    },
+    {
+      "case": "blocks.1.mlp.fc2",
+      "bitwise_equal": true
+    },
+    {
+      "case": "mlp-layout",
+      "bitwise_equal": true
+    },
+    {
+      "case": "qk-layout",
+      "bitwise_equal": true
+    }
+  ]
+}

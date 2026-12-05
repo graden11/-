@@ -47,3 +47,7 @@ git diff h3-prob-v0.1-baseline h3-prob-v0.2-bf16-direct-store -- compat/
 git clone --branch h3-prob-v0.3-native-attention --single-branch https://github.com/graden11/-.git h3-prob
 git diff h3-prob-v0.2-bf16-direct-store h3-prob-v0.3-native-attention -- compat/
 ```
+
+## v0.4 — 转换与布局优化（2026-12-04）
+
+在 v0.3 native Attention 之上增加默认关闭的 Linear 输出转换、MLP/QK 布局复制、Norm 输入展开和最终 Norm 行分块；保留 v0.3 Attention 内核、BF16 直接写回、旧 tag 与回退路径。详细验收见 `docs/optimizations/conversion-layout-20261204/README.md`。

@@ -1,6 +1,6 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
-**当前版本：v0.3，完整融合Attention已接入根`compat/`，默认关闭。** 部署继续使用同一安装和启动入口；`H3_PROB_NATIVE_ATTN=1`启用支持形状的QK/在线Softmax/PV融合，不支持情况回退。v0.2的GIL安全BF16直接写回仍默认启用，设`H3_PROB_ATTN_DIRECT_STORE=0`可关闭输出写回优化。[版本演进](docs/VERSION_HISTORY.md) · [融合Attention总结、完整8步数据及编译核查](docs/optimizations/native-attention-20261203/README.md) · [BF16写回历史](docs/optimizations/bf16-direct-store-20261202/README.md)。
+**当前版本：v0.4，转换与布局优化已接入根`compat/`，新增路径默认关闭。** 部署继续使用同一安装和启动入口；`H3_PROB_NATIVE_ATTN=1`启用支持形状的QK/在线Softmax/PV融合，不支持情况回退。v0.2的GIL安全BF16直接写回仍默认启用，设`H3_PROB_ATTN_DIRECT_STORE=0`可关闭输出写回优化。[版本演进](docs/VERSION_HISTORY.md) · [v0.4转换与布局优化](docs/optimizations/conversion-layout-20261204/README.md) · [融合Attention总结、完整8步数据及编译核查](docs/optimizations/native-attention-20261203/README.md) · [BF16写回历史](docs/optimizations/bf16-direct-store-20261202/README.md)。
 
 ## 1. 项目介绍与适用范围
 
@@ -860,3 +860,8 @@ H3_PROB_NATIVE_ATTN=1 H3_PROB_ATTN_DIRECT_STORE=1 \
 安装或启动失败时，保留容器名称、镜像身份、仓库提交、执行命令、完整报错、包版本、源码校验和 `npu-smi info`。`/experiment-data` 下保留服务日志、placement、阶段释放、分层计时、数值诊断及局部参考结果；关闭某项诊断后对应文件不再生成，不代表程序一定失败。
 
 报告问题时区分 CANN、torch_npu、vLLM、vLLM-Ascend、vLLM-Omni 的职责，注明已复现原因和未验证判断。记录现场后再决定算子、依赖、精度、并行、卸载和超时的调整，不静默改变后继续声称复现同一环境。
+
+
+### v0.4 转换与布局开关
+
+可显式启用 `H3_PROB_LINEAR_OUTPUT_CORE=1`、`H3_PROB_MLP_LAYOUT_CORE=1`、`H3_PROB_QK_LAYOUT_CORE=1`、`H3_PROB_NORM_INPUT_CORE=1` 和 `H3_PROB_FINAL_NORM_CHUNK_ROWS=8192`。它们默认关闭，不满足 SoC103、BF16、连续/对齐布局或推理条件时回退原实现；必要的 BF16 舍入、FP32 数学、finite 检查和解码前权重卸载保持不变。

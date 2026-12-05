@@ -1,0 +1,3743 @@
+{
+  "ranks": [
+    {
+      "rank": 0,
+      "pid": 2907015,
+      "boundary_seconds": 19.153640747070312,
+      "boundary_start_unix": 1796372485.6826537,
+      "boundary_end_unix": 1796372504.8362944,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6886854,
+          "ended_unix": 1796372485.7375393,
+          "seconds": 0.04886252502910793,
+          "queue_drain_seconds": 0.0009172551799565554,
+          "submit_seconds": 0.04702177597209811,
+          "wait_seconds": 0.0009234938770532608,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.690562,
+          "ended_unix": 1796372485.6965024,
+          "seconds": 0.005927599035203457,
+          "queue_drain_seconds": 0.0009450949728488922,
+          "submit_seconds": 0.003238955046981573,
+          "wait_seconds": 0.0017435490153729916,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.6975265,
+          "ended_unix": 1796372485.7011216,
+          "seconds": 0.0035524468403309584,
+          "queue_drain_seconds": 0.0009572140406817198,
+          "submit_seconds": 0.0015931979287415743,
+          "wait_seconds": 0.0010020348709076643,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.702194,
+          "ended_unix": 1796372485.7241485,
+          "seconds": 0.021979026030749083,
+          "queue_drain_seconds": 0.0015531571116298437,
+          "submit_seconds": 0.01924813282676041,
+          "wait_seconds": 0.0011777360923588276,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.7253053,
+          "ended_unix": 1796372485.7296379,
+          "seconds": 0.004347210982814431,
+          "queue_drain_seconds": 0.0009921949822455645,
+          "submit_seconds": 0.0023968021851032972,
+          "wait_seconds": 0.0009582138154655695,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.730607,
+          "ended_unix": 1796372485.7355995,
+          "seconds": 0.003414815990254283,
+          "queue_drain_seconds": 0.0009459638968110085,
+          "submit_seconds": 0.0013908471446484327,
+          "wait_seconds": 0.0010780049487948418,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372491.730877,
+          "ended_unix": 1796372492.3204896,
+          "seconds": 0.5897308972198516,
+          "queue_drain_seconds": 0.0013034860603511333,
+          "submit_seconds": 0.5869232041295618,
+          "wait_seconds": 0.0015042070299386978,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372492.8829718,
+          "ended_unix": 1796372493.0304835,
+          "seconds": 0.14765733992680907,
+          "queue_drain_seconds": 0.0013223858550190926,
+          "submit_seconds": 0.1450295380782336,
+          "wait_seconds": 0.0013054159935563803,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.4956675,
+          "ended_unix": 1796372498.0674136,
+          "seconds": 3.571855454938486,
+          "queue_drain_seconds": 0.0012355460785329342,
+          "submit_seconds": 3.5693252829369158,
+          "wait_seconds": 0.001294625923037529,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.0708513,
+          "ended_unix": 1796372498.7729013,
+          "seconds": 0.7020640978589654,
+          "queue_drain_seconds": 0.0016211578622460365,
+          "submit_seconds": 0.6992735140956938,
+          "wait_seconds": 0.0011694259010255337,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9975789,
+          "ended_unix": 1796372504.8362944,
+          "seconds": 3.838819758966565,
+          "queue_drain_seconds": 0.0011988559272140265,
+          "submit_seconds": 3.836401987122372,
+          "wait_seconds": 0.001218915916979313,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.0011568069458007812,
+        "transformer_to_video_solver_including_selection_and_x0": 5.990938186645508,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.5624821186065674,
+        "audio_solver_to_next_input_prepare": 1.465183973312378,
+        "next_input_to_transformer": 0.0011637210845947266
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 9.587690275,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.203053877,
+          "ended_unix": 1796372485.897603
+        },
+        {
+          "op": "Add",
+          "seconds": 0.166907664,
+          "ended_unix": 1796372486.068708
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.190276376,
+          "ended_unix": 1796372486.267193
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.144701226,
+          "ended_unix": 1796372486.416387
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.359086028,
+          "ended_unix": 1796372486.780223
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13807286400000002,
+          "ended_unix": 1796372486.92146
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.143701951,
+          "ended_unix": 1796372487.067825
+        },
+        {
+          "op": "Add",
+          "seconds": 0.148515544,
+          "ended_unix": 1796372487.21889
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.387697835,
+          "ended_unix": 1796372487.623309
+        },
+        {
+          "op": "Add",
+          "seconds": 0.135183751,
+          "ended_unix": 1796372487.762066
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.146915457,
+          "ended_unix": 1796372487.911588
+        },
+        {
+          "op": "Add",
+          "seconds": 0.142668826,
+          "ended_unix": 1796372488.056946
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14188939199999998,
+          "ended_unix": 1796372488.201391
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.17458983,
+          "ended_unix": 1796372488.378418
+        },
+        {
+          "op": "Add",
+          "seconds": 0.151348718,
+          "ended_unix": 1796372488.534781
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.14970405,
+          "ended_unix": 1796372488.689954
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.170819522,
+          "ended_unix": 1796372488.863596
+        },
+        {
+          "op": "Add",
+          "seconds": 0.18314182099999998,
+          "ended_unix": 1796372489.052402
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.154758615,
+          "ended_unix": 1796372489.211605
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.151362248,
+          "ended_unix": 1796372489.366103
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.138037465,
+          "ended_unix": 1796372489.506735
+        },
+        {
+          "op": "Index",
+          "seconds": 0.153938971,
+          "ended_unix": 1796372489.861603
+        },
+        {
+          "op": "Index",
+          "seconds": 0.145032497,
+          "ended_unix": 1796372490.010728
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.125384003,
+          "ended_unix": 1796372490.140916
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.135473142,
+          "ended_unix": 1796372490.281051
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.130816129,
+          "ended_unix": 1796372490.421993
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.173665246,
+          "ended_unix": 1796372490.600828
+        },
+        {
+          "op": "Less",
+          "seconds": 0.1391313,
+          "ended_unix": 1796372490.74282
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.134242786,
+          "ended_unix": 1796372490.879449
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.13726212000000002,
+          "ended_unix": 1796372491.019005
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.12688201,
+          "ended_unix": 1796372491.148082
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.143263189,
+          "ended_unix": 1796372491.293945
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.13507929,
+          "ended_unix": 1796372491.43167
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.140966388,
+          "ended_unix": 1796372491.575215
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14227417399999998,
+          "ended_unix": 1796372491.719996
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.14020092399999998,
+          "ended_unix": 1796372491.887347
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14305178799999999,
+          "ended_unix": 1796372492.032751
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.138060954,
+          "ended_unix": 1796372492.173264
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.13301657,
+          "ended_unix": 1796372492.308859
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.11715585299999999,
+          "ended_unix": 1796372492.439199
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.138491546,
+          "ended_unix": 1796372492.587359
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.142451545,
+          "ended_unix": 1796372492.733689
+        },
+        {
+          "op": "Add",
+          "seconds": 0.142178714,
+          "ended_unix": 1796372492.878942
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.139922004,
+          "ended_unix": 1796372493.026022
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.15172135,
+          "ended_unix": 1796372498.923613
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.14637759500000003,
+          "ended_unix": 1796372499.072509
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.141563781,
+          "ended_unix": 1796372499.216453
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.144454745,
+          "ended_unix": 1796372499.363407
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.144666316,
+          "ended_unix": 1796372499.51075
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.17447541,
+          "ended_unix": 1796372499.688028
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14155416099999998,
+          "ended_unix": 1796372499.834556
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.147253129,
+          "ended_unix": 1796372499.986214
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.133919744,
+          "ended_unix": 1796372500.122869
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.14863843499999999,
+          "ended_unix": 1796372500.274103
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.1433354,
+          "ended_unix": 1796372500.420904
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.172759911,
+          "ended_unix": 1796372500.596691
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13982663199999998,
+          "ended_unix": 1796372500.741262
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.14937565900000002,
+          "ended_unix": 1796372501.151732
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14859112400000002,
+          "ended_unix": 1796372501.302688
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.154911895,
+          "ended_unix": 1796372501.461386
+        },
+        {
+          "op": "Add",
+          "seconds": 0.147289588,
+          "ended_unix": 1796372501.612542
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.136601197,
+          "ended_unix": 1796372501.754624
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907015_20261204082152500.log",
+          "sha256": "6f1482d28b4d046d533a7af22d3950e297ecdfa60197c90c8d54b8ecd6c49451"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907015_20261204081350128.log",
+          "sha256": "c12aa77ec405aa50827c7f5c3af836cb68b0620d1dc52d6a94328141acfacb3a"
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "pid": 2907016,
+      "boundary_seconds": 19.153603553771973,
+      "boundary_start_unix": 1796372485.6828372,
+      "boundary_end_unix": 1796372504.8364408,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6884446,
+          "ended_unix": 1796372485.7432168,
+          "seconds": 0.054774994030594826,
+          "queue_drain_seconds": 0.0009116039145737886,
+          "submit_seconds": 0.05293193506076932,
+          "wait_seconds": 0.0009314550552517176,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30310137856
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.6902833,
+          "ended_unix": 1796372485.6964679,
+          "seconds": 0.006163839949294925,
+          "queue_drain_seconds": 0.0009247639682143927,
+          "submit_seconds": 0.003521867096424103,
+          "wait_seconds": 0.0017172088846564293,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30310137856
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.6974778,
+          "ended_unix": 1796372485.701115,
+          "seconds": 0.003634408116340637,
+          "queue_drain_seconds": 0.0009729149751365185,
+          "submit_seconds": 0.0016983980312943459,
+          "wait_seconds": 0.0009630951099097729,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30310137856
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.702101,
+          "ended_unix": 1796372485.7308936,
+          "seconds": 0.028778458014130592,
+          "queue_drain_seconds": 0.0015722168609499931,
+          "submit_seconds": 0.025953065138310194,
+          "wait_seconds": 0.0012531760148704052,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30310137856
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.732057,
+          "ended_unix": 1796372485.7365837,
+          "seconds": 0.004540331894531846,
+          "queue_drain_seconds": 0.0010435748845338821,
+          "submit_seconds": 0.0025641820393502712,
+          "wait_seconds": 0.0009325749706476927,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30310137856
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.7375245,
+          "ended_unix": 1796372485.7413132,
+          "seconds": 0.003257886040955782,
+          "queue_drain_seconds": 0.0009177250321954489,
+          "submit_seconds": 0.0013628259766846895,
+          "wait_seconds": 0.0009773350320756435,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30310137856
+        },
+        "video-solver": {
+          "entered_unix": 1796372492.0144432,
+          "ended_unix": 1796372492.8250375,
+          "seconds": 0.8107182299718261,
+          "queue_drain_seconds": 0.0013143059331923723,
+          "submit_seconds": 0.8076699459925294,
+          "wait_seconds": 0.001733978046104312,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30310137856
+        },
+        "audio-solver": {
+          "entered_unix": 1796372493.626288,
+          "ended_unix": 1796372493.8263314,
+          "seconds": 0.2002243830356747,
+          "queue_drain_seconds": 0.001375705935060978,
+          "submit_seconds": 0.19754888117313385,
+          "wait_seconds": 0.0012997959274798632,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30310137856
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.496128,
+          "ended_unix": 1796372498.5076249,
+          "seconds": 4.011612880975008,
+          "queue_drain_seconds": 0.0012573858257383108,
+          "submit_seconds": 4.009102969197556,
+          "wait_seconds": 0.0012525259517133236,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30310137856
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.511156,
+          "ended_unix": 1796372498.771843,
+          "seconds": 0.2606972740031779,
+          "queue_drain_seconds": 0.0015583769418299198,
+          "submit_seconds": 0.25796020100824535,
+          "wait_seconds": 0.0011786960531026125,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30310137856,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30312235008
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9976149,
+          "ended_unix": 1796372504.8364408,
+          "seconds": 3.838965500006452,
+          "queue_drain_seconds": 0.0012402059510350227,
+          "submit_seconds": 3.8363367069978267,
+          "wait_seconds": 0.0013885870575904846,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30312235008,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30312235008
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.001163482666015625,
+        "transformer_to_video_solver_including_selection_and_x0": 6.268992185592651,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.8012504577636719,
+        "audio_solver_to_next_input_prepare": 0.6697967052459717,
+        "next_input_to_transformer": 0.0011777877807617188
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 10.716327885,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.284201707,
+          "ended_unix": 1796372485.978673
+        },
+        {
+          "op": "Add",
+          "seconds": 0.141105209,
+          "ended_unix": 1796372486.123848
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.14286196799999998,
+          "ended_unix": 1796372486.272194
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.208948516,
+          "ended_unix": 1796372486.48587
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.39987433299999997,
+          "ended_unix": 1796372486.89031
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14198671300000001,
+          "ended_unix": 1796372487.035463
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.17247083000000002,
+          "ended_unix": 1796372487.211078
+        },
+        {
+          "op": "Add",
+          "seconds": 0.165214794,
+          "ended_unix": 1796372487.378969
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.38451144,
+          "ended_unix": 1796372487.780286
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13667839799999998,
+          "ended_unix": 1796372487.920508
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.133759953,
+          "ended_unix": 1796372488.056934
+        },
+        {
+          "op": "Add",
+          "seconds": 0.141906123,
+          "ended_unix": 1796372488.201304
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.142623647,
+          "ended_unix": 1796372488.346521
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.17667325,
+          "ended_unix": 1796372488.526314
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13701465899999998,
+          "ended_unix": 1796372488.668137
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.14123911,
+          "ended_unix": 1796372488.813644
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.17877156,
+          "ended_unix": 1796372488.995132
+        },
+        {
+          "op": "Add",
+          "seconds": 0.141867832,
+          "ended_unix": 1796372489.141445
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.144230114,
+          "ended_unix": 1796372489.290107
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.161773898,
+          "ended_unix": 1796372489.454869
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.19386476200000002,
+          "ended_unix": 1796372489.651348
+        },
+        {
+          "op": "Index",
+          "seconds": 0.15771376799999998,
+          "ended_unix": 1796372489.865237
+        },
+        {
+          "op": "Index",
+          "seconds": 0.140911168,
+          "ended_unix": 1796372490.00969
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.125524154,
+          "ended_unix": 1796372490.140905
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.140901228,
+          "ended_unix": 1796372490.28648
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.153460428,
+          "ended_unix": 1796372490.451475
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.138206415,
+          "ended_unix": 1796372490.593978
+        },
+        {
+          "op": "Less",
+          "seconds": 0.130308217,
+          "ended_unix": 1796372490.727744
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.137822553,
+          "ended_unix": 1796372490.868086
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.141039458,
+          "ended_unix": 1796372491.011657
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.191875614,
+          "ended_unix": 1796372491.206094
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.20124793800000002,
+          "ended_unix": 1796372491.410324
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.190787568,
+          "ended_unix": 1796372491.604503
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.192279585,
+          "ended_unix": 1796372491.799647
+        },
+        {
+          "op": "Add",
+          "seconds": 0.200883826,
+          "ended_unix": 1796372492.002902
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.19246874600000002,
+          "ended_unix": 1796372492.224704
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.18900229899999998,
+          "ended_unix": 1796372492.416363
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.19117948999999998,
+          "ended_unix": 1796372492.610115
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.198046163,
+          "ended_unix": 1796372492.811873
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.179801725,
+          "ended_unix": 1796372493.00659
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.19822778400000002,
+          "ended_unix": 1796372493.216425
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.200261973,
+          "ended_unix": 1796372493.420863
+        },
+        {
+          "op": "Add",
+          "seconds": 0.199003917,
+          "ended_unix": 1796372493.622428
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.192294105,
+          "ended_unix": 1796372493.821698
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.177860206,
+          "ended_unix": 1796372498.951978
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.1788725,
+          "ended_unix": 1796372499.133595
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.169048553,
+          "ended_unix": 1796372499.304961
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.176866601,
+          "ended_unix": 1796372499.484205
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.17089728199999998,
+          "ended_unix": 1796372499.657638
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.20169264,
+          "ended_unix": 1796372499.861989
+        },
+        {
+          "op": "Add",
+          "seconds": 0.166531502,
+          "ended_unix": 1796372500.033391
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.171231944,
+          "ended_unix": 1796372500.208854
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.167980268,
+          "ended_unix": 1796372500.379593
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.171411234,
+          "ended_unix": 1796372500.5532
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.196531425,
+          "ended_unix": 1796372500.752919
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.174736371,
+          "ended_unix": 1796372501.177498
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.184670879,
+          "ended_unix": 1796372501.36468
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.194090924,
+          "ended_unix": 1796372501.562623
+        },
+        {
+          "op": "Add",
+          "seconds": 0.188367267,
+          "ended_unix": 1796372501.755007
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.170711351,
+          "ended_unix": 1796372501.93057
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907016_20261204082152571.log",
+          "sha256": "02bc91bc7509f6e8cfb4e53c0159bfaaed797210077ee0f3c91f586a7b4a73fd"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907016_20261204081350026.log",
+          "sha256": "ed1d75698ce95f790afdfc484f38d169b2b31ea1dc6598c6076411958025d8b7"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "pid": 2907017,
+      "boundary_seconds": 19.15308427810669,
+      "boundary_start_unix": 1796372485.6829202,
+      "boundary_end_unix": 1796372504.8360045,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6886544,
+          "ended_unix": 1796372485.7365038,
+          "seconds": 0.047850599978119135,
+          "queue_drain_seconds": 0.0009014641400426626,
+          "submit_seconds": 0.046024811919778585,
+          "wait_seconds": 0.0009243239182978868,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.6904862,
+          "ended_unix": 1796372485.6964638,
+          "seconds": 0.005965608870610595,
+          "queue_drain_seconds": 0.0009239939972758293,
+          "submit_seconds": 0.003324665827676654,
+          "wait_seconds": 0.0017169490456581116,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.6975143,
+          "ended_unix": 1796372485.7011144,
+          "seconds": 0.003595327027142048,
+          "queue_drain_seconds": 0.0009475238621234894,
+          "submit_seconds": 0.0016812081448733807,
+          "wait_seconds": 0.0009665950201451778,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.7020981,
+          "ended_unix": 1796372485.7241604,
+          "seconds": 0.02205359609797597,
+          "queue_drain_seconds": 0.0015716871712356806,
+          "submit_seconds": 0.019041751977056265,
+          "wait_seconds": 0.0014401569496840239,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.7253277,
+          "ended_unix": 1796372485.7296474,
+          "seconds": 0.004347431007772684,
+          "queue_drain_seconds": 0.0010397150181233883,
+          "submit_seconds": 0.0023391919676214457,
+          "wait_seconds": 0.0009685240220278502,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.7306592,
+          "ended_unix": 1796372485.7345543,
+          "seconds": 0.003324675839394331,
+          "queue_drain_seconds": 0.0009431848302483559,
+          "submit_seconds": 0.0013934460002928972,
+          "wait_seconds": 0.0009880450088530779,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372492.0349953,
+          "ended_unix": 1796372492.692532,
+          "seconds": 0.6576965050771832,
+          "queue_drain_seconds": 0.0014500271063297987,
+          "submit_seconds": 0.6544126588851213,
+          "wait_seconds": 0.0018338190857321024,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372493.3780918,
+          "ended_unix": 1796372493.538133,
+          "seconds": 0.16036412119865417,
+          "queue_drain_seconds": 0.001502377213910222,
+          "submit_seconds": 0.15755046787671745,
+          "wait_seconds": 0.0013112761080265045,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.496179,
+          "ended_unix": 1796372498.2650826,
+          "seconds": 3.7690037940628827,
+          "queue_drain_seconds": 0.0012744760606437922,
+          "submit_seconds": 3.765962288947776,
+          "wait_seconds": 0.0017670290544629097,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.26927,
+          "ended_unix": 1796372498.7739544,
+          "seconds": 0.5047039277851582,
+          "queue_drain_seconds": 0.0016542777884751558,
+          "submit_seconds": 0.5018030840437859,
+          "wait_seconds": 0.0012465659528970718,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9977064,
+          "ended_unix": 1796372504.8360045,
+          "seconds": 3.838433058001101,
+          "queue_drain_seconds": 0.0011966759338974953,
+          "submit_seconds": 3.8358686349820346,
+          "wait_seconds": 0.0013677470851689577,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.00116729736328125,
+        "transformer_to_video_solver_including_selection_and_x0": 6.2962658405303955,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.6855597496032715,
+        "audio_solver_to_next_input_prepare": 0.9580461978912354,
+        "next_input_to_transformer": 0.0014791488647460938
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 10.753574757,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.537269725,
+          "ended_unix": 1796372486.231818
+        },
+        {
+          "op": "Add",
+          "seconds": 0.149980952,
+          "ended_unix": 1796372486.38636
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.143249029,
+          "ended_unix": 1796372486.535081
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.145228648,
+          "ended_unix": 1796372486.684723
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.391466684,
+          "ended_unix": 1796372487.081379
+        },
+        {
+          "op": "Add",
+          "seconds": 0.150231023,
+          "ended_unix": 1796372487.235149
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.167089984,
+          "ended_unix": 1796372487.404919
+        },
+        {
+          "op": "Add",
+          "seconds": 0.164444451,
+          "ended_unix": 1796372487.572249
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.37562291699999995,
+          "ended_unix": 1796372487.965193
+        },
+        {
+          "op": "Add",
+          "seconds": 0.15845546300000002,
+          "ended_unix": 1796372488.127254
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.153390778,
+          "ended_unix": 1796372488.283754
+        },
+        {
+          "op": "Add",
+          "seconds": 0.151261757,
+          "ended_unix": 1796372488.43815
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.15402322100000002,
+          "ended_unix": 1796372488.595083
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.18420181700000002,
+          "ended_unix": 1796372488.782177
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14470602700000001,
+          "ended_unix": 1796372488.931637
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.140709167,
+          "ended_unix": 1796372489.077524
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.178903161,
+          "ended_unix": 1796372489.259074
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14903862799999998,
+          "ended_unix": 1796372489.412766
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.144605386,
+          "ended_unix": 1796372489.562853
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.14143428,
+          "ended_unix": 1796372489.707405
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.18817433500000003,
+          "ended_unix": 1796372489.897777
+        },
+        {
+          "op": "Index",
+          "seconds": 0.193501211,
+          "ended_unix": 1796372490.095426
+        },
+        {
+          "op": "Index",
+          "seconds": 0.197774351,
+          "ended_unix": 1796372490.29751
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.16803763900000002,
+          "ended_unix": 1796372490.470716
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.129645164,
+          "ended_unix": 1796372490.606169
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.124538399,
+          "ended_unix": 1796372490.741915
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.13297796,
+          "ended_unix": 1796372490.879187
+        },
+        {
+          "op": "Less",
+          "seconds": 0.134624658,
+          "ended_unix": 1796372491.016583
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.132752029,
+          "ended_unix": 1796372491.151933
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.154852165,
+          "ended_unix": 1796372491.30911
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.133628563,
+          "ended_unix": 1796372491.445378
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14190751199999999,
+          "ended_unix": 1796372491.590157
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.141976373,
+          "ended_unix": 1796372491.73488
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.142518915,
+          "ended_unix": 1796372491.880065
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14164217199999998,
+          "ended_unix": 1796372492.02423
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.14373789099999998,
+          "ended_unix": 1796372492.196004
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.15269912400000002,
+          "ended_unix": 1796372492.351075
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.160742943,
+          "ended_unix": 1796372492.514375
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.163204595,
+          "ended_unix": 1796372492.680309
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.156010151,
+          "ended_unix": 1796372492.85047
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.153210757,
+          "ended_unix": 1796372493.013834
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.19288236800000003,
+          "ended_unix": 1796372493.211211
+        },
+        {
+          "op": "Add",
+          "seconds": 0.160569643,
+          "ended_unix": 1796372493.37418
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.152520854,
+          "ended_unix": 1796372493.533656
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.159370557,
+          "ended_unix": 1796372498.93207
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.151089376,
+          "ended_unix": 1796372499.085786
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.186761698,
+          "ended_unix": 1796372499.275553
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.196421565,
+          "ended_unix": 1796372499.474365
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.19517869899999998,
+          "ended_unix": 1796372499.672131
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.223204174,
+          "ended_unix": 1796372499.897979
+        },
+        {
+          "op": "Add",
+          "seconds": 0.19147652099999998,
+          "ended_unix": 1796372500.094189
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.194799798,
+          "ended_unix": 1796372500.293623
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.187697903,
+          "ended_unix": 1796372500.484126
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.199806151,
+          "ended_unix": 1796372500.686317
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.218644382,
+          "ended_unix": 1796372500.908229
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.198566595,
+          "ended_unix": 1796372501.200935
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.215412386,
+          "ended_unix": 1796372501.418844
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.21900799399999998,
+          "ended_unix": 1796372501.642865
+        },
+        {
+          "op": "Add",
+          "seconds": 0.210382272,
+          "ended_unix": 1796372501.85708
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.186311816,
+          "ended_unix": 1796372502.050267
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907017_20261204082152494.log",
+          "sha256": "b62a252ed2f40a52045df560566960013bcf4c28222e5671fb850f60b12c92ae"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907017_20261204081350026.log",
+          "sha256": "0105b79334f9209c390658a410d6f70bda7b8d80fafb278a0ed7476f7500c07c"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "pid": 2907018,
+      "boundary_seconds": 19.153382301330566,
+      "boundary_start_unix": 1796372485.6826503,
+      "boundary_end_unix": 1796372504.8360326,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6883373,
+          "ended_unix": 1796372485.7459362,
+          "seconds": 0.05760169797576964,
+          "queue_drain_seconds": 0.0009351649787276983,
+          "submit_seconds": 0.05573642789386213,
+          "wait_seconds": 0.0009301051031798124,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.6902237,
+          "ended_unix": 1796372485.6963315,
+          "seconds": 0.006092258961871266,
+          "queue_drain_seconds": 0.0009367240127176046,
+          "submit_seconds": 0.0035372069105505943,
+          "wait_seconds": 0.0016183280386030674,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.697345,
+          "ended_unix": 1796372485.7009597,
+          "seconds": 0.0036017370875924826,
+          "queue_drain_seconds": 0.0009550140239298344,
+          "submit_seconds": 0.001651157857850194,
+          "wait_seconds": 0.0009955652058124542,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.7019627,
+          "ended_unix": 1796372485.7322683,
+          "seconds": 0.03030208614654839,
+          "queue_drain_seconds": 0.0015773479826748371,
+          "submit_seconds": 0.027385811088606715,
+          "wait_seconds": 0.001338927075266838,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.73353,
+          "ended_unix": 1796372485.738605,
+          "seconds": 0.005091523984447122,
+          "queue_drain_seconds": 0.0011013150215148926,
+          "submit_seconds": 0.002984293969348073,
+          "wait_seconds": 0.001005914993584156,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.7396693,
+          "ended_unix": 1796372485.7439287,
+          "seconds": 0.00367099791765213,
+          "queue_drain_seconds": 0.0009921449236571789,
+          "submit_seconds": 0.0016384380869567394,
+          "wait_seconds": 0.0010404149070382118,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372491.7991076,
+          "ended_unix": 1796372492.4855893,
+          "seconds": 0.6866914329584688,
+          "queue_drain_seconds": 0.0013972660526633263,
+          "submit_seconds": 0.6839414709247649,
+          "wait_seconds": 0.001352695981040597,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372493.0734491,
+          "ended_unix": 1796372493.2184522,
+          "seconds": 0.14512184797786176,
+          "queue_drain_seconds": 0.0012612359132617712,
+          "submit_seconds": 0.1426283260807395,
+          "wait_seconds": 0.0012322859838604927,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.4960592,
+          "ended_unix": 1796372498.2192478,
+          "seconds": 3.7233024530578405,
+          "queue_drain_seconds": 0.0012481161393225193,
+          "submit_seconds": 3.7207387508824468,
+          "wait_seconds": 0.0013155860360711813,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.222727,
+          "ended_unix": 1796372498.7735043,
+          "seconds": 0.5507767901290208,
+          "queue_drain_seconds": 0.001611798070371151,
+          "submit_seconds": 0.5480468559544533,
+          "wait_seconds": 0.00111813610419631,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9976153,
+          "ended_unix": 1796372504.8360326,
+          "seconds": 3.838510747998953,
+          "queue_drain_seconds": 0.0011953858193010092,
+          "submit_seconds": 3.8360429061576724,
+          "wait_seconds": 0.0012724560219794512,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.0012617111206054688,
+        "transformer_to_video_solver_including_selection_and_x0": 6.050835609436035,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.5878598690032959,
+        "audio_solver_to_next_input_prepare": 1.2776069641113281,
+        "next_input_to_transformer": 0.0011568069458007812
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 9.816237825,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.29723984000000003,
+          "ended_unix": 1796372485.991639
+        },
+        {
+          "op": "Add",
+          "seconds": 0.161556578,
+          "ended_unix": 1796372486.15726
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.190343436,
+          "ended_unix": 1796372486.354314
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.190119754,
+          "ended_unix": 1796372486.549395
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.399841344,
+          "ended_unix": 1796372486.954038
+        },
+        {
+          "op": "Add",
+          "seconds": 0.135709383,
+          "ended_unix": 1796372487.093043
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.136133415,
+          "ended_unix": 1796372487.231688
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13407591500000002,
+          "ended_unix": 1796372487.368141
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.321259115,
+          "ended_unix": 1796372487.704826
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13174220399999997,
+          "ended_unix": 1796372487.839723
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.134229396,
+          "ended_unix": 1796372487.976495
+        },
+        {
+          "op": "Add",
+          "seconds": 0.136904899,
+          "ended_unix": 1796372488.115864
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.134414426,
+          "ended_unix": 1796372488.252966
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.164911024,
+          "ended_unix": 1796372488.42051
+        },
+        {
+          "op": "Add",
+          "seconds": 0.132125236,
+          "ended_unix": 1796372488.557077
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.133459022,
+          "ended_unix": 1796372488.695822
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.16217939999999997,
+          "ended_unix": 1796372488.860579
+        },
+        {
+          "op": "Add",
+          "seconds": 0.138701777,
+          "ended_unix": 1796372489.003585
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.142809647,
+          "ended_unix": 1796372489.151603
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.138205565,
+          "ended_unix": 1796372489.292498
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.13686474799999998,
+          "ended_unix": 1796372489.43142
+        },
+        {
+          "op": "Index",
+          "seconds": 0.14512554900000002,
+          "ended_unix": 1796372489.852788
+        },
+        {
+          "op": "Index",
+          "seconds": 0.17450137000000002,
+          "ended_unix": 1796372490.031741
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.160645273,
+          "ended_unix": 1796372490.197225
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.13511687,
+          "ended_unix": 1796372490.337241
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.131799384,
+          "ended_unix": 1796372490.479573
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.136938049,
+          "ended_unix": 1796372490.621039
+        },
+        {
+          "op": "Less",
+          "seconds": 0.18281482,
+          "ended_unix": 1796372490.806854
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.132776409,
+          "ended_unix": 1796372490.94221
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.131975125,
+          "ended_unix": 1796372491.076658
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.13078546900000002,
+          "ended_unix": 1796372491.209921
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14076190700000002,
+          "ended_unix": 1796372491.353181
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.138162325,
+          "ended_unix": 1796372491.493857
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.146047053,
+          "ended_unix": 1796372491.642384
+        },
+        {
+          "op": "Add",
+          "seconds": 0.143250439,
+          "ended_unix": 1796372491.788155
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.143958403,
+          "ended_unix": 1796372491.960378
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.152486084,
+          "ended_unix": 1796372492.115289
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.19579645199999998,
+          "ended_unix": 1796372492.313523
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.157140266,
+          "ended_unix": 1796372492.473357
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.12831933699999998,
+          "ended_unix": 1796372492.615899
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.142767347,
+          "ended_unix": 1796372492.767754
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.142535716,
+          "ended_unix": 1796372492.914717
+        },
+        {
+          "op": "Add",
+          "seconds": 0.152515764,
+          "ended_unix": 1796372493.069669
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.137621622,
+          "ended_unix": 1796372493.214278
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14862679499999998,
+          "ended_unix": 1796372498.92092
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.142959288,
+          "ended_unix": 1796372499.066342
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.183112121,
+          "ended_unix": 1796372499.252068
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.192834357,
+          "ended_unix": 1796372499.447644
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.192129234,
+          "ended_unix": 1796372499.64256
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.230498709,
+          "ended_unix": 1796372499.875768
+        },
+        {
+          "op": "Add",
+          "seconds": 0.17315498299999998,
+          "ended_unix": 1796372500.053891
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.14272459599999998,
+          "ended_unix": 1796372500.200683
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.133999644,
+          "ended_unix": 1796372500.33721
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.13959445099999998,
+          "ended_unix": 1796372500.478968
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.16624053900000002,
+          "ended_unix": 1796372500.648181
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.175362173,
+          "ended_unix": 1796372501.177939
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.183673223,
+          "ended_unix": 1796372501.36379
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.191403701,
+          "ended_unix": 1796372501.55895
+        },
+        {
+          "op": "Add",
+          "seconds": 0.223082243,
+          "ended_unix": 1796372501.786298
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.160174611,
+          "ended_unix": 1796372501.952509
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907018_20261204082151648.log",
+          "sha256": "0ee6544b50dcd840bccccab42fc87515da04a1e6df23831ad8303fc8d714a115"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907018_20261204081349851.log",
+          "sha256": "f03af80f3bf7f76758c65bb1b8072269e34f3d77b0e66ff0138f8a5a4e7ee2ec"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "pid": 2907019,
+      "boundary_seconds": 19.15270209312439,
+      "boundary_start_unix": 1796372485.683339,
+      "boundary_end_unix": 1796372504.8360412,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6889548,
+          "ended_unix": 1796372485.7415376,
+          "seconds": 0.05255323299206793,
+          "queue_drain_seconds": 0.0009109750390052795,
+          "submit_seconds": 0.0505694430321455,
+          "wait_seconds": 0.0010728149209171534,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.6908398,
+          "ended_unix": 1796372485.6967278,
+          "seconds": 0.005896539194509387,
+          "queue_drain_seconds": 0.00095541519112885,
+          "submit_seconds": 0.003302865894511342,
+          "wait_seconds": 0.001638258108869195,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.6977391,
+          "ended_unix": 1796372485.701546,
+          "seconds": 0.0037849480286240578,
+          "queue_drain_seconds": 0.0009456539992243052,
+          "submit_seconds": 0.0017935291398316622,
+          "wait_seconds": 0.0010457648895680904,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.7025821,
+          "ended_unix": 1796372485.7269423,
+          "seconds": 0.024332957109436393,
+          "queue_drain_seconds": 0.0018070091027766466,
+          "submit_seconds": 0.02114079101011157,
+          "wait_seconds": 0.0013851569965481758,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.7282434,
+          "ended_unix": 1796372485.7333167,
+          "seconds": 0.005075714783743024,
+          "queue_drain_seconds": 0.001045724842697382,
+          "submit_seconds": 0.0028687440790235996,
+          "wait_seconds": 0.0011612458620220423,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.734431,
+          "ended_unix": 1796372485.739246,
+          "seconds": 0.004022159148007631,
+          "queue_drain_seconds": 0.001097245141863823,
+          "submit_seconds": 0.0017982788849622011,
+          "wait_seconds": 0.0011266351211816072,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372491.6715457,
+          "ended_unix": 1796372492.3057592,
+          "seconds": 0.6343632619827986,
+          "queue_drain_seconds": 0.0014875170309096575,
+          "submit_seconds": 0.6313943678978831,
+          "wait_seconds": 0.0014813770540058613,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372493.0079222,
+          "ended_unix": 1796372493.1980782,
+          "seconds": 0.19030193518847227,
+          "queue_drain_seconds": 0.001354806125164032,
+          "submit_seconds": 0.1876801229082048,
+          "wait_seconds": 0.001267006155103445,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.4959779,
+          "ended_unix": 1796372498.5213645,
+          "seconds": 4.0254774279892445,
+          "queue_drain_seconds": 0.0011579759884625673,
+          "submit_seconds": 4.023042795946822,
+          "wait_seconds": 0.0012766560539603233,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.5250165,
+          "ended_unix": 1796372498.7720013,
+          "seconds": 0.2470000188332051,
+          "queue_drain_seconds": 0.001587498001754284,
+          "submit_seconds": 0.24431580491364002,
+          "wait_seconds": 0.0010967159178107977,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9988625,
+          "ended_unix": 1796372504.8360412,
+          "seconds": 3.837839765008539,
+          "queue_drain_seconds": 0.0018075690604746342,
+          "submit_seconds": 3.834759769961238,
+          "wait_seconds": 0.0012724259868264198,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.0013010501861572266,
+        "transformer_to_video_solver_including_selection_and_x0": 5.92726469039917,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.7021629810333252,
+        "audio_solver_to_next_input_prepare": 1.2978997230529785,
+        "next_input_to_transformer": 0.0012569427490234375
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 9.696230435,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.20158982,
+          "ended_unix": 1796372485.896403
+        },
+        {
+          "op": "Add",
+          "seconds": 0.156062161,
+          "ended_unix": 1796372486.056585
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.144056263,
+          "ended_unix": 1796372486.206047
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.146724356,
+          "ended_unix": 1796372486.357222
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.35736264,
+          "ended_unix": 1796372486.718713
+        },
+        {
+          "op": "Add",
+          "seconds": 0.135692963,
+          "ended_unix": 1796372486.857708
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.141780452,
+          "ended_unix": 1796372487.00212
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13582734400000002,
+          "ended_unix": 1796372487.140388
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.338693689,
+          "ended_unix": 1796372487.495143
+        },
+        {
+          "op": "Add",
+          "seconds": 0.15548398800000002,
+          "ended_unix": 1796372487.653941
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.135519402,
+          "ended_unix": 1796372487.791986
+        },
+        {
+          "op": "Add",
+          "seconds": 0.133744124,
+          "ended_unix": 1796372487.928156
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.140870308,
+          "ended_unix": 1796372488.071612
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.171681636,
+          "ended_unix": 1796372488.246523
+        },
+        {
+          "op": "Add",
+          "seconds": 0.134419557,
+          "ended_unix": 1796372488.385698
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.139939704,
+          "ended_unix": 1796372488.530066
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.165631647,
+          "ended_unix": 1796372488.698145
+        },
+        {
+          "op": "Add",
+          "seconds": 0.136827758,
+          "ended_unix": 1796372488.840671
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.13556216299999999,
+          "ended_unix": 1796372488.980276
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.142794077,
+          "ended_unix": 1796372489.125597
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.134063815,
+          "ended_unix": 1796372489.261604
+        },
+        {
+          "op": "Index",
+          "seconds": 0.144106433,
+          "ended_unix": 1796372489.851866
+        },
+        {
+          "op": "Index",
+          "seconds": 0.137532672,
+          "ended_unix": 1796372489.993324
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.127993506,
+          "ended_unix": 1796372490.126578
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.12998148599999998,
+          "ended_unix": 1796372490.26122
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.127371833,
+          "ended_unix": 1796372490.398647
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.136051604,
+          "ended_unix": 1796372490.540724
+        },
+        {
+          "op": "Less",
+          "seconds": 0.13927448999999997,
+          "ended_unix": 1796372490.682956
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.13304142,
+          "ended_unix": 1796372490.81861
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.131853385,
+          "ended_unix": 1796372490.952976
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.126218297,
+          "ended_unix": 1796372491.081667
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.13909590900000002,
+          "ended_unix": 1796372491.223603
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.140286865,
+          "ended_unix": 1796372491.366588
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.14820761300000002,
+          "ended_unix": 1796372491.517582
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13922467,
+          "ended_unix": 1796372491.659358
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.13411399499999999,
+          "ended_unix": 1796372491.823985
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.152914886,
+          "ended_unix": 1796372491.979585
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.159476648,
+          "ended_unix": 1796372492.14141
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.14959265,
+          "ended_unix": 1796372492.2936
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.145830212,
+          "ended_unix": 1796372492.454045
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.174530289,
+          "ended_unix": 1796372492.639599
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.17341701499999998,
+          "ended_unix": 1796372492.817371
+        },
+        {
+          "op": "Add",
+          "seconds": 0.183647393,
+          "ended_unix": 1796372493.003692
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.182641049,
+          "ended_unix": 1796372493.193749
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.17659737,
+          "ended_unix": 1796372498.947499
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.175438504,
+          "ended_unix": 1796372499.125309
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.166911733,
+          "ended_unix": 1796372499.294307
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.173739456,
+          "ended_unix": 1796372499.47014
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.168946283,
+          "ended_unix": 1796372499.641547
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.194108144,
+          "ended_unix": 1796372499.838331
+        },
+        {
+          "op": "Add",
+          "seconds": 0.176998352,
+          "ended_unix": 1796372500.019709
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.178096377,
+          "ended_unix": 1796372500.201833
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.165820878,
+          "ended_unix": 1796372500.370192
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.17632283799999998,
+          "ended_unix": 1796372500.548574
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.19762264,
+          "ended_unix": 1796372500.749188
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.17499594200000002,
+          "ended_unix": 1796372501.17808
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.18687825900000002,
+          "ended_unix": 1796372501.36717
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.185948944,
+          "ended_unix": 1796372501.556651
+        },
+        {
+          "op": "Add",
+          "seconds": 0.18492698,
+          "ended_unix": 1796372501.745547
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.17214554799999998,
+          "ended_unix": 1796372501.923306
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907019_20261204082153001.log",
+          "sha256": "6db6ef107e3a381ae66df3cbd9086f1fb97e2d0b1031dccfdc559ee9e383ef04"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907019_20261204081350031.log",
+          "sha256": "0e5c5723521c90b415560cdcaa7e0c7a572532dc8e419ef2fdcdd95b52ff448a"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "pid": 2907020,
+      "boundary_seconds": 19.153287410736084,
+      "boundary_start_unix": 1796372485.6829476,
+      "boundary_end_unix": 1796372504.836235,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6889806,
+          "ended_unix": 1796372485.7439835,
+          "seconds": 0.054981773952022195,
+          "queue_drain_seconds": 0.0009303039405494928,
+          "submit_seconds": 0.052936054999008775,
+          "wait_seconds": 0.0011154150124639273,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.6908536,
+          "ended_unix": 1796372485.6967926,
+          "seconds": 0.005937058012932539,
+          "queue_drain_seconds": 0.0009317740332335234,
+          "submit_seconds": 0.0033013559877872467,
+          "wait_seconds": 0.001703927991911769,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.69782,
+          "ended_unix": 1796372485.7015433,
+          "seconds": 0.0037103481590747833,
+          "queue_drain_seconds": 0.000959435012191534,
+          "submit_seconds": 0.0017107981257140636,
+          "wait_seconds": 0.0010401150211691856,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.7025864,
+          "ended_unix": 1796372485.72906,
+          "seconds": 0.02644855692051351,
+          "queue_drain_seconds": 0.001796928932890296,
+          "submit_seconds": 0.02331030205823481,
+          "wait_seconds": 0.001341325929388404,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.7304814,
+          "ended_unix": 1796372485.7356677,
+          "seconds": 0.005233424948528409,
+          "queue_drain_seconds": 0.0012555259745568037,
+          "submit_seconds": 0.0028717240784317255,
+          "wait_seconds": 0.0011061748955398798,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.7367604,
+          "ended_unix": 1796372485.741709,
+          "seconds": 0.004098139936104417,
+          "queue_drain_seconds": 0.0010655049700289965,
+          "submit_seconds": 0.0018718689680099487,
+          "wait_seconds": 0.0011607659980654716,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372491.9631882,
+          "ended_unix": 1796372492.7374866,
+          "seconds": 0.774455735925585,
+          "queue_drain_seconds": 0.0013674870133399963,
+          "submit_seconds": 0.7716714618727565,
+          "wait_seconds": 0.001416787039488554,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372493.4326696,
+          "ended_unix": 1796372493.6009855,
+          "seconds": 0.1684640410821885,
+          "queue_drain_seconds": 0.0013284569140523672,
+          "submit_seconds": 0.1658399081788957,
+          "wait_seconds": 0.001295675989240408,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.4961317,
+          "ended_unix": 1796372498.6146998,
+          "seconds": 4.118712665978819,
+          "queue_drain_seconds": 0.0012851259671151638,
+          "submit_seconds": 4.116062603192404,
+          "wait_seconds": 0.0013649368193000555,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.6183708,
+          "ended_unix": 1796372498.7724686,
+          "seconds": 0.15412286203354597,
+          "queue_drain_seconds": 0.0016546179540455341,
+          "submit_seconds": 0.1514393489342183,
+          "wait_seconds": 0.0010288951452821493,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9982514,
+          "ended_unix": 1796372504.836235,
+          "seconds": 3.838164186105132,
+          "queue_drain_seconds": 0.0013373061083257198,
+          "submit_seconds": 3.835600164020434,
+          "wait_seconds": 0.0012267159763723612,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.0014214515686035156,
+        "transformer_to_video_solver_including_selection_and_x0": 6.216393232345581,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.6951830387115479,
+        "audio_solver_to_next_input_prepare": 0.8951461315155029,
+        "next_input_to_transformer": 0.0012707710266113281
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 10.691504836,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.530374012,
+          "ended_unix": 1796372486.22529
+        },
+        {
+          "op": "Add",
+          "seconds": 0.202119212,
+          "ended_unix": 1796372486.432391
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.183543873,
+          "ended_unix": 1796372486.623125
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.18307780099999998,
+          "ended_unix": 1796372486.810653
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.38869651,
+          "ended_unix": 1796372487.203682
+        },
+        {
+          "op": "Add",
+          "seconds": 0.14121404899999998,
+          "ended_unix": 1796372487.34789
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.143965582,
+          "ended_unix": 1796372487.494492
+        },
+        {
+          "op": "Add",
+          "seconds": 0.151534969,
+          "ended_unix": 1796372487.648752
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.37016723100000004,
+          "ended_unix": 1796372488.036814
+        },
+        {
+          "op": "Add",
+          "seconds": 0.148212863,
+          "ended_unix": 1796372488.188281
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.139647492,
+          "ended_unix": 1796372488.330633
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13885582800000001,
+          "ended_unix": 1796372488.472149
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.145256619,
+          "ended_unix": 1796372488.620115
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.172222268,
+          "ended_unix": 1796372488.795019
+        },
+        {
+          "op": "Add",
+          "seconds": 0.15232293200000002,
+          "ended_unix": 1796372488.95237
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.147422329,
+          "ended_unix": 1796372489.105338
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.172737911,
+          "ended_unix": 1796372489.280907
+        },
+        {
+          "op": "Add",
+          "seconds": 0.144268254,
+          "ended_unix": 1796372489.429743
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.14765157099999998,
+          "ended_unix": 1796372489.582375
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.14622705400000002,
+          "ended_unix": 1796372489.731708
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.142610916,
+          "ended_unix": 1796372489.876566
+        },
+        {
+          "op": "Index",
+          "seconds": 0.15763085799999998,
+          "ended_unix": 1796372490.038377
+        },
+        {
+          "op": "Index",
+          "seconds": 0.148505974,
+          "ended_unix": 1796372490.19194
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.132713458,
+          "ended_unix": 1796372490.330122
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.14294683800000002,
+          "ended_unix": 1796372490.478025
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.136246965,
+          "ended_unix": 1796372490.624909
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.145030188,
+          "ended_unix": 1796372490.774438
+        },
+        {
+          "op": "Less",
+          "seconds": 0.134571518,
+          "ended_unix": 1796372490.91202
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.140839727,
+          "ended_unix": 1796372491.055571
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.142913017,
+          "ended_unix": 1796372491.201073
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.136682258,
+          "ended_unix": 1796372491.340348
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.155223027,
+          "ended_unix": 1796372491.498629
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.14742466999999998,
+          "ended_unix": 1796372491.64881
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.147724511,
+          "ended_unix": 1796372491.79941
+        },
+        {
+          "op": "Add",
+          "seconds": 0.150016671,
+          "ended_unix": 1796372491.952035
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.14745368,
+          "ended_unix": 1796372492.127142
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.197179608,
+          "ended_unix": 1796372492.32719
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.203097757,
+          "ended_unix": 1796372492.53349
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.189204411,
+          "ended_unix": 1796372492.725659
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.175411444,
+          "ended_unix": 1796372492.914899
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.167783657,
+          "ended_unix": 1796372493.093208
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.162912774,
+          "ended_unix": 1796372493.260887
+        },
+        {
+          "op": "Add",
+          "seconds": 0.165047514,
+          "ended_unix": 1796372493.428546
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.160508442,
+          "ended_unix": 1796372493.596312
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.17857114899999998,
+          "ended_unix": 1796372498.951296
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.16450794200000002,
+          "ended_unix": 1796372499.118524
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.185493043,
+          "ended_unix": 1796372499.306605
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.17250935,
+          "ended_unix": 1796372499.481462
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.163382946,
+          "ended_unix": 1796372499.647468
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.19541134,
+          "ended_unix": 1796372499.845641
+        },
+        {
+          "op": "Add",
+          "seconds": 0.16863537099999998,
+          "ended_unix": 1796372500.018948
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.169982287,
+          "ended_unix": 1796372500.194012
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.158687694,
+          "ended_unix": 1796372500.355605
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.169348735,
+          "ended_unix": 1796372500.5275
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.21375753800000002,
+          "ended_unix": 1796372500.744558
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.215407057,
+          "ended_unix": 1796372501.217931
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.221668587,
+          "ended_unix": 1796372501.443035
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.229718475,
+          "ended_unix": 1796372501.677033
+        },
+        {
+          "op": "Add",
+          "seconds": 0.211599228,
+          "ended_unix": 1796372501.893629
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.19362585100000002,
+          "ended_unix": 1796372502.094318
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907020_20261204082154023.log",
+          "sha256": "e0ed46831828eb39d744819cb848cc32ea5f0fb49de427527bb58429d50fc868"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907020_20261204081349862.log",
+          "sha256": "9b5e3dbbed6a12a799ad3e63e0178e016ec1804e04a94793ab5ccb8ca87d0f48"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "pid": 2907021,
+      "boundary_seconds": 19.15359878540039,
+      "boundary_start_unix": 1796372485.6829937,
+      "boundary_end_unix": 1796372504.8365924,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.688608,
+          "ended_unix": 1796372485.7397254,
+          "seconds": 0.05111211584880948,
+          "queue_drain_seconds": 0.0009125939104706049,
+          "submit_seconds": 0.04921728698536754,
+          "wait_seconds": 0.0009822349529713392,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.6904986,
+          "ended_unix": 1796372485.6963203,
+          "seconds": 0.005811168113723397,
+          "queue_drain_seconds": 0.0009436141699552536,
+          "submit_seconds": 0.0032577558886259794,
+          "wait_seconds": 0.0016097980551421642,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.69734,
+          "ended_unix": 1796372485.7010744,
+          "seconds": 0.0037204779218882322,
+          "queue_drain_seconds": 0.0009510738309472799,
+          "submit_seconds": 0.0017566690221428871,
+          "wait_seconds": 0.0010127350687980652,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.7021015,
+          "ended_unix": 1796372485.7266924,
+          "seconds": 0.024596787989139557,
+          "queue_drain_seconds": 0.0016851378604769707,
+          "submit_seconds": 0.02156870299950242,
+          "wait_seconds": 0.0013429471291601658,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.727928,
+          "ended_unix": 1796372485.7324045,
+          "seconds": 0.0044878809712827206,
+          "queue_drain_seconds": 0.0010198750533163548,
+          "submit_seconds": 0.0024796819780021906,
+          "wait_seconds": 0.0009883239399641752,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.7334158,
+          "ended_unix": 1796372485.7377,
+          "seconds": 0.0037227380089461803,
+          "queue_drain_seconds": 0.0009822850115597248,
+          "submit_seconds": 0.001674117986112833,
+          "wait_seconds": 0.0010663350112736225,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372491.777082,
+          "ended_unix": 1796372492.4297771,
+          "seconds": 0.6528586109634489,
+          "queue_drain_seconds": 0.001394385937601328,
+          "submit_seconds": 0.6500277779996395,
+          "wait_seconds": 0.001436447026208043,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372493.2463853,
+          "ended_unix": 1796372493.4169815,
+          "seconds": 0.17070880183018744,
+          "queue_drain_seconds": 0.001247225794941187,
+          "submit_seconds": 0.16821113019250333,
+          "wait_seconds": 0.00125044584274292,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.4957561,
+          "ended_unix": 1796372498.2050488,
+          "seconds": 3.7093323469161987,
+          "queue_drain_seconds": 0.00110107590444386,
+          "submit_seconds": 3.7067004730924964,
+          "wait_seconds": 0.0015307979192584753,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.2088182,
+          "ended_unix": 1796372498.7729752,
+          "seconds": 0.5641746842302382,
+          "queue_drain_seconds": 0.0017535181250423193,
+          "submit_seconds": 0.5612757310736924,
+          "wait_seconds": 0.001145435031503439,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.997631,
+          "ended_unix": 1796372504.8365924,
+          "seconds": 3.839078881079331,
+          "queue_drain_seconds": 0.001195766031742096,
+          "submit_seconds": 3.836706278845668,
+          "wait_seconds": 0.0011768362019211054,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.0012354850769042969,
+        "transformer_to_video_solver_including_selection_and_x0": 6.034879446029663,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.816608190536499,
+        "audio_solver_to_next_input_prepare": 1.0787746906280518,
+        "next_input_to_transformer": 0.0013000965118408203
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 10.045546668,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.179492143,
+          "ended_unix": 1796372485.873886
+        },
+        {
+          "op": "Add",
+          "seconds": 0.143228219,
+          "ended_unix": 1796372486.021505
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.142771327,
+          "ended_unix": 1796372486.17052
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.18918801999999998,
+          "ended_unix": 1796372486.364353
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.353117789,
+          "ended_unix": 1796372486.722016
+        },
+        {
+          "op": "Add",
+          "seconds": 0.137686043,
+          "ended_unix": 1796372486.862753
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.16668140199999998,
+          "ended_unix": 1796372487.032336
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13423613599999998,
+          "ended_unix": 1796372487.169112
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.45087460900000004,
+          "ended_unix": 1796372487.638359
+        },
+        {
+          "op": "Add",
+          "seconds": 0.163755088,
+          "ended_unix": 1796372487.805905
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.13773440299999998,
+          "ended_unix": 1796372487.946217
+        },
+        {
+          "op": "Add",
+          "seconds": 0.133956974,
+          "ended_unix": 1796372488.082697
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.138970799,
+          "ended_unix": 1796372488.224191
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.16550014600000001,
+          "ended_unix": 1796372488.392204
+        },
+        {
+          "op": "Add",
+          "seconds": 0.13297578,
+          "ended_unix": 1796372488.529686
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.138964019,
+          "ended_unix": 1796372488.67377
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.16551385600000001,
+          "ended_unix": 1796372488.841962
+        },
+        {
+          "op": "Add",
+          "seconds": 0.134025564,
+          "ended_unix": 1796372488.980018
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.137082779,
+          "ended_unix": 1796372489.122165
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.142336774,
+          "ended_unix": 1796372489.267263
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.163464357,
+          "ended_unix": 1796372489.433019
+        },
+        {
+          "op": "Index",
+          "seconds": 0.145734491,
+          "ended_unix": 1796372489.853496
+        },
+        {
+          "op": "Index",
+          "seconds": 0.168063718,
+          "ended_unix": 1796372490.025489
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.128209957,
+          "ended_unix": 1796372490.159149
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.15454931400000002,
+          "ended_unix": 1796372490.318637
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.130589938,
+          "ended_unix": 1796372490.460019
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.134875439,
+          "ended_unix": 1796372490.599257
+        },
+        {
+          "op": "Less",
+          "seconds": 0.138655847,
+          "ended_unix": 1796372490.741309
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.17466305,
+          "ended_unix": 1796372490.918949
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.134903909,
+          "ended_unix": 1796372491.056301
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.134460767,
+          "ended_unix": 1796372491.193114
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.140194034,
+          "ended_unix": 1796372491.336373
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.14232867500000002,
+          "ended_unix": 1796372491.481203
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.138492827,
+          "ended_unix": 1796372491.622214
+        },
+        {
+          "op": "Add",
+          "seconds": 0.141109849,
+          "ended_unix": 1796372491.766249
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.147048437,
+          "ended_unix": 1796372491.940506
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.173811756,
+          "ended_unix": 1796372492.116967
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.146952457,
+          "ended_unix": 1796372492.26621
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.14937986900000003,
+          "ended_unix": 1796372492.417952
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.181318612,
+          "ended_unix": 1796372492.613293
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.203393649,
+          "ended_unix": 1796372492.828614
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.206411763,
+          "ended_unix": 1796372493.039334
+        },
+        {
+          "op": "Add",
+          "seconds": 0.20092507699999998,
+          "ended_unix": 1796372493.242778
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.163368596,
+          "ended_unix": 1796372493.412726
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.176244978,
+          "ended_unix": 1796372498.947838
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.175220243,
+          "ended_unix": 1796372499.125315
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.16691420299999998,
+          "ended_unix": 1796372499.29431
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.186718188,
+          "ended_unix": 1796372499.483118
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.16401232899999998,
+          "ended_unix": 1796372499.64962
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.193157899,
+          "ended_unix": 1796372499.845235
+        },
+        {
+          "op": "Add",
+          "seconds": 0.168692551,
+          "ended_unix": 1796372500.018194
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.174226889,
+          "ended_unix": 1796372500.199036
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.16827824000000002,
+          "ended_unix": 1796372500.369908
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.17709165200000002,
+          "ended_unix": 1796372500.549178
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.194035623,
+          "ended_unix": 1796372500.746231
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.17537756300000001,
+          "ended_unix": 1796372501.177954
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.177488824,
+          "ended_unix": 1796372501.357605
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.17568948599999998,
+          "ended_unix": 1796372501.536973
+        },
+        {
+          "op": "Add",
+          "seconds": 0.171472735,
+          "ended_unix": 1796372501.711899
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.169927007,
+          "ended_unix": 1796372501.887997
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907021_20261204082153814.log",
+          "sha256": "900f253513fece2194086ef86e6c28a38aec190c1fc6c56ebcf84dac5084c7a4"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907021_20261204081349840.log",
+          "sha256": "e87791e981c591d40c3753b4afad24beb4558905861246b885a6ce7decfc4b9f"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "pid": 2907022,
+      "boundary_seconds": 19.15472722053528,
+      "boundary_start_unix": 1796372485.6827443,
+      "boundary_end_unix": 1796372504.8374715,
+      "stages": {
+        "final-layer": {
+          "entered_unix": 1796372485.6889102,
+          "ended_unix": 1796372485.7399657,
+          "seconds": 0.051057276083156466,
+          "queue_drain_seconds": 0.0009417249821126461,
+          "submit_seconds": 0.049121956108137965,
+          "wait_seconds": 0.0009935949929058552,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27711043584,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-adaln_proj": {
+          "entered_unix": 1796372485.690833,
+          "ended_unix": 1796372485.69688,
+          "seconds": 0.006046029040589929,
+          "queue_drain_seconds": 0.0009408050682395697,
+          "submit_seconds": 0.0032730659004300833,
+          "wait_seconds": 0.0018321580719202757,
+          "allocated_before_bytes": 27691687424,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27691731456,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-norm": {
+          "entered_unix": 1796372485.6979432,
+          "ended_unix": 1796372485.7016447,
+          "seconds": 0.003697857027873397,
+          "queue_drain_seconds": 0.0009663240052759647,
+          "submit_seconds": 0.0017381289508193731,
+          "wait_seconds": 0.000993404071778059,
+          "allocated_before_bytes": 27691731456,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-affine": {
+          "entered_unix": 1796372485.7026846,
+          "ended_unix": 1796372485.7270656,
+          "seconds": 0.02443759818561375,
+          "queue_drain_seconds": 0.0016221681144088507,
+          "submit_seconds": 0.02177135506644845,
+          "wait_seconds": 0.0010440750047564507,
+          "allocated_before_bytes": 28097727488,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28097727488,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-video_out": {
+          "entered_unix": 1796372485.728182,
+          "ended_unix": 1796372485.7325847,
+          "seconds": 0.004416880896314979,
+          "queue_drain_seconds": 0.0009900347795337439,
+          "submit_seconds": 0.0024408921599388123,
+          "wait_seconds": 0.0009859539568424225,
+          "allocated_before_bytes": 28503723008,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28518223360,
+          "reserved_after_bytes": 30289166336
+        },
+        "final-audio_out": {
+          "entered_unix": 1796372485.733584,
+          "ended_unix": 1796372485.7379541,
+          "seconds": 0.0035172170028090477,
+          "queue_drain_seconds": 0.0009547949302941561,
+          "submit_seconds": 0.0014445169363170862,
+          "wait_seconds": 0.0011179051361978054,
+          "allocated_before_bytes": 28518223360,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 28523057152,
+          "reserved_after_bytes": 30289166336
+        },
+        "video-solver": {
+          "entered_unix": 1796372492.7982018,
+          "ended_unix": 1796372493.5819046,
+          "seconds": 0.78404944203794,
+          "queue_drain_seconds": 0.001738447928801179,
+          "submit_seconds": 0.7808952971827239,
+          "wait_seconds": 0.0014156969264149666,
+          "allocated_before_bytes": 26936798720,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951120896,
+          "reserved_after_bytes": 30289166336
+        },
+        "audio-solver": {
+          "entered_unix": 1796372494.3054,
+          "ended_unix": 1796372494.4898045,
+          "seconds": 0.18459287798032165,
+          "queue_drain_seconds": 0.0014173570089042187,
+          "submit_seconds": 0.18193581490777433,
+          "wait_seconds": 0.0012397060636430979,
+          "allocated_before_bytes": 26951227392,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26951280640,
+          "reserved_after_bytes": 30289166336
+        },
+        "next-input-prepare": {
+          "entered_unix": 1796372494.495661,
+          "ended_unix": 1796372498.6452188,
+          "seconds": 4.149575904943049,
+          "queue_drain_seconds": 0.0011030749883502722,
+          "submit_seconds": 4.146830521989614,
+          "wait_seconds": 0.0016423079650849104,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 26956693504,
+          "reserved_after_bytes": 30289166336
+        },
+        "input-embedding": {
+          "entered_unix": 1796372498.649222,
+          "ended_unix": 1796372498.7723866,
+          "seconds": 0.12318307207897305,
+          "queue_drain_seconds": 0.0017022881656885147,
+          "submit_seconds": 0.12028897902928293,
+          "wait_seconds": 0.0011918048840016127,
+          "allocated_before_bytes": 26936905216,
+          "reserved_before_bytes": 30289166336,
+          "allocated_after_bytes": 27342923264,
+          "reserved_after_bytes": 30291263488
+        },
+        "first-block": {
+          "entered_unix": 1796372500.9979608,
+          "ended_unix": 1796372504.8374715,
+          "seconds": 3.839627603068948,
+          "queue_drain_seconds": 0.0012781459372490644,
+          "submit_seconds": 3.836780799087137,
+          "wait_seconds": 0.0015686580445617437,
+          "allocated_before_bytes": 27343225856,
+          "reserved_before_bytes": 30291263488,
+          "allocated_after_bytes": 27749609472,
+          "reserved_after_bytes": 30291263488
+        }
+      },
+      "uninstrumented_gaps_seconds": {
+        "affine_to_video_projection_including_fp32_cast": 0.0011165142059326172,
+        "transformer_to_video_solver_including_selection_and_x0": 7.055870294570923,
+        "video_to_audio_solver_including_row_updates_and_x0": 0.7234952449798584,
+        "audio_solver_to_next_input_prepare": 0.005856513977050781,
+        "next_input_to_transformer": 0.0013325214385986328
+      },
+      "allocation_retry_lines": 0,
+      "large_norm_allocation_failure_lines": 0,
+      "allocator_retries_at_next_first_block": 0,
+      "cache_release_seconds": null,
+      "compile_processing_seconds": 11.803397616,
+      "compiles": [
+        {
+          "op": "MatMul",
+          "seconds": 0.232417838,
+          "ended_unix": 1796372485.927241
+        },
+        {
+          "op": "Add",
+          "seconds": 0.173675655,
+          "ended_unix": 1796372486.106032
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.17261306999999998,
+          "ended_unix": 1796372486.285477
+        },
+        {
+          "op": "RmsNorm",
+          "seconds": 0.169258985,
+          "ended_unix": 1796372486.459463
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.40161315200000003,
+          "ended_unix": 1796372486.865367
+        },
+        {
+          "op": "Add",
+          "seconds": 0.16596397799999998,
+          "ended_unix": 1796372487.034487
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.185773114,
+          "ended_unix": 1796372487.223602
+        },
+        {
+          "op": "Add",
+          "seconds": 0.190597827,
+          "ended_unix": 1796372487.416627
+        },
+        {
+          "op": "GatherV2",
+          "seconds": 0.415508649,
+          "ended_unix": 1796372487.851975
+        },
+        {
+          "op": "Add",
+          "seconds": 0.194309165,
+          "ended_unix": 1796372488.049952
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.203072557,
+          "ended_unix": 1796372488.256114
+        },
+        {
+          "op": "Add",
+          "seconds": 0.19011094399999998,
+          "ended_unix": 1796372488.449373
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.194517626,
+          "ended_unix": 1796372488.64708
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.230315969,
+          "ended_unix": 1796372488.880277
+        },
+        {
+          "op": "Add",
+          "seconds": 0.191566151,
+          "ended_unix": 1796372489.076828
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.198343575,
+          "ended_unix": 1796372489.281001
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.22865768,
+          "ended_unix": 1796372489.513103
+        },
+        {
+          "op": "Add",
+          "seconds": 0.184093386,
+          "ended_unix": 1796372489.701887
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.19542832100000002,
+          "ended_unix": 1796372489.902689
+        },
+        {
+          "op": "Cast",
+          "seconds": 0.20671320399999998,
+          "ended_unix": 1796372490.112555
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.188088865,
+          "ended_unix": 1796372490.302901
+        },
+        {
+          "op": "Index",
+          "seconds": 0.192916488,
+          "ended_unix": 1796372490.499747
+        },
+        {
+          "op": "Index",
+          "seconds": 0.16809718799999998,
+          "ended_unix": 1796372490.672295
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.150820816,
+          "ended_unix": 1796372490.828012
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.161800628,
+          "ended_unix": 1796372490.994698
+        },
+        {
+          "op": "IsFinite",
+          "seconds": 0.17674469099999998,
+          "ended_unix": 1796372491.181973
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.189647422,
+          "ended_unix": 1796372491.376653
+        },
+        {
+          "op": "Less",
+          "seconds": 0.187347161,
+          "ended_unix": 1796372491.567314
+        },
+        {
+          "op": "Greater",
+          "seconds": 0.181928436,
+          "ended_unix": 1796372491.751912
+        },
+        {
+          "op": "LogicalOr",
+          "seconds": 0.168275389,
+          "ended_unix": 1796372491.922924
+        },
+        {
+          "op": "ReduceAny",
+          "seconds": 0.149349078,
+          "ended_unix": 1796372492.074787
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.161821338,
+          "ended_unix": 1796372492.239684
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.169552976,
+          "ended_unix": 1796372492.412106
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.178191927,
+          "ended_unix": 1796372492.593214
+        },
+        {
+          "op": "Add",
+          "seconds": 0.190881408,
+          "ended_unix": 1796372492.786752
+        },
+        {
+          "op": "RealDiv",
+          "seconds": 0.192185045,
+          "ended_unix": 1796372493.008136
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.19026341500000002,
+          "ended_unix": 1796372493.200935
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.180987091,
+          "ended_unix": 1796372493.384385
+        },
+        {
+          "op": "Sub",
+          "seconds": 0.183595573,
+          "ended_unix": 1796372493.570479
+        },
+        {
+          "op": "IndexPutV2",
+          "seconds": 0.160410282,
+          "ended_unix": 1796372493.744147
+        },
+        {
+          "op": "ReduceAll",
+          "seconds": 0.177493684,
+          "ended_unix": 1796372493.931409
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.179611064,
+          "ended_unix": 1796372494.115104
+        },
+        {
+          "op": "Add",
+          "seconds": 0.18404557600000002,
+          "ended_unix": 1796372494.301568
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.176882701,
+          "ended_unix": 1796372494.485363
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.209444097,
+          "ended_unix": 1796372498.980775
+        },
+        {
+          "op": "Cos",
+          "seconds": 0.198138214,
+          "ended_unix": 1796372499.182088
+        },
+        {
+          "op": "Sin",
+          "seconds": 0.191934313,
+          "ended_unix": 1796372499.37688
+        },
+        {
+          "op": "ConcatD",
+          "seconds": 0.20243356399999998,
+          "ended_unix": 1796372499.581898
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.20291943699999998,
+          "ended_unix": 1796372499.78776
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.22477704199999998,
+          "ended_unix": 1796372500.015132
+        },
+        {
+          "op": "Add",
+          "seconds": 0.194986328,
+          "ended_unix": 1796372500.215027
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.204578094,
+          "ended_unix": 1796372500.425033
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.18260800900000002,
+          "ended_unix": 1796372500.610819
+        },
+        {
+          "op": "Slice",
+          "seconds": 0.179427983,
+          "ended_unix": 1796372500.792719
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.195524711,
+          "ended_unix": 1796372500.99141
+        },
+        {
+          "op": "Swish",
+          "seconds": 0.195787122,
+          "ended_unix": 1796372501.198233
+        },
+        {
+          "op": "Mul",
+          "seconds": 0.210615723,
+          "ended_unix": 1796372501.411483
+        },
+        {
+          "op": "MatMul",
+          "seconds": 0.226051317,
+          "ended_unix": 1796372501.642268
+        },
+        {
+          "op": "Add",
+          "seconds": 0.21911883399999998,
+          "ended_unix": 1796372501.865498
+        },
+        {
+          "op": "Transpose",
+          "seconds": 0.19956374,
+          "ended_unix": 1796372502.072489
+        }
+      ],
+      "sources": [
+        {
+          "path": "/root/ascend/log/debug/plog/plog-2907022_20261204082152872.log",
+          "sha256": "f3346b2abcb3ce6608b5d76c58dc882218e312936b9a23c1603928e23e839d7a"
+        },
+        {
+          "path": "/root/ascend/log/run/plog/plog-2907022_20261204081350015.log",
+          "sha256": "5dc672e24848a9e7a880b66eacb35facf5aa68eacffa8482f78d0ab73c5f94d9"
+        }
+      ]
+    }
+  ],
+  "complete_boundary_diagnostics": true,
+  "host_only": true,
+  "full_generation_completed": false,
+  "limits": [
+    "Stage synchronizations can change allocator timing and overlap.",
+    "Nested stage times overlap and must not be summed.",
+    "Compile processing can overlap device execution.",
+    "Boundary runs from last block completion to next first block completion."
+  ]
+}

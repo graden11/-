@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "mode-off",
+      "gate_selected": true,
+      "norm_selected": true,
+      "combined_selected": true,
+      "outputs_exact_with_shared_inverse": true
+    },
+    {
+      "case": "mode-gate",
+      "gate_selected": true,
+      "norm_selected": true,
+      "combined_selected": true,
+      "outputs_exact_with_shared_inverse": true
+    },
+    {
+      "case": "mode-norm1",
+      "gate_selected": true,
+      "norm_selected": true,
+      "combined_selected": true,
+      "outputs_exact_with_shared_inverse": true
+    },
+    {
+      "case": "mode-all",
+      "gate_selected": true,
+      "norm_selected": true,
+      "combined_selected": true,
+      "outputs_exact_with_shared_inverse": true
+    },
+    {
+      "case": "fallback",
+      "cpu": true,
+      "wrong_dtype": true,
+      "unaligned_rows": true,
+      "strided_source": true,
+      "weight_dtype": true,
+      "gradient_mode": true
+    },
+    {
+      "case": "invalid-index-gate",
+      "passed": true
+    },
+    {
+      "case": "invalid-index-norm",
+      "passed": true
+    },
+    {
+      "case": "sitecustomize-real-module",
+      "passed": true
+    }
+  ]
+}

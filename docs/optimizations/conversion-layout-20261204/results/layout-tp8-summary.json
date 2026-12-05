@@ -1,0 +1,830 @@
+{
+  "ranks": 8,
+  "all_intermediate_and_final_outputs_bitwise_equal": true,
+  "phases": {
+    "linear": {
+      "original": {
+        "count": 6,
+        "median_ms": 3009.5746289007366,
+        "min_ms": 3004.2787580750883,
+        "max_ms": 3028.076071990654,
+        "p25_ms": 3006.425633910112,
+        "p75_ms": 3016.6210927418433
+      },
+      "candidate": {
+        "count": 6,
+        "median_ms": 2892.83552847337,
+        "min_ms": 2877.136427909136,
+        "max_ms": 2904.194317990914,
+        "p25_ms": 2881.944759050384,
+        "p75_ms": 2897.4813562235795
+      },
+      "paired_savings_ms": [
+        109.46418484672904,
+        109.13812392391264,
+        129.53670206479728,
+        107.87171800620854,
+        124.55332698300481,
+        150.93964408151805
+      ],
+      "latency_reduction_percent": 3.8789235962560675,
+      "positive_pairs": 6,
+      "samples": [
+        {
+          "label": "linear-pair-0",
+          "variant": 0,
+          "max_rank_ms": 3007.0832218043506,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-0",
+          "variant": 1,
+          "max_rank_ms": 2897.6190369576216,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-1",
+          "variant": 1,
+          "max_rank_ms": 2897.0683140214533,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-1",
+          "variant": 0,
+          "max_rank_ms": 3006.206437945366,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-2",
+          "variant": 0,
+          "max_rank_ms": 3018.1394449900836,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-2",
+          "variant": 1,
+          "max_rank_ms": 2888.6027429252863,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-3",
+          "variant": 1,
+          "max_rank_ms": 2904.194317990914,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-3",
+          "variant": 0,
+          "max_rank_ms": 3012.0660359971225,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-4",
+          "variant": 0,
+          "max_rank_ms": 3004.2787580750883,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-4",
+          "variant": 1,
+          "max_rank_ms": 2879.7254310920835,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-5",
+          "variant": 1,
+          "max_rank_ms": 2877.136427909136,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "linear-pair-5",
+          "variant": 0,
+          "max_rank_ms": 3028.076071990654,
+          "peak_allocated_bytes": 29847685120
+        }
+      ]
+    },
+    "mlp": {
+      "original": {
+        "count": 6,
+        "median_ms": 2902.627195464447,
+        "min_ms": 2888.998094946146,
+        "max_ms": 2929.9703519791365,
+        "p25_ms": 2898.18017143989,
+        "p75_ms": 2909.321875020396
+      },
+      "candidate": {
+        "count": 6,
+        "median_ms": 2851.82485752739,
+        "min_ms": 2834.895855979994,
+        "max_ms": 2864.8530300706625,
+        "p25_ms": 2844.8843018268235,
+        "p75_ms": 2859.514606243465
+      },
+      "paired_savings_ms": [
+        65.11732190847397,
+        50.27124099433422,
+        59.24274283461273,
+        39.57372880540788,
+        48.41535212472081,
+        61.806475976482034
+      ],
+      "latency_reduction_percent": 1.750219181314061,
+      "positive_pairs": 6,
+      "samples": [
+        {
+          "label": "mlp-pair-0",
+          "variant": 1,
+          "max_rank_ms": 2929.9703519791365,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-0",
+          "variant": 2,
+          "max_rank_ms": 2864.8530300706625,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-1",
+          "variant": 2,
+          "max_rank_ms": 2861.2776920199394,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-1",
+          "variant": 1,
+          "max_rank_ms": 2911.5489330142736,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-2",
+          "variant": 1,
+          "max_rank_ms": 2902.6136898901314,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-2",
+          "variant": 2,
+          "max_rank_ms": 2843.3709470555186,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-3",
+          "variant": 2,
+          "max_rank_ms": 2849.424366140738,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-3",
+          "variant": 1,
+          "max_rank_ms": 2888.998094946146,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-4",
+          "variant": 1,
+          "max_rank_ms": 2902.640701038763,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-4",
+          "variant": 2,
+          "max_rank_ms": 2854.225348914042,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-5",
+          "variant": 2,
+          "max_rank_ms": 2834.895855979994,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "mlp-pair-5",
+          "variant": 1,
+          "max_rank_ms": 2896.702331956476,
+          "peak_allocated_bytes": 29847685120
+        }
+      ]
+    },
+    "qk": {
+      "original": {
+        "count": 6,
+        "median_ms": 2849.021968431771,
+        "min_ms": 2839.445366989821,
+        "max_ms": 2862.723568920046,
+        "p25_ms": 2845.3458826988935,
+        "p75_ms": 2853.8363719708286
+      },
+      "candidate": {
+        "count": 6,
+        "median_ms": 2774.763502064161,
+        "min_ms": 2766.20759582147,
+        "max_ms": 2793.7372580636293,
+        "p25_ms": 2770.0216187513433,
+        "p75_ms": 2781.9938515895046
+      },
+      "paired_savings_ms": [
+        51.15957488305867,
+        82.27259595878422,
+        89.87202076241374,
+        77.98940502107143,
+        62.92638182640076,
+        73.23777116835117
+      ],
+      "latency_reduction_percent": 2.6064546777954445,
+      "positive_pairs": 6,
+      "samples": [
+        {
+          "label": "qk-pair-0",
+          "variant": 2,
+          "max_rank_ms": 2844.896832946688,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-0",
+          "variant": 3,
+          "max_rank_ms": 2793.7372580636293,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-1",
+          "variant": 3,
+          "max_rank_ms": 2769.078308949247,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-1",
+          "variant": 2,
+          "max_rank_ms": 2851.350904908031,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-2",
+          "variant": 2,
+          "max_rank_ms": 2862.723568920046,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-2",
+          "variant": 3,
+          "max_rank_ms": 2772.8515481576324,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-3",
+          "variant": 3,
+          "max_rank_ms": 2776.6754559706897,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-3",
+          "variant": 2,
+          "max_rank_ms": 2854.664860991761,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-4",
+          "variant": 2,
+          "max_rank_ms": 2846.6930319555104,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-4",
+          "variant": 3,
+          "max_rank_ms": 2783.7666501291096,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-5",
+          "variant": 3,
+          "max_rank_ms": 2766.20759582147,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "qk-pair-5",
+          "variant": 2,
+          "max_rank_ms": 2839.445366989821,
+          "peak_allocated_bytes": 29847685120
+        }
+      ]
+    },
+    "total": {
+      "original": {
+        "count": 6,
+        "median_ms": 3016.6570824803784,
+        "min_ms": 3005.1145418547094,
+        "max_ms": 3022.1276339143515,
+        "p25_ms": 3007.829827896785,
+        "p75_ms": 3021.623063890729
+      },
+      "candidate": {
+        "count": 6,
+        "median_ms": 2765.670148539357,
+        "min_ms": 2759.9334761034697,
+        "max_ms": 2784.9138660822064,
+        "p25_ms": 2760.7514446717687,
+        "p75_ms": 2775.4068447393365
+      },
+      "paired_savings_ms": [
+        242.3832828644663,
+        262.1728878002614,
+        228.22713502682745,
+        253.86989791877568,
+        242.9768757428974,
+        245.14013598673046
+      ],
+      "latency_reduction_percent": 8.320035293327177,
+      "positive_pairs": 6,
+      "samples": [
+        {
+          "label": "total-pair-0",
+          "variant": 0,
+          "max_rank_ms": 3020.173163851723,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-0",
+          "variant": 3,
+          "max_rank_ms": 2777.7898809872568,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-1",
+          "variant": 3,
+          "max_rank_ms": 2759.9334761034697,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-1",
+          "variant": 0,
+          "max_rank_ms": 3022.106363903731,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-2",
+          "variant": 0,
+          "max_rank_ms": 3013.141001109034,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-2",
+          "variant": 3,
+          "max_rank_ms": 2784.9138660822064,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-3",
+          "variant": 3,
+          "max_rank_ms": 2768.257735995576,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-3",
+          "variant": 0,
+          "max_rank_ms": 3022.1276339143515,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-4",
+          "variant": 0,
+          "max_rank_ms": 3006.0594368260354,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-4",
+          "variant": 3,
+          "max_rank_ms": 2763.082561083138,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-5",
+          "variant": 3,
+          "max_rank_ms": 2759.974405867979,
+          "peak_allocated_bytes": 29847685120
+        },
+        {
+          "label": "total-pair-5",
+          "variant": 0,
+          "max_rank_ms": 3005.1145418547094,
+          "peak_allocated_bytes": 29847685120
+        }
+      ]
+    }
+  },
+  "trace": {
+    "layout_block_original": {
+      "scope_wall_ms": 3176.41344,
+      "kernel_types": {
+        "Swish": {
+          "count": 2,
+          "device_ms": 0.806828
+        },
+        "Cast": {
+          "count": 1087,
+          "device_ms": 828.6091540000021
+        },
+        "Mul": {
+          "count": 304,
+          "device_ms": 5.523416000000002
+        },
+        "MatMul": {
+          "count": 297,
+          "device_ms": 51.255820000000014
+        },
+        "Add": {
+          "count": 151,
+          "device_ms": 0.6226440000000008
+        },
+        "hcom_allGather_": {
+          "count": 1,
+          "device_ms": 0.03246
+        },
+        "prob_bf16_expand_n2752512_65c4ff99a3__kernel0": {
+          "count": 146,
+          "device_ms": 10.611717000000008
+        },
+        "Square": {
+          "count": 148,
+          "device_ms": 1.6736599999999995
+        },
+        "ReduceMeanD": {
+          "count": 148,
+          "device_ms": 1.6798700000000004
+        },
+        "Rsqrt": {
+          "count": 148,
+          "device_ms": 0.17850999999999986
+        },
+        "prob_affine_r512_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 146,
+          "device_ms": 87.79694999999998
+        },
+        "prob_bf16_expand_n2064384_65c4ff99a3__kernel0": {
+          "count": 2,
+          "device_ms": 0.10936100000000001
+        },
+        "prob_affine_r384_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 2,
+          "device_ms": 0.894259
+        },
+        "ConcatD": {
+          "count": 14,
+          "device_ms": 0.7414759999999999
+        },
+        "Equal": {
+          "count": 302,
+          "device_ms": 43.52176999999997
+        },
+        "ReduceAllD": {
+          "count": 1197,
+          "device_ms": 59.092127000000126
+        },
+        "Abs": {
+          "count": 1198,
+          "device_ms": 19.840404000000003
+        },
+        "LessEqual": {
+          "count": 596,
+          "device_ms": 10.301741999999992
+        },
+        "ReduceMaxD": {
+          "count": 303,
+          "device_ms": 25.205993999999976
+        },
+        "RealDiv": {
+          "count": 303,
+          "device_ms": 3.935607999999999
+        },
+        "Pack": {
+          "count": 96,
+          "device_ms": 0.2541800000000001
+        },
+        "Less": {
+          "count": 301,
+          "device_ms": 5.287045999999999
+        },
+        "BF16FiniteBits": {
+          "count": 296,
+          "device_ms": 6.300475
+        },
+        "AsStrided": {
+          "count": 13,
+          "device_ms": 1.977378
+        },
+        "RmsNorm": {
+          "count": 2,
+          "device_ms": 3.4195339999999996
+        },
+        "TileD": {
+          "count": 4,
+          "device_ms": 0.0532
+        },
+        "Slice": {
+          "count": 4,
+          "device_ms": 1.175602
+        },
+        "Transpose": {
+          "count": 13,
+          "device_ms": 2.320902
+        },
+        "ViewCopy": {
+          "count": 3,
+          "device_ms": 22.553545
+        },
+        "Fill": {
+          "count": 3,
+          "device_ms": 0.0030800000000000003
+        },
+        "MemSet": {
+          "count": 3,
+          "device_ms": 0.0032900000000000004
+        },
+        "PadV3": {
+          "count": 3,
+          "device_ms": 0.423114
+        },
+        "prob_native_h7_q37760_k37760_v37745_31e0c14493__kernel0": {
+          "count": 1,
+          "device_ms": 1530.722302
+        },
+        "prob_bf16_store_h7_r37760_t37760_w128_s0__kernel0": {
+          "count": 1,
+          "device_ms": 4.899229
+        },
+        "hcom_allReduce_": {
+          "count": 2,
+          "device_ms": 94.332472
+        },
+        "prob_gate_r37760_w5376_g3_s32256_58c08cef78__kernel0": {
+          "count": 2,
+          "device_ms": 81.730576
+        }
+      },
+      "casts": {
+        "FLOAT -> DT_BF16": {
+          "count": 339,
+          "device_ms": 528.695222
+        },
+        "DT_BF16 -> FLOAT": {
+          "count": 143,
+          "device_ms": 292.391429
+        },
+        "INT32 -> FLOAT": {
+          "count": 4,
+          "device_ms": 0.009430000000000001
+        },
+        "FLOAT -> FLOAT16": {
+          "count": 303,
+          "device_ms": 3.0320990000000005
+        },
+        "FLOAT16 -> FLOAT": {
+          "count": 296,
+          "device_ms": 3.6443359999999982
+        },
+        "INT64 -> FLOAT": {
+          "count": 2,
+          "device_ms": 0.836638
+        }
+      },
+      "synchronization_events": {
+        "aten::_local_scalar_dense": 763,
+        "aten::item": 763,
+        "AscendCL@aclrtSynchronizeDeviceWithTimeout": 2,
+        "AscendCL@aclrtSynchronizeStreamWithTimeout": 97
+      },
+      "kernel_count": 7242
+    },
+    "layout_block_candidate": {
+      "scope_wall_ms": 2991.98044,
+      "kernel_types": {
+        "Swish": {
+          "count": 2,
+          "device_ms": 0.806578
+        },
+        "Cast": {
+          "count": 773,
+          "device_ms": 462.4920370000001
+        },
+        "Mul": {
+          "count": 304,
+          "device_ms": 4.403937000000002
+        },
+        "MatMul": {
+          "count": 297,
+          "device_ms": 51.20689099999996
+        },
+        "Add": {
+          "count": 151,
+          "device_ms": 0.6221550000000011
+        },
+        "hcom_allGather_": {
+          "count": 1,
+          "device_ms": 0.532005
+        },
+        "prob_bf16_expand_n2752512_65c4ff99a3__kernel0": {
+          "count": 146,
+          "device_ms": 10.606821000000002
+        },
+        "Square": {
+          "count": 148,
+          "device_ms": 1.6054500000000007
+        },
+        "ReduceMeanD": {
+          "count": 148,
+          "device_ms": 1.6793700000000007
+        },
+        "Rsqrt": {
+          "count": 148,
+          "device_ms": 0.17870999999999984
+        },
+        "prob_affine_r512_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 146,
+          "device_ms": 86.122134
+        },
+        "prob_bf16_expand_n2064384_65c4ff99a3__kernel0": {
+          "count": 2,
+          "device_ms": 0.110411
+        },
+        "prob_affine_r384_w5376_g3_s32256_d15f2da20d__kernel0": {
+          "count": 2,
+          "device_ms": 0.8597680000000001
+        },
+        "ConcatD": {
+          "count": 14,
+          "device_ms": 0.629684
+        },
+        "Equal": {
+          "count": 302,
+          "device_ms": 35.896948999999985
+        },
+        "ReduceAllD": {
+          "count": 1197,
+          "device_ms": 59.09378700000003
+        },
+        "Abs": {
+          "count": 1198,
+          "device_ms": 13.032396999999992
+        },
+        "LessEqual": {
+          "count": 596,
+          "device_ms": 10.272123000000004
+        },
+        "ReduceMaxD": {
+          "count": 303,
+          "device_ms": 25.20763999999998
+        },
+        "RealDiv": {
+          "count": 303,
+          "device_ms": 3.9644110000000023
+        },
+        "Pack": {
+          "count": 96,
+          "device_ms": 0.25610000000000016
+        },
+        "Less": {
+          "count": 301,
+          "device_ms": 5.290716000000003
+        },
+        "prob_bf16_io_round_r512_w2688_s2688_d2688_479ca1e70a__kernel0": {
+          "count": 73,
+          "device_ms": 17.635116999999994
+        },
+        "BF16FiniteBits": {
+          "count": 296,
+          "device_ms": 4.693779999999999
+        },
+        "prob_bf16_io_round_r384_w2688_s2688_d2688_479ca1e70a__kernel0": {
+          "count": 1,
+          "device_ms": 0.18191200000000002
+        },
+        "prob_bf16_io_copy_r37760_w896_s2688_d896_479ca1e70a__kernel0": {
+          "count": 2,
+          "device_ms": 0.316293
+        },
+        "RmsNorm": {
+          "count": 2,
+          "device_ms": 3.430444
+        },
+        "prob_bf16_io_copy_r264320_w96_s128_d96_479ca1e70a__kernel0": {
+          "count": 2,
+          "device_ms": 0.898449
+        },
+        "AsStrided": {
+          "count": 9,
+          "device_ms": 1.099841
+        },
+        "TileD": {
+          "count": 4,
+          "device_ms": 0.05529
+        },
+        "prob_bf16_io_copy_r264320_w96_s96_d128_479ca1e70a__kernel0": {
+          "count": 2,
+          "device_ms": 0.8616980000000001
+        },
+        "prob_bf16_io_copy_r264320_w32_s128_d128_479ca1e70a__kernel0": {
+          "count": 2,
+          "device_ms": 0.610826
+        },
+        "Transpose": {
+          "count": 13,
+          "device_ms": 2.3637620000000004
+        },
+        "ViewCopy": {
+          "count": 3,
+          "device_ms": 22.567065
+        },
+        "Fill": {
+          "count": 3,
+          "device_ms": 0.00308
+        },
+        "MemSet": {
+          "count": 3,
+          "device_ms": 0.00347
+        },
+        "PadV3": {
+          "count": 3,
+          "device_ms": 0.41761499999999996
+        },
+        "prob_native_h7_q37760_k37760_v37745_31e0c14493__kernel0": {
+          "count": 1,
+          "device_ms": 1543.4522490000002
+        },
+        "prob_bf16_store_h7_r37760_t37760_w128_s0__kernel0": {
+          "count": 1,
+          "device_ms": 4.848389
+        },
+        "prob_bf16_io_round_r512_w5376_s5376_d5376_479ca1e70a__kernel0": {
+          "count": 146,
+          "device_ms": 70.8121
+        },
+        "prob_bf16_io_round_r384_w5376_s5376_d5376_479ca1e70a__kernel0": {
+          "count": 2,
+          "device_ms": 0.7247370000000001
+        },
+        "hcom_allReduce_": {
+          "count": 2,
+          "device_ms": 60.797887
+        },
+        "prob_gate_r37760_w5376_g3_s32256_58c08cef78__kernel0": {
+          "count": 2,
+          "device_ms": 81.718436
+        },
+        "prob_bf16_io_round_r512_w3584_s3584_d3584_479ca1e70a__kernel0": {
+          "count": 73,
+          "device_ms": 23.456459000000017
+        },
+        "prob_bf16_io_round_r384_w3584_s3584_d3584_479ca1e70a__kernel0": {
+          "count": 1,
+          "device_ms": 0.241333
+        },
+        "prob_bf16_io_copy_r37760_w1792_s3584_d1792_479ca1e70a__kernel0": {
+          "count": 2,
+          "device_ms": 0.619586
+        }
+      },
+      "casts": {
+        "FLOAT -> DT_BF16": {
+          "count": 35,
+          "device_ms": 223.813986
+        },
+        "DT_BF16 -> FLOAT": {
+          "count": 133,
+          "device_ms": 232.39972599999993
+        },
+        "INT32 -> FLOAT": {
+          "count": 4,
+          "device_ms": 0.00958
+        },
+        "FLOAT -> FLOAT16": {
+          "count": 303,
+          "device_ms": 2.784858000000001
+        },
+        "FLOAT16 -> FLOAT": {
+          "count": 296,
+          "device_ms": 2.6866600000000007
+        },
+        "INT64 -> FLOAT": {
+          "count": 2,
+          "device_ms": 0.7972269999999999
+        }
+      },
+      "synchronization_events": {
+        "aten::_local_scalar_dense": 763,
+        "aten::item": 763,
+        "AscendCL@aclrtSynchronizeDeviceWithTimeout": 2,
+        "AscendCL@aclrtSynchronizeStreamWithTimeout": 97
+      },
+      "kernel_count": 7226
+    }
+  },
+  "removed_casts": {
+    "FLOAT -> DT_BF16": 304,
+    "DT_BF16 -> FLOAT": 10,
+    "INT32 -> FLOAT": 0,
+    "FLOAT -> FLOAT16": 0,
+    "FLOAT16 -> FLOAT": 0,
+    "INT64 -> FLOAT": 0
+  },
+  "removed_device_tasks": 16,
+  "synchronization_events_identical": true
+}

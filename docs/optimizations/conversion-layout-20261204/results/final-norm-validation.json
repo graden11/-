@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "shape": [
+        1,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        1,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        1,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        511,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        511,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        511,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        512,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        512,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        512,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        513,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        513,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        513,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        2048,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        2048,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        2048,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        8193,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        8193,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        8193,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        37760,
+        5376
+      ],
+      "chunk_rows": 512,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        37760,
+        5376
+      ],
+      "chunk_rows": 2048,
+      "bitwise_equal": true
+    },
+    {
+      "shape": [
+        37760,
+        5376
+      ],
+      "chunk_rows": 8192,
+      "bitwise_equal": true
+    }
+  ],
+  "timings": [
+    {
+      "repeat": 0,
+      "chunk_rows": 0,
+      "ms": 64.46091807447374
+    },
+    {
+      "repeat": 0,
+      "chunk_rows": 512,
+      "ms": 132.80693488195539
+    },
+    {
+      "repeat": 0,
+      "chunk_rows": 2048,
+      "ms": 90.01410100609064
+    },
+    {
+      "repeat": 0,
+      "chunk_rows": 8192,
+      "ms": 72.48553610406816
+    },
+    {
+      "repeat": 1,
+      "chunk_rows": 8192,
+      "ms": 72.86354806274176
+    },
+    {
+      "repeat": 1,
+      "chunk_rows": 2048,
+      "ms": 89.98915017582476
+    },
+    {
+      "repeat": 1,
+      "chunk_rows": 512,
+      "ms": 131.97493087500334
+    },
+    {
+      "repeat": 1,
+      "chunk_rows": 0,
+      "ms": 64.66453894972801
+    },
+    {
+      "repeat": 2,
+      "chunk_rows": 0,
+      "ms": 64.2290071118623
+    },
+    {
+      "repeat": 2,
+      "chunk_rows": 512,
+      "ms": 132.33607285656035
+    },
+    {
+      "repeat": 2,
+      "chunk_rows": 2048,
+      "ms": 90.14374110847712
+    },
+    {
+      "repeat": 2,
+      "chunk_rows": 8192,
+      "ms": 72.565897135064
+    },
+    {
+      "repeat": 3,
+      "chunk_rows": 8192,
+      "ms": 72.58536689914763
+    },
+    {
+      "repeat": 3,
+      "chunk_rows": 2048,
+      "ms": 90.52554285153747
+    },
+    {
+      "repeat": 3,
+      "chunk_rows": 512,
+      "ms": 132.727273972705
+    },
+    {
+      "repeat": 3,
+      "chunk_rows": 0,
+      "ms": 63.792665023356676
+    }
+  ],
+  "final_norm_eps": 1e-05,
+  "median_ms": {
+    "0": 64.34496259316802,
+    "512": 132.53167341463268,
+    "2048": 90.07892105728388,
+    "8192": 72.57563201710582
+  }
+}

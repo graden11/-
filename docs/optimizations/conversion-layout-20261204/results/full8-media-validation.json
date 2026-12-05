@@ -1,0 +1,31 @@
+{
+  "path": "/opt/h3-prob/logs/cumulative-acceptance-20261204/full8/request/output.mp4",
+  "bytes": 5733879,
+  "num_inference_steps": 8,
+  "server_inference_s": 1399.7195022460073,
+  "client_total_s": 1410.7064033839852,
+  "streams": [
+    {
+      "type": "video",
+      "codec": "h264",
+      "duration": 5.166666666666667
+    },
+    {
+      "type": "audio",
+      "codec": "aac",
+      "duration": 5.175
+    }
+  ],
+  "frames": 124,
+  "sizes": [
+    [
+      1344,
+      768
+    ]
+  ],
+  "audio_samples_per_channel": 165600,
+  "first_frame_rgb_std": 36.30749144065641,
+  "peak_memory_mb_api": 29138.0,
+  "5090_reference_s": 60.582,
+  "ratio_vs_5090": 23.104544291142705
+}

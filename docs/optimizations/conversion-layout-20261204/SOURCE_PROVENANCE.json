@@ -1,0 +1,352 @@
+[
+  {
+    "source": "compat/prob_checks.py",
+    "packaged": "compat/prob_checks.py",
+    "source_sha256": "d92323fd4f146cd10b9bf809c745804d9947927ed40ca926ce29d65edf92448b"
+  },
+  {
+    "source": "compat/prob_linear.py",
+    "packaged": "compat/prob_linear.py",
+    "source_sha256": "357dc7c6c6271b89051e7bea1fbbffbd039acd85e091b4c1d2c7c1b4d6965e25"
+  },
+  {
+    "source": "compat/prob_layout_io.py",
+    "packaged": "compat/prob_layout_io.py",
+    "source_sha256": "49e62a90d9661659d93f07c651852e251c494e4c3b1d90f3e7623ebcd8ccad85"
+  },
+  {
+    "source": "compat/prob_layout_paths.py",
+    "packaged": "compat/prob_layout_paths.py",
+    "source_sha256": "f3cab13aa6a8ce07e0300600ffb6238c9ce5cc34d929913797be195bec2e163e"
+  },
+  {
+    "source": "compat/prob_final_norm.py",
+    "packaged": "compat/prob_final_norm.py",
+    "source_sha256": "35a43fda017e55b217f067843fc52a247f94f874e66ee1a4368037f881e80715"
+  },
+  {
+    "source": "compat/prob_bf16_checks.py",
+    "packaged": "compat/prob_bf16_checks.py",
+    "source_sha256": "c9fea072413511073977bd28fe6cca83d3c3acc1337dabb3f34150eb802f280f"
+  },
+  {
+    "source": "compat/prob_modulation.py",
+    "packaged": "compat/prob_modulation.py",
+    "source_sha256": "a9269c0acb5f0b877de3d975b86ea89bde7f3321fcf547a30fd19f8968f572fd"
+  },
+  {
+    "source": "compat/prob_modulation_fusion.py",
+    "packaged": "compat/prob_modulation_fusion.py",
+    "source_sha256": "537f2bab9235d6d113c84ad12f6ef4eec6b07abff2e6648f4b9e06f6543d1aa6"
+  },
+  {
+    "source": "compat/prob_operator_ab.py",
+    "packaged": "compat/prob_operator_ab.py",
+    "source_sha256": "663edcb23bbbeace2e6dcf04e5e3fd4edab83239493d3e932e746cd94202d102"
+  },
+  {
+    "source": "compat/prob_weight_metadata.py",
+    "packaged": "compat/prob_weight_metadata.py",
+    "source_sha256": "701099f8cddd776fb96636940c44c9f8f80cebe7dad89c7a3cabf944ae2c5a9b"
+  },
+  {
+    "source": "compat/bf16_finite/__init__.py",
+    "packaged": "compat/bf16_finite/__init__.py",
+    "source_sha256": "1318b5dbe0e9e804c02043cb2bca38b47457b323bbf08d6bfecbcd71ecb09090"
+  },
+  {
+    "source": "compat/bf16_finite/build_check.py",
+    "packaged": "compat/bf16_finite/build_check.py",
+    "source_sha256": "00e523910a9931bbc9cfb3308d7df78c2ab39579c0c3a0d09fa489e6efe86c95"
+  },
+  {
+    "source": "compat/bf16_finite/queued_check.cpp",
+    "packaged": "compat/bf16_finite/queued_check.cpp",
+    "source_sha256": "5dfda7fe074d7f7e90984636c542a3c8b89c9f8c89b776c225ba50c6e7b89e45"
+  },
+  {
+    "source": "compat/bf16_finite/runtime.py",
+    "packaged": "compat/bf16_finite/runtime.py",
+    "source_sha256": "04d81a3a9408b3fc667dd0da95d614f2443ae5f7ffc455f54b7f9c52ad0055d2"
+  },
+  {
+    "source": "compat/bf16_expand/__init__.py",
+    "packaged": "compat/bf16_expand/__init__.py",
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "source": "compat/bf16_expand/build_expand.py",
+    "packaged": "compat/bf16_expand/build_expand.py",
+    "source_sha256": "65c4ff99a304e9d6c97711667152444228da7db47863bcccbfb33dd5bee0fbdc"
+  },
+  {
+    "source": "compat/bf16_expand/queued_expand.cpp",
+    "packaged": "compat/bf16_expand/queued_expand.cpp",
+    "source_sha256": "7fbc6635b1db99c9f7a2e1171cd7bbf4c0b62ce2b187874b8ea666cff4557899"
+  },
+  {
+    "source": "compat/bf16_expand/runtime.py",
+    "packaged": "compat/bf16_expand/runtime.py",
+    "source_sha256": "51f8ce45d9cbff2b7e8e886967c4078d5634b92157d24cff617699682dab981a"
+  },
+  {
+    "source": "compat/bf16_io/__init__.py",
+    "packaged": "compat/bf16_io/__init__.py",
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "source": "compat/bf16_io/build_io.py",
+    "packaged": "compat/bf16_io/build_io.py",
+    "source_sha256": "479ca1e70a3c1b504f1809b22403dc83e1edfc5fe90729ea99be5dc68fee290c"
+  },
+  {
+    "source": "compat/bf16_io/queued_io.cpp",
+    "packaged": "compat/bf16_io/queued_io.cpp",
+    "source_sha256": "7ca5633736a0fdb963a1c2ad16e81358604e031eba16b594a41e0025166a585b"
+  },
+  {
+    "source": "compat/bf16_io/runtime.py",
+    "packaged": "compat/bf16_io/runtime.py",
+    "source_sha256": "b368fefb6a0f048162d95277bea3eb1cfbbfece0fefc94793d2cd91929b42f8e"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/__init__.py",
+    "packaged": "compat/modulation_fusion/__init__.py",
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/bit_math.py",
+    "packaged": "compat/modulation_fusion/bit_math.py",
+    "source_sha256": "b8a3e60e556b1e3c31c503e8ff6f6d9ce75f250113f168feb3de61d7dd7075c8"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/build_gate.py",
+    "packaged": "compat/modulation_fusion/build_gate.py",
+    "source_sha256": "58c08cef786e1ba4b8093904c3ef8d4d5b2f359cf4f0a1d45ca97d82de228f98"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/build_affine.py",
+    "packaged": "compat/modulation_fusion/build_affine.py",
+    "source_sha256": "023c71434dbd85944987df77fa3f91c5b67d42c6f9064583e9adc065b2328b3f"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/build_norm.py",
+    "packaged": "compat/modulation_fusion/build_norm.py",
+    "source_sha256": "0942122ee37588841cafce63a1c42f47b7bccadb310d941eca8dc7f26053c0ab"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/runtime.py",
+    "packaged": "compat/modulation_fusion/runtime.py",
+    "source_sha256": "32f82be405bccc2c0bd4a51f9209352045d4353a0ef21a4b572a05065344732d"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/norm_runtime.py",
+    "packaged": "compat/modulation_fusion/norm_runtime.py",
+    "source_sha256": "b87972a47299bb3b036f4dd0bb95ffbe52d2e5655ead741ed42d9553ea34c8c9"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/affine_runtime.py",
+    "packaged": "compat/modulation_fusion/affine_runtime.py",
+    "source_sha256": "67d441143e97dacb165fa25f364bfa393727a350ef37939ff4feae61b7ffc002"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/fusion.py",
+    "packaged": "compat/modulation_fusion/fusion.py",
+    "source_sha256": "123bc869846453f451d98234d297d46829cc1e8f8a56a91ffc58da3b314797a6"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/queued_gate.cpp",
+    "packaged": "compat/modulation_fusion/queued_gate.cpp",
+    "source_sha256": "6ee8302fa4db0d3b2821c9ce7e1e5f1678151ceb82eb2aef5ef49d3169a64827"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/queued_norm.cpp",
+    "packaged": "compat/modulation_fusion/queued_norm.cpp",
+    "source_sha256": "1b934b27874e892509bfe60ca17588ccc8c371d71fe7654b3c44d07bee26638b"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/queued_affine.cpp",
+    "packaged": "compat/modulation_fusion/queued_affine.cpp",
+    "source_sha256": "a96b030052268852b5d0fd6b92b255f65e8524f667df671eec2d2d4cc62fc35f"
+  },
+  {
+    "source": "experiments/conversion-layout-20261204/validate_io.py",
+    "packaged": "tests/validate_io.py",
+    "source_sha256": "86c4ebc418729b958e7fbba89d1fc8c6a4939cdf95e86d1ef66c4f771fcc5810"
+  },
+  {
+    "source": "experiments/conversion-layout-20261204/validate_paths.py",
+    "packaged": "tests/validate_paths.py",
+    "source_sha256": "8338b6f15aba5e88b4b2b3e0ae3d797f659430f6fdbba6e76571efb5505a7261"
+  },
+  {
+    "source": "experiments/conversion-layout-20261204/validate_linear_input.py",
+    "packaged": "tests/validate_linear_input.py",
+    "source_sha256": "4f61e8863f0587dfd34a1ef06d30a209f6c5e0a8ca3631d4c7a526c3ed072e98"
+  },
+  {
+    "source": "experiments/conversion-layout-20261204/validate_batch_flags.py",
+    "packaged": "tests/validate_batch_flags.py",
+    "source_sha256": "7cadff04dcaa4ca02aa785e35d2bddc53e259a9ed887092d565e453c553913d2"
+  },
+  {
+    "source": "experiments/conversion-layout-20261204/validate_final_norm.py",
+    "packaged": "tests/validate_final_norm.py",
+    "source_sha256": "9221908ec150cd8a62679f71b9891fe7bb99423703d4c60523523c2015681d56"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/validate_gate.py",
+    "packaged": "tests/validate_gate.py",
+    "source_sha256": "1e6f45d1719f53db155ca5eafc3a93a0af1c73c7cebce189ada94931030c2421"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/validate_chain.py",
+    "packaged": "tests/validate_chain.py",
+    "source_sha256": "b80c316e63d29be8e3856bf73220e8e5e5e51823dfc41d1f4291bc9cf501826a"
+  },
+  {
+    "source": "experiments/modulation-fusion-20261204/validate_integration.py",
+    "packaged": "tests/validate_integration.py",
+    "source_sha256": "cb93b7584cefafc01a6e6aa99ba17f1539f0aaba10427d45708d21e06af0b3ee"
+  },
+  {
+    "source": "TEXT_NUMERICS_RESULTS_20261204.md",
+    "packaged": "docs/optimizations/conversion-layout-20261204/TEXT_NUMERICS_RESULTS_20261204.md",
+    "source_sha256": "b4f45a1d1ade1a3fd738c0c07cdc5d2cfe4ab5a91f14080f933462637583583e"
+  },
+  {
+    "source": "SERVICE_NUMERICS_RESULTS_20261204.md",
+    "packaged": "docs/optimizations/conversion-layout-20261204/SERVICE_NUMERICS_RESULTS_20261204.md",
+    "source_sha256": "319b089efb40a10ec56f076adb7d5d28f0d54948e757769524e7208c1cfbb60a"
+  },
+  {
+    "source": "SERVICE_STABILITY_ATTEMPTS_20261204.md",
+    "packaged": "docs/optimizations/conversion-layout-20261204/SERVICE_STABILITY_ATTEMPTS_20261204.md",
+    "source_sha256": "221fba19853be743d682d66151b7698f19323981918e71aa7e59969a031459ae"
+  },
+  {
+    "source": "STEP_BOUNDARY_RESULTS_20261204.md",
+    "packaged": "docs/optimizations/conversion-layout-20261204/STEP_BOUNDARY_RESULTS_20261204.md",
+    "source_sha256": "75e94f1ecbb62183b354b38ec7dbd7bb2f6a176c050c8ed82c10573557c8eb7b"
+  },
+  {
+    "source": "WARMUP_WORKFLOW_20261204.md",
+    "packaged": "docs/optimizations/conversion-layout-20261204/WARMUP_WORKFLOW_20261204.md",
+    "source_sha256": "9de9ac6717f18f10fea2ba562b0951000fceb394b20849a7dce8c52260930472"
+  },
+  {
+    "source": "BF16_CAST_ORIGINS_20261203.md",
+    "packaged": "docs/optimizations/conversion-layout-20261204/BF16_CAST_ORIGINS_20261203.md",
+    "source_sha256": "0bc7cc9045708d5ac5b6f06ced3fc2bb6d7bd7c58cf8de8eb69b0e5e296457a4"
+  },
+  {
+    "source": "logs/cumulative-acceptance-20261204/full8/full8-audit.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/full8-audit.json",
+    "source_sha256": "8f703bd0ebb6bd435fce908a61f98eefeda7171c7f37cfafd3364f1b1e2888bb"
+  },
+  {
+    "source": "logs/cumulative-acceptance-20261204/full8/request/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/full8-media-validation.json",
+    "source_sha256": "fbdade4bd1c6a8ff97ef10592f2144ffda80f8527876b953233e471bd83de0d8"
+  },
+  {
+    "source": "logs/cumulative-acceptance-20261204/full8/request/status.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/full8-status.json",
+    "source_sha256": "4aeda53c5568c0352a077d78a714cf65f7bb98016549df96074770e42841c2f3"
+  },
+  {
+    "source": "logs/conversion-layout-20261204/tp8/summary.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/layout-tp8-summary.json",
+    "source_sha256": "fef352f5ead1406d434b03ee04ec8bc79ce28a2f56ef984e6f138105c9637511"
+  },
+  {
+    "source": "logs/norm-input-core-20261204/tp8/summary.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/norm-input-tp8-summary.json",
+    "source_sha256": "380a533594483aac48e3d5ac47c932698844a48f3b0994174b06bc3e96725629"
+  },
+  {
+    "source": "logs/modulation-fusion-20261204/chain-tp8-final/summary.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/modulation-tp8-summary.json",
+    "source_sha256": "d04b21c501df4218806280a9ba626be31ac3a43751e73aa9974a4a31e2e67e45"
+  },
+  {
+    "source": "logs/cumulative-acceptance-20261204/remaining-io-tp8/summary.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/remaining-io-tp8-summary.json",
+    "source_sha256": "916202bca02f6d4dced00a73bb7b55549ce0c86d621957c128ae6ec0d44bef97"
+  },
+  {
+    "source": "logs/cumulative-acceptance-20261204/batch-flags-local/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/batch-flags-validation.json",
+    "source_sha256": "0447a1f2e39a444bc8022e882500ae5342d867d665387ef99e05001a42503075"
+  },
+  {
+    "source": "logs/cumulative-acceptance-20261204/linear-input-local/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/linear-input-validation.json",
+    "source_sha256": "e9370eb398089446d79074ecdd9fe711b2792df900281c1a26ac347c0f6f1a12"
+  },
+  {
+    "source": "logs/conversion-layout-20261204/io-final-bits/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/io-bit-validation.json",
+    "source_sha256": "9b2c6e59dc18eaf3d752d9feecfef13938f4acbb4fd65061a1d9dbc19c392f42"
+  },
+  {
+    "source": "logs/conversion-layout-20261204/paths/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/layout-path-validation.json",
+    "source_sha256": "ed3b9ca972eda4604a7ff437d705158b64a52a762a7cbbcf7ed89d887cda0787"
+  },
+  {
+    "source": "logs/conversion-layout-20261204/residency/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/layout-lifetime-validation.json",
+    "source_sha256": "2cfaa4797e9d11dd8737d1736627b79fdb7a3913b9993bbc2df2616f28164dc2"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204-local-model-eps/validation.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-validation.json",
+    "source_sha256": "9cbc8860c281a5c9186d37b88c9a984db4df9c9ac8c2f3494c76d68ef92da61c"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/performance/boundary-summary.json",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-boundary-summary.json",
+    "source_sha256": "954c4e838c5e1ec8a215eaa1ff9881ad151a0c3d26e7baa7ac9feeefb22cb092"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-0.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-0.jsonl",
+    "source_sha256": "545a072a42a7935aa7fd09ce7a60f793f9f7eae02c9182021adb161e3e6b639f"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-7.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-7.jsonl",
+    "source_sha256": "8b91c9e3e1f944519cbe46cfc74ee8888851235597f3e97f1d0c952d8c5aa479"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-2.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-2.jsonl",
+    "source_sha256": "8c27f2d7cb0149b85bd2a344b59b5c5a7bf7dc352b6f7bca5d64597c203b70a2"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-1.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-1.jsonl",
+    "source_sha256": "1da10fce691c72edf9ed3da27e6941a0d854634cb5da673db4c91df703b25eec"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-3.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-3.jsonl",
+    "source_sha256": "a8edf46cc0ad3e5a2cff4ed0577bb19c51f17505f9987c94959617d0823c4fce"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-6.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-6.jsonl",
+    "source_sha256": "95200b80661606ac1c87f17f47c8058f3a19ed13263f0479639f757f28731991"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-5.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-5.jsonl",
+    "source_sha256": "8cd10faca266ab78296ba93baba34f230f07d6d612d32f71978604ee56dbe537"
+  },
+  {
+    "source": "logs/final-norm-chunk-20261204/verify/final-norm-verification/rank-4.jsonl",
+    "packaged": "docs/optimizations/conversion-layout-20261204/results/final-norm-real/rank-4.jsonl",
+    "source_sha256": "0329317017ba1dee36d044b85eee55144e9f48d15a598d26e52fad833b436d1f"
+  }
+]
