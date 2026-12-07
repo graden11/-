@@ -1,0 +1,96 @@
+{
+  "reference": "row_native_transpose_tree_offsets",
+  "cases": [
+    {
+      "variant": "postmax_compact_halves",
+      "case": "valid",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-0-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-0-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-0--inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-1-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-1-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-1--inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-2-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-2-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "operand-2--inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "qk-range",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "score-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "score-positive-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "score-negative-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_compact_halves",
+      "case": "final-output-extreme-scale",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "completed": true,
+  "case": "fox-cached",
+  "prompt": "A red fox walks through a misty forest at dawn. The camera slowly follows at ground level, with soft birdsong and the rustling of leaves under its paws.",
+  "expected_token_count": 35,
+  "all_runtime_sources_match": true,
+  "all_parameters_match_except_prompt": true,
+  "server_inference_s": 966.7544229170308,
+  "startup_s": 355.70262384414673,
+  "stage_durations": {
+    "MiniMaxH3Pipeline.encode_prompt": 22.307068078080192,
+    "MiniMaxH3Pipeline._encode_local_media": 0.9472865101415664,
+    "MiniMaxH3Pipeline.diffuse": 766.3690009629354,
+    "MiniMaxH3Pipeline.video_vae.decode_latent": 116.93668425315991,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 52.12229645415209,
+    "MiniMaxH3Pipeline.decode": 172.76711568399332,
+    "queue_wait_ms": 1.3710260391235352,
+    "stage_0_gen_ms": 965528.3679962158
+  },
+  "compiled_ranks": [],
+  "cache_change_counts": {
+    "created": 0,
+    "modified": 0,
+    "removed": 0
+  },
+  "eight_idle_npus": true
+}

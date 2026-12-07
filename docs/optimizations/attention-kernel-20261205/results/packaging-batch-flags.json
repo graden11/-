@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "finite",
+      "same_result_and_label": true,
+      "error": null
+    },
+    {
+      "case": "nan",
+      "same_result_and_label": true,
+      "error": "batch-validation: non-finite chunk-2"
+    },
+    {
+      "case": "positive-inf",
+      "same_result_and_label": true,
+      "error": "batch-validation: non-finite chunk-2"
+    },
+    {
+      "case": "negative-inf",
+      "same_result_and_label": true,
+      "error": "batch-validation: non-finite chunk-2"
+    },
+    {
+      "case": "fp16-boundary",
+      "same_result_and_label": true,
+      "error": "batch-validation: FP16 range/saturation boundary in half"
+    }
+  ]
+}

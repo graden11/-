@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "ranks": 8,
+  "hccl": true,
+  "real_full_tested": false,
+  "scope": "Concurrent rank-local attention plus synthetic projection/all-reduce, not model service"
+}

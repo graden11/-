@@ -8,6 +8,8 @@
 | `h3-prob-bf16-experiment-20261202` | 上次只发布BF16写回实验资料的原提交，尚未集成 | 仅作历史审阅；其部署runtime仍是基础版 |
 | `h3-prob-v0.2-bf16-direct-store` | 本次把GIL安全的BF16直接写回接入根`compat/`，支持环境变量回退 | 按当前根README启动 |
 | `h3-prob-v0.3-native-attention` | 在v0.2上增加独立C100的QK/在线Softmax/PV融合，默认关闭，保留BF16写回 | 按根README显式设置`H3_PROB_NATIVE_ATTN=1` |
+| `h3-prob-v0.4-conversion-layout` | 在v0.3上接入转换、布局、外围融合和最终Norm分块 | `source scripts/enable-v04.sh` 后配置单请求启动 |
+| `h3-prob-v0.5-attention-kernel` | 精确行max、检查准备和两阶段广播改进；累积启用Linear输入展开及标志批量归约 | 根README第8.7节，`bash scripts/start-v05-single.sh` |
 
 基础版标签对应`2167a8101f267f96c720e71dedf2da25524e8312`；实验资料标签对应`00c0921beadafe02d9404799c36ff629a27ba780`。v0.2标签对应本次集成提交，不把之前的资料发布追认为已集成。
 
@@ -51,3 +53,19 @@ git diff h3-prob-v0.2-bf16-direct-store h3-prob-v0.3-native-attention -- compat/
 ## v0.4 — 转换与布局优化（2026-12-04）
 
 在 v0.3 native Attention 之上增加默认关闭的 Linear 输出转换、MLP/QK 布局复制、Norm 输入展开和最终 Norm 行分块；保留 v0.3 Attention 内核、BF16 直接写回、旧 tag 与回退路径。详细验收见 `docs/optimizations/conversion-layout-20261204/README.md`。
+
+## v0.5 — Attention内核优化与缓存实测（2026-12-06）
+
+在v0.4同一套部署代码上增加包内精确行max及最终检查/广播builder，原v0.3 builder和C++队列保留不变。
+所有新路径仍显式启用，最终累积配置包含四项Attention改进、Linear输入展开和finite标志批量归约。
+相同最终版本、768P、TP8、8步：已有对应缓存的木船/狐狸/火车分别929.940/966.754/949.703秒；
+火车陌生规格首次1264.242秒，启动分别单列。完整媒体、实际内核覆盖和源码记录保留。
+新规格首次成本、显存余量、连续请求生命周期及文本归约波动未在本版本解决。
+
+报告与精简JSON证据见 `docs/optimizations/attention-kernel-20261205/`。
+历史tag、release、报告和框架补丁不覆盖；默认仍可运行旧路径。完整实验数据与包内回归分别陈述。
+
+```bash
+git clone --branch h3-prob-v0.5-attention-kernel --single-branch https://github.com/graden11/-.git h3-prob
+git diff h3-prob-v0.4-conversion-layout h3-prob-v0.5-attention-kernel -- compat/ scripts/
+```

@@ -1,6 +1,8 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
-**当前版本：v0.4，转换与布局优化已接入根`compat/`，新增路径默认关闭。** 部署继续使用同一安装和启动入口；`H3_PROB_NATIVE_ATTN=1`启用支持形状的QK/在线Softmax/PV融合，不支持情况回退。v0.2的GIL安全BF16直接写回仍默认启用，设`H3_PROB_ATTN_DIRECT_STORE=0`可关闭输出写回优化。[版本演进](docs/VERSION_HISTORY.md) · [v0.4转换与布局优化](docs/optimizations/conversion-layout-20261204/README.md) · [融合Attention总结、完整8步数据及编译核查](docs/optimizations/native-attention-20261203/README.md) · [BF16写回历史](docs/optimizations/bf16-direct-store-20261202/README.md)。
+**当前版本：v0.5，融合 Attention 内核优化及累积转换优化已接入根 `compat/`，新增路径默认关闭。** 显式执行 `scripts/start-v05-single.sh` 启用四项 Attention 改进、v0.4 转换/布局/外围融合，以及 Linear 输入展开和检查标志批量归约。原安装流程、历史标签和运行时回退保留。[版本演进](docs/VERSION_HISTORY.md) · [v0.5 说明与验收](docs/optimizations/attention-kernel-20261205/README.md) · [新请求及缓存完整对照](docs/optimizations/attention-kernel-20261205/REQUEST_CACHE_MATRIX_20261206.md) · [v0.4 转换与布局](docs/optimizations/conversion-layout-20261204/README.md) · [v0.3 融合 Attention](docs/optimizations/native-attention-20261203/README.md)。
+
+同一最终版本的768P、8卡、8步实测：已有对应磁盘缓存的木船、狐狸和火车请求分别约 **15分30秒、16分07秒、15分50秒**；陌生45-token火车请求首次 **21分04秒**。这些是服务端单次请求、不含约6分钟启动的实测记录，不是任意提示词的固定耗时承诺。每条请求重新启动服务，保留磁盘缓存；新规格首次准备尚未消除，解码前权重卸载仍保留。
 
 ## 1. 项目介绍与适用范围
 
@@ -53,10 +55,17 @@
 ```text
 .
 ├── compat/
+│   ├── bf16_expand/
+│   ├── bf16_finite/
+│   ├── bf16_io/
+│   ├── modulation_fusion/
 │   ├── native_attention/
 │   │   ├── __init__.py
 │   │   ├── build_native.py
+│   │   ├── build_rowmax.py
+│   │   ├── build_optimized.py
 │   │   ├── native_operator.py
+│   │   ├── optimized_operator.py
 │   │   └── queued_native.cpp
 │   ├── bf16_direct_store/
 │   │   ├── __init__.py
@@ -67,17 +76,27 @@
 │   ├── prob_attention.py
 │   ├── prob_checks.py
 │   ├── prob_direct_output.py
+│   ├── prob_bf16_checks.py
 │   ├── prob_denoise_timing.py
+│   ├── prob_final_norm.py
+│   ├── prob_layout_io.py
+│   ├── prob_layout_paths.py
 │   ├── prob_linear.py
 │   ├── prob_linear_reference.py
 │   ├── prob_native_attention.py
+│   ├── prob_modulation.py
+│   ├── prob_modulation_fusion.py
+│   ├── prob_operator_ab.py
+│   ├── prob_weight_metadata.py
 │   ├── prob_t2va_idle_cpu.py
 │   └── sitecustomize.py
 ├── docs/
 │   ├── VERSION_HISTORY.md
 │   └── optimizations/
 │       ├── bf16-direct-store-20261202/
-│       └── native-attention-20261203/
+│       ├── native-attention-20261203/
+│       ├── conversion-layout-20261204/
+│       └── attention-kernel-20261205/
 ├── optimizations-768p/
 │   ├── prob_stage_release.py
 │   ├── sitecustomize.py
@@ -88,13 +107,25 @@
 │   └── omni-working-tree.patch
 ├── scripts/
 │   ├── benchmark_baseline_tp8.py
+│   ├── enable-v04.sh
+│   ├── enable-v05.sh
+│   ├── start-v05-single.sh
 │   └── smoke_request.py
 ├── tests/
 │   ├── check_bf16_direct_store.py
 │   ├── check_bf16_tp8.py
 │   ├── check_native_attention.py
+│   ├── check_attention_v05.py
 │   ├── check_native_tp8.py
 │   ├── native_helpers.py
+│   ├── validate_batch_flags.py
+│   ├── validate_chain.py
+│   ├── validate_final_norm.py
+│   ├── validate_gate.py
+│   ├── validate_integration.py
+│   ├── validate_io.py
+│   ├── validate_linear_input.py
+│   ├── validate_paths.py
 │   └── probe_queue_lifecycle.py
 ├── .gitignore
 ├── env.sh
@@ -114,9 +145,13 @@
 | `prob_attention.py` | Attention 适配主体。SoC103 上使用分块计算，Query 每块128；开启FP16后，对Q/K/V做二次幂缩放，QK、PV使用FP16矩阵乘，softmax和缩放恢复使用FP32。v0.2在满足保护和形状条件时，直接写入预分配BF16输出；关闭开关则逐块转换后cat。 |
 | `prob_direct_output.py` | BF16写回路由、形状/设备缓存及目标块定位，不依赖历史实验目录。 |
 | `bf16_direct_store/` | FP32→BF16整数RNE TIK内核、动态构建/注册及GIL安全的任务队列桥接。Tensor捕获和recordStream保留，生成内容写入`runtime/`。 |
-| `native_attention/` | SoC103独立QK/在线Softmax/PV TIK融合及队列桥接，保留现有BF16写回；默认缓存位于`runtime/native-attention/`。 |
+| `native_attention/` | SoC103独立QK/在线Softmax/PV TIK融合及队列桥接。保留 `build_native.py` 与原运行时；v0.5 增加精确行max和最终检查/广播内核及包内运行时，默认缓存分别位于 `runtime/native-attention/`、`runtime/optimized-attention/`。 |
 | `prob_native_attention.py` | 默认关闭的SDPA入口路由，逐次核验前缀mask；不支持的dtype、形状、causal/GQA等条件回退。 |
 | `prob_checks.py` | 数值保护。检查 NaN、Inf、FP16 范围及饱和边界，发现异常时报错。 |
+| `bf16_expand/`、`bf16_finite/`、`bf16_io/` | 精确BF16输入展开、指数位有限值检查、FP32输出RNE舍入和带stride原始位复制；不满足条件时回退。 |
+| `modulation_fusion/`、`prob_modulation_fusion.py` | 三段门控/残差及Norm仿射融合，保留原归约和BF16中间舍入。 |
+| `prob_layout_io.py`、`prob_layout_paths.py` | Linear转换及MLP、Q/K、RoPE布局接入和开关。 |
+| `prob_final_norm.py` | 最终输出头Norm按行分块，缓解高显存压力下的工作区申请重试。 |
 | `prob_denoise_timing.py` | 耗时统计。包装 DiT 各层，记录 QKV、Attention、输出投影、MLP、整层等同步耗时。测量本身会增加同步开销，嵌套计时不能直接相加。 |
 | `prob_linear.py` | Linear 的选择性 FP16 适配。包装 vLLM 的 `UnquantizedLinearMethod.apply`，只处理选定的 H3 QKV、Attention 输出、MLP up/gate、MLP down。保留 BF16 权重，计算时缩放并转 FP16，再恢复输出。 |
 | `prob_linear_reference.py` | 精度抽样检查。抽取真实输入的首尾行，在 CPU 上执行 FP32 参考计算，与适配路径比较误差。抽样验证不代表完整视频质量验证。 |
@@ -836,6 +871,51 @@ H3_PROB_NATIVE_ATTN=1 H3_PROB_ATTN_DIRECT_STORE=1 \
 
 解码比历史多387.452秒，核查指向首次CANN编译和图准备，音频相同形状缓存重放已支持这一判断；不把解码差异归到去噪融合。视频差额未完整单独复现。启动预热和连续多请求恢复尚未实现，仍按每进程一请求使用。
 
+### 8.7 v0.5 内核优化、完整请求与缓存对照
+
+本版本在 v0.4 上增加四项 Attention 改进：精确位重排行 max、检查常量复用与冗余重置消除、精确半字广播、八行向量广播。Q/K tile32/128、FP32数学及求和顺序、范围/有限值检查、原舍入边界和 BF16 输出保留。Linear 输入展开及检查标志批量归约在本阶段完成累积完整生成验收。没有接入诊断用无检查、max重放、完整Norm归约原型或权重自动恢复。
+
+完成第5节安装后，可在容器内显式使用累积配置；运行目录必须尚不存在：
+
+```bash
+cd /opt/h3-prob
+export MODEL_DIR=/models/MiniMax-H3/FL2VA
+export ARTIFACT_ROOT=/experiment-data/experiments/h3-v05
+mkdir -p "$ARTIFACT_ROOT"
+export H3_RUN_DIR="$ARTIFACT_ROOT/run-001"
+bash scripts/start-v05-single.sh > "$ARTIFACT_ROOT/run-001-server.log" 2>&1
+```
+
+另一个终端按第6.3节检查health，再按第7节提交一条请求。该入口清除额外逐层同步计时和CPU参考，保留数值保护、轻量native计数及内核身份记录。每进程一条请求；停止和释放资源按第6.5节进行。
+
+自定义启动器可在 `source env.sh` 后执行 `source scripts/enable-v05.sh`，再显式配置纯T2VA闲置CPU放置及阶段卸载。不要与强制设置诊断和旧配置的 `start-recorded-single.sh` 混用。
+
+| 控制项 | 默认/作用 |
+| --- | --- |
+| `H3_PROB_NATIVE_ATTN=1` | 启用受支持形状的融合路由；默认0，不满足条件回退 |
+| `H3_PROB_NATIVE_ROWMAX=postmax_vector_broadcast` | 四项新改进最终版；默认 `off`，保留 v0.3 内核 |
+| `H3_PROB_NATIVE_ROWMAX=row_native_transpose_tree_offsets` | 仅行max改进，供阶段复现；不包含后续检查/广播改进 |
+| `H3_PROB_LINEAR_INPUT_CORE=1`、`H3_PROB_BATCH_FINITE_FLAGS=1` | 默认0，v0.5配置显式开启；原检查位置及错误标签保留 |
+| `H3_PROB_NATIVE_CACHE`、`H3_PROB_ROWMAX_CACHE` | 可选持久化缓存目录；包含源码hash及shape/valid Key专用产物 |
+| `H3_PROB_ATTN_DIRECT_STORE=0` | 关闭BF16直接写回，使用保留输出路径；默认启用 |
+
+要回到旧融合核，在自定义启动流程中设 `H3_PROB_NATIVE_ROWMAX=off`；调用 `start-v05-single.sh` 会重新选最终配置。要完整复现历史部署版本，使用对应Git标签。
+
+| 提示词和条件 | 文本编码 / 秒 | 去噪 / 秒 | decode / 秒 | 整单，不含启动 |
+| --- | ---: | ---: | ---: | ---: |
+| 木船，已有对应磁盘缓存 | 31.183 | 755.191 | 138.035 | 15分30秒 |
+| 狐狸，已有对应磁盘缓存 | 22.307 | 766.369 | 172.767 | 16分07秒 |
+| 新火车规格，首次 | 193.919 | 911.391 | 151.414 | 21分04秒 |
+| 火车，原样复测 | 21.980 | 759.972 | 162.355 | 15分50秒 |
+
+均为1344×768、124帧、8卡、8步、seed1101，四项优化及此前累积优化全部开启。实际文本31/35/45个token，Q/K37760不变，有效Key37741/37745/37755。79份运行源码及除提示词外参数一致；每条请求重启服务、保留磁盘缓存，无请求预热。启动345.787～366.631秒单列，完整视频/音频校验通过；每卡400次主干native调用，总3200次。
+
+新火车规格首次共享构建一次自研核25.017秒，其余卡等待后复用；复测未构建自研核。文本及去噪首步贡献主要差额，稳定步骤仍约86～88秒。CANN CompileOp包含缓存查找、准备和可能的编译且可重叠，不能把整单少314.539秒全部称为纯编译。已有磁盘缓存也不等于同worker预热。
+
+模型内 TP8 增量 A/B 及单卡测量范围另见[v0.5报告](docs/optimizations/attention-kernel-20261205/README.md)。打包后核心builder与实测源码逐字节一致，补做包内精度/异常/回退和八rank检查；完整请求记录来自原实验部署，不代表新容器或调整包内导入后重新跑过完整模型。
+
+显存峰值仍高：API allocator29786MiB，HBM采样约32.65GB；上述每条当前请求rank0均有一次20MiB分配失败后回收重试，最终成功。卸载策略保留。首次规格准备、连续请求生命周期及已知文本归约波动尚未解决；媒体完整校验不代表全量数值或视觉等价。
+
 ## 9. 已知限制与常见问题
 
 | 现象或需求 | 原因或检查方向 | 处理方式 |
@@ -850,6 +930,7 @@ H3_PROB_NATIVE_ATTN=1 H3_PROB_ATTN_DIRECT_STORE=1 \
 | 容器 running，但没有服务 | 保活命令运行不等于服务已启动 | 按第 6 节在容器中启动服务 |
 | `docker logs` 看不到推理日志 | 服务由 `docker exec` 启动并单独重定向 | 查看指定的 `*-server.log` |
 | 首层比后续层慢 | 首次算子编译/初始化，以及抽样参考等开销 | 结合首次使用和诊断记录判断；不把首层当稳态 |
+| 换提示词首次约21分钟、重复约16分钟 | 文本token及有效Key变化可能产生新的CANN和自研专用规格 | 保留匹配软件版本和源码的磁盘缓存，分别记录启动、首步及稳定步骤；尚无任意规格预热方案 |
 | 诊断模式慢 | 同步计时、CPU 参考、传输及记录都会增加耗时 | 明确记录启动模式；按第 6.4 节关闭附加诊断后需另测 |
 | OOM 或显存异常 | 权重驻留、激活、临时张量、其他进程和分配器均需区分 | 保存完整栈、阶段显存和设备进程信息，再定位；不把所有问题归为 CANN 不兼容 |
 | 第二条请求不能直接运行 | 解码前 DiT/text 已移至 CPU，没有自动恢复 | 每个服务进程一条请求，停止后重新启动 |

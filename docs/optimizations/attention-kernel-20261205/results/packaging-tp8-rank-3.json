@@ -1,0 +1,44 @@
+[
+  {
+    "rank": 3,
+    "device": 3,
+    "phase": "synthetic",
+    "shape": [
+      1,
+      7,
+      129,
+      128
+    ],
+    "valid_keys": 497,
+    "vs_retained": {
+      "relative_rms": 0.0014665861381217837,
+      "maximum_absolute": 0.001953125,
+      "bitwise_equal": false
+    },
+    "hccl_projection_reduce_error": {
+      "relative_rms": 0.0015369358006864786,
+      "maximum_absolute": 0.000362396240234375,
+      "bitwise_equal": false
+    },
+    "timings_max_rank_ms": {
+      "retained": {
+        "median_ms": 6.493251800537109,
+        "samples_ms": [
+          12.619040489196777,
+          6.493251800537109,
+          6.278840065002441
+        ]
+      },
+      "native": {
+        "median_ms": 7.095873832702637,
+        "samples_ms": [
+          10.377009391784668,
+          7.095873832702637,
+          5.907088756561279
+        ]
+      }
+    },
+    "existing_bf16_direct_store": true,
+    "real_inputs_same_saved_rank_on_each_device": false
+  }
+]

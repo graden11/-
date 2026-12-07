@@ -18,7 +18,7 @@ TARGET = 'vllm_omni.diffusion.attention.backends.sdpa'
 _OPERATORS = {}
 _LOCK = threading.RLock()
 _OVERRIDE = contextvars.ContextVar('prob_native_attention_enabled', default=None)
-_MODULE = None
+_MODULES = {}
 COUNTS = {'native': 0, 'fallback': 0}
 
 
@@ -37,11 +37,17 @@ def enabled():
 
 
 def _module():
-    global _MODULE
-    if _MODULE is None:
-        from native_attention import native_operator
-        _MODULE = native_operator
-    return _MODULE
+    variant = os.environ.get('H3_PROB_NATIVE_ROWMAX', 'off')
+    if variant not in {'off', 'row_native_transpose_tree_offsets', 'postmax_vector_broadcast'}:
+        raise ValueError('Unsupported Attention variant')
+    if variant not in _MODULES:
+        if variant == 'off':
+            from native_attention import native_operator
+            _MODULES[variant] = native_operator
+        else:
+            from native_attention import optimized_operator
+            _MODULES[variant] = optimized_operator
+    return _MODULES[variant]
 
 
 def _record(status, **fields):
@@ -50,7 +56,7 @@ def _record(status, **fields):
     if directory:
         destination = Path(directory)
         destination.mkdir(parents=True, exist_ok=True)
-        record = {'pid': os.getpid(), 'rank': os.environ.get('RANK'),
+        record = {'pid': os.getpid(), 'rank': os.environ.get('RANK'), 'time': time.time(),
                   'device': torch.npu.current_device(), 'status': status, 'count': COUNTS[status], **fields}
         with (destination / f'native-{os.getpid()}.jsonl').open('a') as stream:
             stream.write(json.dumps(record) + '\n')
@@ -91,7 +97,7 @@ def run(implementation, query, key, value, metadata, original):
         _record('fallback', query_shape=list(query.shape), key_shape=list(key.shape))
         return original(implementation, query, key, value, metadata)
     shape = (query.shape[2], query.shape[1], key.shape[1], valid_keys)
-    cache_key = (os.getpid(), query.device.index, *shape)
+    cache_key = (os.getpid(), query.device.index, os.environ.get('H3_PROB_NATIVE_ROWMAX', 'off'), *shape)
     with _LOCK:
         if cache_key not in _OPERATORS:
             _OPERATORS[cache_key] = _module().NativeAttention(*shape)

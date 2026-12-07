@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "cases": 10,
+  "nonfinite_inputs_rejected": 9,
+  "environment_disable_bitwise_equal": true,
+  "installed_via_sitecustomize": true,
+  "runtime_package": "compat/native_attention/"
+}

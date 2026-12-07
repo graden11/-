@@ -1,0 +1,96 @@
+{
+  "reference": "postmax_compact_halves",
+  "cases": [
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "valid",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-0-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-0-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-0--inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-1-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-1-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-1--inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-2-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-2-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "operand-2--inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "qk-range",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "score-nan",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "score-positive-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "score-negative-inf",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": false
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "case": "final-output-extreme-scale",
+      "packed_flags_bitwise_equal": true,
+      "reference_accepted": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "expected_environment": {
+    "H3_PROB_NATIVE_ATTN": "1",
+    "H3_PROB_NATIVE_ROWMAX": "postmax_vector_broadcast",
+    "H3_PROB_LINEAR_INPUT_CORE": "1",
+    "H3_PROB_BATCH_FINITE_FLAGS": "1",
+    "H3_PROB_ATTN_DIRECT_STORE": "1",
+    "H3_PROB_MODULATION_FUSION": "all",
+    "H3_PROB_FINAL_NORM_CHUNK_ROWS": "8192",
+    "H3_PROB_T2VA_IDLE_CPU": "1",
+    "H3_PROB_LINEAR_WEIGHT_METADATA": "0",
+    "H3_PROB_MODULATION_FP32_GATHER": "1"
+  },
+  "fp16_checks_retained": true,
+  "extra_diagnostics_cleared": true,
+  "existing_output_directory_rejected": true,
+  "tp8_launcher_arguments_retained": true,
+  "model_executed": false,
+  "environment_activation_stubbed": true
+}

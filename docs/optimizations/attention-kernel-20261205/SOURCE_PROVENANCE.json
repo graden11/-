@@ -1,0 +1,527 @@
+[
+  {
+    "source": "logs/rowmax-sweep-20261205/final-compare/row_native_transpose_tree_offsets/generated/row_native_transpose_tree_offsets/build_native.py",
+    "packaged": "compat/native_attention/build_rowmax.py",
+    "source_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+    "packaged_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+    "path_sanitization": false
+  },
+  {
+    "source": "logs/attention-vector-20261205/initial/postmax_vector_broadcast/generated/postmax_vector_broadcast/build_native.py",
+    "packaged": "compat/native_attention/build_optimized.py",
+    "source_sha256": "20eb7482c696061da51bb67020209fc132151e97e21711baf78a5fe9df55ac75",
+    "packaged_sha256": "20eb7482c696061da51bb67020209fc132151e97e21711baf78a5fe9df55ac75",
+    "path_sanitization": false
+  },
+  {
+    "source": "OPTIMIZATION_SUMMARY_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/OPTIMIZATION_SUMMARY_20261205.md",
+    "source_sha256": "6effd64edce3576bd8f9a29a4cdcaf92dec6db66f3668b8f958a36022c62c3f7",
+    "packaged_sha256": "6effd64edce3576bd8f9a29a4cdcaf92dec6db66f3668b8f958a36022c62c3f7",
+    "path_sanitization": true
+  },
+  {
+    "source": "ATTENTION_PERFORMANCE_BASELINE_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ATTENTION_PERFORMANCE_BASELINE_20261205.md",
+    "source_sha256": "427ac4dd81178dd2d6ba503eacd803a08c9931a774bbb9035394ed7df678fcdb",
+    "packaged_sha256": "427ac4dd81178dd2d6ba503eacd803a08c9931a774bbb9035394ed7df678fcdb",
+    "path_sanitization": true
+  },
+  {
+    "source": "ATTENTION_INTERNAL_ANALYSIS_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ATTENTION_INTERNAL_ANALYSIS_20261205.md",
+    "source_sha256": "78419bc4d8ca22afd1ee91c0a6553628f7a70003cd20eb02838b74cbfd4ca6bb",
+    "packaged_sha256": "78419bc4d8ca22afd1ee91c0a6553628f7a70003cd20eb02838b74cbfd4ca6bb",
+    "path_sanitization": true
+  },
+  {
+    "source": "ROWMAX_LAYOUT_ANALYSIS_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ROWMAX_LAYOUT_ANALYSIS_20261205.md",
+    "source_sha256": "0b38ccde4f74517e1108b35a36dedc1ec6deb8b69dcc668f3512e977d29d8605",
+    "packaged_sha256": "0b38ccde4f74517e1108b35a36dedc1ec6deb8b69dcc668f3512e977d29d8605",
+    "path_sanitization": true
+  },
+  {
+    "source": "ROWMAX_BENCHMARK_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ROWMAX_BENCHMARK_20261205.md",
+    "source_sha256": "9027ff58b4a727aa0795591bda77e8e76fab5bcb3505691240a8828a1037aac2",
+    "packaged_sha256": "9027ff58b4a727aa0795591bda77e8e76fab5bcb3505691240a8828a1037aac2",
+    "path_sanitization": true
+  },
+  {
+    "source": "ROWMAX_FULL8_RESULTS_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ROWMAX_FULL8_RESULTS_20261205.md",
+    "source_sha256": "6813bbeeb67cc4a295d0ee5bc106a0d2e526faf21aebb68781afc6a63d84a791",
+    "packaged_sha256": "6813bbeeb67cc4a295d0ee5bc106a0d2e526faf21aebb68781afc6a63d84a791",
+    "path_sanitization": true
+  },
+  {
+    "source": "ATTENTION_POSTMAX_RESULTS_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ATTENTION_POSTMAX_RESULTS_20261205.md",
+    "source_sha256": "bd85b8f15de7371252624d5d15e4cd5c1964d94ac66d857440e256992c6fb96a",
+    "packaged_sha256": "bd85b8f15de7371252624d5d15e4cd5c1964d94ac66d857440e256992c6fb96a",
+    "path_sanitization": true
+  },
+  {
+    "source": "ATTENTION_VECTOR_RESULTS_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/ATTENTION_VECTOR_RESULTS_20261205.md",
+    "source_sha256": "c89b600bc9d55c1584d5ab8c392e5763b960db12c7eb507945c380541e957ed0",
+    "packaged_sha256": "c89b600bc9d55c1584d5ab8c392e5763b960db12c7eb507945c380541e957ed0",
+    "path_sanitization": true
+  },
+  {
+    "source": "CACHE_AND_NEW_REQUEST_AUDIT_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/CACHE_AND_NEW_REQUEST_AUDIT_20261205.md",
+    "source_sha256": "55d73f3e29be88dc8dbf56c7a3182685fdfb873ff27c443109692c64177c1cb5",
+    "packaged_sha256": "e9d7125544d491daac73234d7260f8eecde4f43c9c3d727aab8754999f1b034b",
+    "path_sanitization": true
+  },
+  {
+    "source": "NEW_PROMPT_FULL8_RESULTS_20261205.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/NEW_PROMPT_FULL8_RESULTS_20261205.md",
+    "source_sha256": "071bce533edd04223e684e79a84edf4d28afbdb4f20b43e8312e45698fe19921",
+    "packaged_sha256": "071bce533edd04223e684e79a84edf4d28afbdb4f20b43e8312e45698fe19921",
+    "path_sanitization": true
+  },
+  {
+    "source": "CACHE_RETEST_RESULTS_20261206.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/CACHE_RETEST_RESULTS_20261206.md",
+    "source_sha256": "4b74ea76ab523ec2ddf4e4cdbba6c73e3aa9e99305fbda48a4efb4a6039a3a30",
+    "packaged_sha256": "4b74ea76ab523ec2ddf4e4cdbba6c73e3aa9e99305fbda48a4efb4a6039a3a30",
+    "path_sanitization": true
+  },
+  {
+    "source": "REQUEST_CACHE_MATRIX_20261206.md",
+    "packaged": "docs/optimizations/attention-kernel-20261205/REQUEST_CACHE_MATRIX_20261206.md",
+    "source_sha256": "a4d4fbd10f160dc03c281bf5e6525208259ad65a5931795a2101bce714c6bb60",
+    "packaged_sha256": "a4d4fbd10f160dc03c281bf5e6525208259ad65a5931795a2101bce714c6bb60",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/rowmax-sweep-20261205/final-compare/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/rowmax-paired.json",
+    "source_sha256": "4337188c6b6526ce556a5025eefcf475a435166801ce78a9a91b79f5403c9230",
+    "packaged_sha256": "4337188c6b6526ce556a5025eefcf475a435166801ce78a9a91b79f5403c9230",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/rowmax-sweep-20261205/winner-validation/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/rowmax-validation.json",
+    "source_sha256": "bac02c3ee2d3a28ee9e8b057ab0a4c22e054b9807c682c3bb29f12632b3a5fee",
+    "packaged_sha256": "bac02c3ee2d3a28ee9e8b057ab0a4c22e054b9807c682c3bb29f12632b3a5fee",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/rowmax-full8-20261205/full8/full8-audit.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/rowmax-full8-audit.json",
+    "source_sha256": "6630c494d5aff5777ea9b3ca653a117c3fd94ed70ce0c29e417826f7bc5f6e49",
+    "packaged_sha256": "0fbafc7b3c2a1aecbb4c0109bf4042bcbb6480511099867128e1c95bb8d845f3",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-postmax-20261205/halves/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/postmax-paired.json",
+    "source_sha256": "fc17411382d90b0e732741e44baf3f2066abdd47e98963916175e08f487961a4",
+    "packaged_sha256": "fc17411382d90b0e732741e44baf3f2066abdd47e98963916175e08f487961a4",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-postmax-20261205/winner-validation/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/postmax-validation.json",
+    "source_sha256": "009831b25f72dc6aad90db17caccf0031fd27a1810cb96b0c099830e6e64a715",
+    "packaged_sha256": "009831b25f72dc6aad90db17caccf0031fd27a1810cb96b0c099830e6e64a715",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-postmax-20261205/winner-flags-final/flags.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/postmax-flags.json",
+    "source_sha256": "07ba037b767ef10ddb06ff43d25f7d2601f44415ca6ae483b828c73692efefb8",
+    "packaged_sha256": "07ba037b767ef10ddb06ff43d25f7d2601f44415ca6ae483b828c73692efefb8",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-postmax-20261205/tp8/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/postmax-tp8.json",
+    "source_sha256": "5aa8af9a42a66ff69709ef5d6bf5f768cdd28b5f1eccb8177cdec73bc1eecaef",
+    "packaged_sha256": "5aa8af9a42a66ff69709ef5d6bf5f768cdd28b5f1eccb8177cdec73bc1eecaef",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-vector-20261205/arithmetic/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/vector-paired.json",
+    "source_sha256": "3affd4e39da14c20f590cefb3fa222b658d8c2ae6c1636f37f851b80c7e2c6b5",
+    "packaged_sha256": "3affd4e39da14c20f590cefb3fa222b658d8c2ae6c1636f37f851b80c7e2c6b5",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-vector-20261205/validation/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/vector-validation.json",
+    "source_sha256": "3a9ef75f450a32df835f7b1957cd29e4e1473b99a97ecc772badacd6b148f38e",
+    "packaged_sha256": "3a9ef75f450a32df835f7b1957cd29e4e1473b99a97ecc772badacd6b148f38e",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-vector-20261205/flags/flags.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/vector-flags.json",
+    "source_sha256": "d5c69e2129b215546ac21cf4c4c75945f29439d5e98f9a1b947b034c096ad4f6",
+    "packaged_sha256": "d5c69e2129b215546ac21cf4c4c75945f29439d5e98f9a1b947b034c096ad4f6",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-vector-20261205/tp8/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/vector-tp8.json",
+    "source_sha256": "2efdd05571efed06afbc831f2df3333f9b38d518bf3ce874daaa5d0a3a500b6c",
+    "packaged_sha256": "2efdd05571efed06afbc831f2df3333f9b38d518bf3ce874daaa5d0a3a500b6c",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first-summary.json",
+    "source_sha256": "4de550ac3d8ef4cb6e7b2a8c8ab8cc8ea771e9ffbe87a215da0a39a33974b6ee",
+    "packaged_sha256": "1361681adb27c8d1747ff7c14c2e251352225eaad050e427b90be98317699d4d",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat-summary.json",
+    "source_sha256": "90e800ed9fe26fbebc083f727c8cf61d567007cbfd176263cedceafd8a7ca2c1",
+    "packaged_sha256": "d58fd36e647ede38a6c5fb2c5622290620abae409c5ea47d2252086dacee4d62",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/plan.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/followup-plan.json",
+    "source_sha256": "1f2e85b6f8a2999150ad81a4f21fa900c18076ddc984976e1de724e10f0b7b94",
+    "packaged_sha256": "d5428d8c5dcaddc95cdd0afb424f0356e18e465f95c23b344a7beed9e8f37169",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/state.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/followup-state.json",
+    "source_sha256": "869b3f1a22477f9e974778cd74838c9f194149cc0c070d8d5cf594469201da24",
+    "packaged_sha256": "886a2ecc86a3a5d1879cce9829b41ae2d236f20b2943913f6380385c52896014",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/parameters.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/parameters.json",
+    "source_sha256": "be20bbd98dee5124800f837c2bedf52f232c31a1f85bc209c4c7a406af9d6497",
+    "packaged_sha256": "20c5fc0f8749d7020f1eebd16bd2f1bf050b724709efc7af2fcd91eb8be86b7f",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/effective-h3-environment.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/effective-h3-environment.json",
+    "source_sha256": "2a28300605317298dddadff2eb2accb8ba5298218ba7e2ed883e517efb00e557",
+    "packaged_sha256": "e9a4d3842188bf3190e86bb2dce8fca37964f397b928d3b5e8f8e7c73b4a9e03",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/startup.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/startup.json",
+    "source_sha256": "e580babf1d74a77d0f1eaed835b874f24f58268162e63599116544fc7da45576",
+    "packaged_sha256": "e580babf1d74a77d0f1eaed835b874f24f58268162e63599116544fc7da45576",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/service-stop.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/service-stop.json",
+    "source_sha256": "85a0b715085ccf57dede866afddd638b13db683f252b1c0d596fc0a675da1b17",
+    "packaged_sha256": "85a0b715085ccf57dede866afddd638b13db683f252b1c0d596fc0a675da1b17",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/outcome.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/outcome.json",
+    "source_sha256": "c0599e63cf5180d2140a076ef7497e399592f10383844bdd2f43ce68dacc0c8e",
+    "packaged_sha256": "525664d6edf4dd5f1e07d8da0723e4eba74b2ba1a8f109edc9ee4d5139bb77c1",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/request/status.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/request/status.json",
+    "source_sha256": "c46f45370fdaa9aeeeaae2e69e4285cf4ab2a426ed34b6991cd435a9070d613d",
+    "packaged_sha256": "b9e8b3328ddb719ec324c3d14f0c9558d74bb71ac1bd68954b42a7390d063336",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/request/request.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/request/request.json",
+    "source_sha256": "dfb34a324e3bc268f17afdda75389dafeddced4005a4e3b11917436fecbd4119",
+    "packaged_sha256": "1b5a4c990c4f39e75e8c9402f816c800f73b88ede45ed17b01e6921107da578b",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-new-prompt-20261205/full8/request/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-first/request/validation.json",
+    "source_sha256": "467a81ec60d295d8e290ef38df3a714239e6bbfe60060b794fd55335c5c8f6de",
+    "packaged_sha256": "f9b6f7aacaabb018fa9c05bd2a50150a6f979831de34a8f7fbd37c0be27e0a4c",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/parameters.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/parameters.json",
+    "source_sha256": "be20bbd98dee5124800f837c2bedf52f232c31a1f85bc209c4c7a406af9d6497",
+    "packaged_sha256": "20c5fc0f8749d7020f1eebd16bd2f1bf050b724709efc7af2fcd91eb8be86b7f",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/effective-h3-environment.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/effective-h3-environment.json",
+    "source_sha256": "f488e45d2d5a67933bb193bc29562f64286f02d20bf54c44f59b6cb6d9288fe5",
+    "packaged_sha256": "936fc57ed619cb8daa24990772c803c460db20d5a26091d90e9c22bbd1c36fef",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/startup.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/startup.json",
+    "source_sha256": "2d1e3e7511d114626c62d91686b75538047382093ec2b5a21700fe5ac3626966",
+    "packaged_sha256": "2d1e3e7511d114626c62d91686b75538047382093ec2b5a21700fe5ac3626966",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/service-stop.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/service-stop.json",
+    "source_sha256": "84854c00876ecd6d613d076e9dd11c1b9dfa02cba3c73e73b21a977c2e7c5a06",
+    "packaged_sha256": "84854c00876ecd6d613d076e9dd11c1b9dfa02cba3c73e73b21a977c2e7c5a06",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/outcome.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/outcome.json",
+    "source_sha256": "ea78aee94038739bdc05bab1c320837a5fcc099a28bd448848b3da12c322d735",
+    "packaged_sha256": "69664737c015034b7c0aaae5f4a6ba1bd7acfbd46aa3d5aeb2360d5386da5cd9",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/request/status.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/request/status.json",
+    "source_sha256": "59310b685cf0337d42945da99bd67bca53f8a98cdba30ab71fabda27476c4745",
+    "packaged_sha256": "dffea70d08bdeeca72603a51cd4ee60b3dfa528b3a7753e0cbe73f7d3c45d089",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/request/request.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/request/request.json",
+    "source_sha256": "dfb34a324e3bc268f17afdda75389dafeddced4005a4e3b11917436fecbd4119",
+    "packaged_sha256": "1b5a4c990c4f39e75e8c9402f816c800f73b88ede45ed17b01e6921107da578b",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-retest-20261206-wooden-boat/full8/request/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/boat-repeat/request/validation.json",
+    "source_sha256": "3551b0bbb06004a6e1d1b19891bf810555aaad3503a66b62e380159ee6cec5c3",
+    "packaged_sha256": "07df7987db4bfa114fb10640427c75efb4b2c0c94f9a1d0e976346a7c652c681",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached-summary.json",
+    "source_sha256": "1a06abdb39c8ee98fc0f902b3067c95843a4655b4cd69ae7c4c500afa20bf25e",
+    "packaged_sha256": "6b4fc0afd637dea6eba09f8eb6bf492cafde49b28b26a91ab068dcdbdcff9aec",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/case-result.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached-comparison.json",
+    "source_sha256": "696040450cd7bbb4f8cf379f1026168d65ad281aa177287752be5a87fe278124",
+    "packaged_sha256": "696040450cd7bbb4f8cf379f1026168d65ad281aa177287752be5a87fe278124",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/parameters.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/parameters.json",
+    "source_sha256": "c5d9698e35534945fb8d86f38eae2b7e7fa39763f8c361b5e766690a80f686db",
+    "packaged_sha256": "acfc6f461342cc71bac8d1665fe26b54619b763a7ab7b2b852512036ced9ecd6",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/effective-h3-environment.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/effective-h3-environment.json",
+    "source_sha256": "638fe1a16828fb2d6ba9b7fbb0d1d7a0289170ba0887046e863b01142f18eb8f",
+    "packaged_sha256": "c9485ca401bbdb080e8ef29b811c6d3773f4db0d2bd5927e5ee3a6982d7bbb86",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/startup.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/startup.json",
+    "source_sha256": "30b8de475fa62100509cd79813fac01dd577dfe3568c5a58a5e6ffd6092c9458",
+    "packaged_sha256": "30b8de475fa62100509cd79813fac01dd577dfe3568c5a58a5e6ffd6092c9458",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/service-stop.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/service-stop.json",
+    "source_sha256": "94952f0b618479c6c2c6524a1b535266190007a98bc06e8df1a60bb02339f01a",
+    "packaged_sha256": "94952f0b618479c6c2c6524a1b535266190007a98bc06e8df1a60bb02339f01a",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/outcome.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/outcome.json",
+    "source_sha256": "11cf15379d322d7984b0d0476330646dc11464e41bd3a4bbabcfdb9ebb2ceaf2",
+    "packaged_sha256": "05636d50fe98ec6f39fba4df408f8c42e5b4f6a9055ac8977703387f3019d0f6",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/request/status.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/request/status.json",
+    "source_sha256": "58a1e3a78f4e572e322d9afff017c6e075c6d2cd29c4e56ebbfb996b7dbe018b",
+    "packaged_sha256": "f33f0e00e801db006d1a2ff55152d965fe3f76854ac5b594bd36c6856d8416c2",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/request/request.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/request/request.json",
+    "source_sha256": "5fbefa3cea2c2f39ea81f8d45a6d9660b146187244a478fe5faa363a36c9cbb2",
+    "packaged_sha256": "a0cae28115a1481f55fd634b22c426bf0810be3b61e2433cb6b4506ee09ee99d",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/fox-cached/full8/request/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/fox-cached/request/validation.json",
+    "source_sha256": "018153c0070d032ad7d4ea18dbc018ce97bc462a2eba03ae577a6d86acf39042",
+    "packaged_sha256": "5d9e97e4cf1723f99408cd4c6892b5affb471c0b58b79524bb9c09f716494d78",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first-summary.json",
+    "source_sha256": "7df6959ce3c211cc2e4a723590fc5fc8f5054d658656c7481ef8a4bb21d96284",
+    "packaged_sha256": "024465da7ab17717e6a6b4389ea20c05180b094c09671842a120533c9e7b9e2a",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/case-result.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first-comparison.json",
+    "source_sha256": "a5dea63ebc31060321e081940315bd638001519342cab6c87054ef384fe34e81",
+    "packaged_sha256": "a5dea63ebc31060321e081940315bd638001519342cab6c87054ef384fe34e81",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/parameters.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/parameters.json",
+    "source_sha256": "5a90342810a046743269c3a73e34fe0eaa6f61c3918608e995d3e55fbdef676b",
+    "packaged_sha256": "2c923d358cd89cfcc345fc1b1cf3926716943765ceff267278a5866c8a2b3c05",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/effective-h3-environment.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/effective-h3-environment.json",
+    "source_sha256": "3e7beb5b834b75bcb773988c3cd049122c92b5d0bd83132b5eb86af2a29b1afb",
+    "packaged_sha256": "78c0258059ad5049a1619e0aa85419d06009e8addb5054252135e9a69cf90513",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/startup.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/startup.json",
+    "source_sha256": "ab89bff5e4e20f6e2ffc6b5a9ba673631bdabea86fbd7dc4c0ec16607d13851d",
+    "packaged_sha256": "ab89bff5e4e20f6e2ffc6b5a9ba673631bdabea86fbd7dc4c0ec16607d13851d",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/service-stop.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/service-stop.json",
+    "source_sha256": "85ff013e20617c635d9422a6209f420df53ce499b2984b4a9ca039b8051388b1",
+    "packaged_sha256": "85ff013e20617c635d9422a6209f420df53ce499b2984b4a9ca039b8051388b1",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/outcome.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/outcome.json",
+    "source_sha256": "63a95b82b0a50343d9f0ac54f0891b76f213c379dce53081da0e747f2d580118",
+    "packaged_sha256": "097b88002146118de07daa8c200f74f0fb71d3b777eb5ced6a38356b336bb9f6",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/request/status.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/request/status.json",
+    "source_sha256": "2ed9a2a5e49335967a3e88ae86959564074ef07e82711147eec877d82d2c55c3",
+    "packaged_sha256": "eec7a6ea7f02983a511244254913f1929fed56ae17be1f62072df64ddcd024cb",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/request/request.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/request/request.json",
+    "source_sha256": "390ddfabab5c9072b22344a21134184f96231a7c339497d3ff507dd4b57a7d6e",
+    "packaged_sha256": "63594f4cc4ae2a6c5af57f3dca5377162a63b88e13260530309b60f3647e9910",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-first/full8/request/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-first/request/validation.json",
+    "source_sha256": "a95ed8d87809327c3afc9e4811920b724ed000e7cab3f7a8c7239e9d1bf774af",
+    "packaged_sha256": "d83935a51560d848832793dbf7b2187621c101c4ce8f3fafb24ac32554ea489e",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/summary.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat-summary.json",
+    "source_sha256": "1cd32b2c01844a74180c76d0ddbb335d33428de89656db00c2871bbcb98943d6",
+    "packaged_sha256": "57cf036ae18c4f6d3e55aa1a351c3125991bec477bad24aa60575f743f536c2e",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/case-result.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat-comparison.json",
+    "source_sha256": "da45c65b169c0f02f31db97b37af845ad1ce760e40212a77d59d334a447bbc00",
+    "packaged_sha256": "0b397a0285a187f05ad9f36cb1b1bd7c4f97bac8e3b62f69261d5b17c390dbe6",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/parameters.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/parameters.json",
+    "source_sha256": "5a90342810a046743269c3a73e34fe0eaa6f61c3918608e995d3e55fbdef676b",
+    "packaged_sha256": "2c923d358cd89cfcc345fc1b1cf3926716943765ceff267278a5866c8a2b3c05",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/effective-h3-environment.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/effective-h3-environment.json",
+    "source_sha256": "b3308954ab174b77d46cfa7a8c18cb859e52ed7e39a2a2bafc49db27fe0a51cf",
+    "packaged_sha256": "7960d5e7a26747606a82c0a3576e7172dc671ba05b6e5e732e43bb1e3be3308c",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/startup.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/startup.json",
+    "source_sha256": "5e4b7970d13daa5f3f8bd2361d0dd360dce0683edebf10f3976170e15b2a4844",
+    "packaged_sha256": "5e4b7970d13daa5f3f8bd2361d0dd360dce0683edebf10f3976170e15b2a4844",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/service-stop.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/service-stop.json",
+    "source_sha256": "6903ff3b55b0e86bc15bfa2591eafe8c9beb576c641fcae33a60ac6f09307009",
+    "packaged_sha256": "6903ff3b55b0e86bc15bfa2591eafe8c9beb576c641fcae33a60ac6f09307009",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/outcome.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/outcome.json",
+    "source_sha256": "56247fea91b8ac9a65bc9ad31010df1d7040c528fb87f0528a499f173bb34ea0",
+    "packaged_sha256": "b9005426dfad537e0626b33f0a87791c38cf1e131df97927a387ecd876168832",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/request/status.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/request/status.json",
+    "source_sha256": "d18e05d60aba2232e44a0f98dd542d1b618fa49a4657adb61d9010793f4f4f4c",
+    "packaged_sha256": "3f2caa2ce283941143fc58cee8f6aa8fda2f5b53009f659218b3c8818751c8ab",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/request/request.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/request/request.json",
+    "source_sha256": "390ddfabab5c9072b22344a21134184f96231a7c339497d3ff507dd4b57a7d6e",
+    "packaged_sha256": "63594f4cc4ae2a6c5af57f3dca5377162a63b88e13260530309b60f3647e9910",
+    "path_sanitization": true
+  },
+  {
+    "source": "logs/attention-cache-followups-20261206/train-repeat/full8/request/validation.json",
+    "packaged": "docs/optimizations/attention-kernel-20261205/results/train-repeat/request/validation.json",
+    "source_sha256": "eac00eb135a05fc69f484f9a91d51e3b5f2198a20dc425c2600eeb09fd2df72d",
+    "packaged_sha256": "12892a4f01aded05e8910802437a7aa0a5368a294017dbdeb0b6870c2990b496",
+    "path_sanitization": true
+  }
+]

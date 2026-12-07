@@ -1,0 +1,16 @@
+{
+  "started_at_unix": 1796608529.8727348,
+  "source_reference": "/opt/h3-prob/logs/attention-cache-retest-20261206-wooden-boat",
+  "runner_sha256": "caff866d41c56782e55783afa96ecd21f43fb621394116930f865780558bdbf3",
+  "cache_policy": "Preserve caches, restart service for every request, no request warmup.",
+  "unseen_native_metadata": "/opt/h3-prob/logs/attention-vector-20261205/initial/postmax_vector_broadcast/build/kernel_meta/prob_native_h7_q37760_k37760_v37755_20eb7482c6.json",
+  "unseen_native_metadata_initially_present": false,
+  "cases": [
+    "fox-cached",
+    "train-first",
+    "train-repeat"
+  ],
+  "train_prompt": "A vintage steam train crosses a stone bridge above a rushing river in autumn. The camera tracks alongside the locomotive, showing golden trees, drifting white steam, and distant mountains, with rhythmic wheel sounds and a clear whistle.",
+  "train_token_count": 45,
+  "limits": "Existing per-case summary comparison targets historical row-max-only fox; use case-result for the train pair."
+}

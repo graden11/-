@@ -1,0 +1,134 @@
+{
+  "active_case": null,
+  "completed_cases": [
+    {
+      "completed": true,
+      "case": "fox-cached",
+      "prompt": "A red fox walks through a misty forest at dawn. The camera slowly follows at ground level, with soft birdsong and the rustling of leaves under its paws.",
+      "expected_token_count": 35,
+      "all_runtime_sources_match": true,
+      "all_parameters_match_except_prompt": true,
+      "server_inference_s": 966.7544229170308,
+      "startup_s": 355.70262384414673,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 22.307068078080192,
+        "MiniMaxH3Pipeline._encode_local_media": 0.9472865101415664,
+        "MiniMaxH3Pipeline.diffuse": 766.3690009629354,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 116.93668425315991,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 52.12229645415209,
+        "MiniMaxH3Pipeline.decode": 172.76711568399332,
+        "queue_wait_ms": 1.3710260391235352,
+        "stage_0_gen_ms": 965528.3679962158
+      },
+      "compiled_ranks": [],
+      "cache_change_counts": {
+        "created": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "eight_idle_npus": true
+    },
+    {
+      "completed": true,
+      "case": "train-first",
+      "prompt": "A vintage steam train crosses a stone bridge above a rushing river in autumn. The camera tracks alongside the locomotive, showing golden trees, drifting white steam, and distant mountains, with rhythmic wheel sounds and a clear whistle.",
+      "expected_token_count": 45,
+      "all_runtime_sources_match": true,
+      "all_parameters_match_except_prompt": true,
+      "server_inference_s": 1264.2423319290392,
+      "startup_s": 345.7870628833771,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 193.91931243799627,
+        "MiniMaxH3Pipeline._encode_local_media": 0.9956128560006618,
+        "MiniMaxH3Pipeline.diffuse": 911.390573150944,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 99.59774163505062,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 48.19372458709404,
+        "MiniMaxH3Pipeline.decode": 151.41364485700615,
+        "queue_wait_ms": 0.9374541696161032,
+        "stage_0_gen_ms": 1262954.013824463
+      },
+      "compiled_ranks": [
+        "3"
+      ],
+      "cache_change_counts": {
+        "created": 335,
+        "modified": 0,
+        "removed": 0
+      },
+      "eight_idle_npus": true
+    },
+    {
+      "completed": true,
+      "case": "train-repeat",
+      "prompt": "A vintage steam train crosses a stone bridge above a rushing river in autumn. The camera tracks alongside the locomotive, showing golden trees, drifting white steam, and distant mountains, with rhythmic wheel sounds and a clear whistle.",
+      "expected_token_count": 45,
+      "all_runtime_sources_match": true,
+      "all_parameters_match_except_prompt": true,
+      "server_inference_s": 949.7028721468523,
+      "startup_s": 346.36472821235657,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 21.97980088996701,
+        "MiniMaxH3Pipeline._encode_local_media": 0.9587331300135702,
+        "MiniMaxH3Pipeline.diffuse": 759.9719392319676,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 111.83609929890372,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 46.60941679496318,
+        "MiniMaxH3Pipeline.decode": 162.3553876169026,
+        "queue_wait_ms": 0.7607641164213419,
+        "stage_0_gen_ms": 948468.2104587555
+      },
+      "compiled_ranks": [],
+      "cache_change_counts": {
+        "created": 0,
+        "modified": 224,
+        "removed": 0
+      },
+      "eight_idle_npus": true,
+      "same_prompt_reference": "/opt/h3-prob/logs/attention-cache-followups-20261206/train-first",
+      "same_prompt_total_saved_s": 314.5394597821869,
+      "same_prompt_stage_comparison": {
+        "MiniMaxH3Pipeline.encode_prompt": {
+          "previous": 193.91931243799627,
+          "current": 21.97980088996701,
+          "saved_s": 171.93951154802926
+        },
+        "MiniMaxH3Pipeline._encode_local_media": {
+          "previous": 0.9956128560006618,
+          "current": 0.9587331300135702,
+          "saved_s": 0.03687972598709166
+        },
+        "MiniMaxH3Pipeline.diffuse": {
+          "previous": 911.390573150944,
+          "current": 759.9719392319676,
+          "saved_s": 151.4186339189764
+        },
+        "MiniMaxH3Pipeline.video_vae.decode_latent": {
+          "previous": 99.59774163505062,
+          "current": 111.83609929890372,
+          "saved_s": -12.238357663853094
+        },
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": {
+          "previous": 48.19372458709404,
+          "current": 46.60941679496318,
+          "saved_s": 1.5843077921308577
+        },
+        "MiniMaxH3Pipeline.decode": {
+          "previous": 151.41364485700615,
+          "current": 162.3553876169026,
+          "saved_s": -10.941742759896442
+        },
+        "queue_wait_ms": {
+          "previous": 0.9374541696161032,
+          "current": 0.7607641164213419,
+          "saved_s": 0.17669005319476128
+        },
+        "stage_0_gen_ms": {
+          "previous": 1262954.013824463,
+          "current": 948468.2104587555,
+          "saved_s": 314485.8033657074
+        }
+      }
+    }
+  ],
+  "completed": true,
+  "updated_at_unix": 1796612964.4125385
+}

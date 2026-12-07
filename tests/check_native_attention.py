@@ -92,7 +92,9 @@ def main():
             expected = implementation.forward_npu(*values, AttentionMetadata()).cpu()
         assert torch.equal(disabled, expected)
         os.environ['H3_PROB_NATIVE_ATTN'] = '1'
-        assert Path(native._module().__file__).resolve() == root / 'compat/native_attention/native_operator.py'
+        filename = ('native_operator.py' if os.environ.get('H3_PROB_NATIVE_ROWMAX', 'off') == 'off'
+                    else 'optimized_operator.py')
+        assert Path(native._module().__file__).resolve() == root / 'compat/native_attention' / filename
         (arguments.output_dir / 'validation.json').write_text(json.dumps({'passed': True,
             'cases': len(rows), 'nonfinite_inputs_rejected': len(rejected),
             'environment_disable_bitwise_equal': True, 'installed_via_sitecustomize': True,

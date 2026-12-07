@@ -1,0 +1,33 @@
+{
+  "client_returncode": 0,
+  "finished_at_unix": 1796612924.8862185,
+  "validation": {
+    "path": "/opt/h3-prob/logs/attention-cache-followups-20261206/train-repeat/full8/request/output.mp4",
+    "bytes": 15306574,
+    "num_inference_steps": 8,
+    "server_inference_s": 949.7028721468523,
+    "client_total_s": 960.6299663709942,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": 5.166666666666667
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": 5.175
+      }
+    ],
+    "frames": 124,
+    "sizes": [
+      [
+        1344,
+        768
+      ]
+    ],
+    "audio_samples_per_channel": 165600,
+    "first_frame_rgb_std": 67.69811572811024,
+    "peak_memory_mb_api": 29786.0
+  }
+}

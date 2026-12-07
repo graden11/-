@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "syntax": {
+    "python": 65,
+    "shell": 6,
+    "markdown_bash_blocks": 52
+  },
+  "exact_cases": 56,
+  "full_real_single_card_exact": true,
+  "route_cases": 10,
+  "retained_route_cases": 10,
+  "nonfinite_route_rejections": 9,
+  "linear_input_cases": 4,
+  "batch_flags_cases": 5,
+  "tp8_synthetic_hccl": true,
+  "core_source_identity": true,
+  "launcher_environment": true,
+  "eight_idle_npus": true,
+  "packaged_full_model_rerun": false,
+  "fresh_container_install": false,
+  "historical_full_model_evidence": "results/*-summary.json",
+  "runtime_caches_excluded_from_publication": true
+}

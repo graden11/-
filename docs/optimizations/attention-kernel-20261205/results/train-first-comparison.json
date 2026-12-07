@@ -1,0 +1,29 @@
+{
+  "completed": true,
+  "case": "train-first",
+  "prompt": "A vintage steam train crosses a stone bridge above a rushing river in autumn. The camera tracks alongside the locomotive, showing golden trees, drifting white steam, and distant mountains, with rhythmic wheel sounds and a clear whistle.",
+  "expected_token_count": 45,
+  "all_runtime_sources_match": true,
+  "all_parameters_match_except_prompt": true,
+  "server_inference_s": 1264.2423319290392,
+  "startup_s": 345.7870628833771,
+  "stage_durations": {
+    "MiniMaxH3Pipeline.encode_prompt": 193.91931243799627,
+    "MiniMaxH3Pipeline._encode_local_media": 0.9956128560006618,
+    "MiniMaxH3Pipeline.diffuse": 911.390573150944,
+    "MiniMaxH3Pipeline.video_vae.decode_latent": 99.59774163505062,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 48.19372458709404,
+    "MiniMaxH3Pipeline.decode": 151.41364485700615,
+    "queue_wait_ms": 0.9374541696161032,
+    "stage_0_gen_ms": 1262954.013824463
+  },
+  "compiled_ranks": [
+    "3"
+  ],
+  "cache_change_counts": {
+    "created": 335,
+    "modified": 0,
+    "removed": 0
+  },
+  "eight_idle_npus": true
+}

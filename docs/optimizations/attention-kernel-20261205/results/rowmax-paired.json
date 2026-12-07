@@ -1,0 +1,392 @@
+{
+  "source_sha256": {
+    "build_native.py": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+    "native_operator.py": "df27fe3730d0dc2710dd74ab7eecbc7bfb2f7866f3cb8a2de571ecd9e803adff",
+    "queued_native.cpp": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b"
+  },
+  "checks_retained": true,
+  "candidates": {
+    "row_native_transpose_tree_offsets": {
+      "small_fp32_exact": true,
+      "small_flags_passed": true,
+      "real_fp32_exact": true,
+      "real_flags_passed": true,
+      "real_bf16_exact": true
+    },
+    "row_native_transpose_tree_offsets_groups": {
+      "small_fp32_exact": true,
+      "small_flags_passed": true,
+      "real_fp32_exact": true,
+      "real_flags_passed": true,
+      "real_bf16_exact": true
+    }
+  },
+  "samples": [
+    {
+      "mode": "prepared",
+      "round": 0,
+      "variant": "baseline",
+      "ms": 1543.9149062149227
+    },
+    {
+      "mode": "prepared",
+      "round": 0,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 524.5388699695468
+    },
+    {
+      "mode": "prepared",
+      "round": 0,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.3603630270809
+    },
+    {
+      "mode": "prepared",
+      "round": 1,
+      "variant": "baseline",
+      "ms": 1543.374584056437
+    },
+    {
+      "mode": "prepared",
+      "round": 1,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 530.1137170754373
+    },
+    {
+      "mode": "prepared",
+      "round": 1,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 524.603069992736
+    },
+    {
+      "mode": "prepared",
+      "round": 2,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.290592065081
+    },
+    {
+      "mode": "prepared",
+      "round": 2,
+      "variant": "baseline",
+      "ms": 1542.886751005426
+    },
+    {
+      "mode": "prepared",
+      "round": 2,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 526.7345109023154
+    },
+    {
+      "mode": "prepared",
+      "round": 3,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.7155450098217
+    },
+    {
+      "mode": "prepared",
+      "round": 3,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 524.4961900170892
+    },
+    {
+      "mode": "prepared",
+      "round": 3,
+      "variant": "baseline",
+      "ms": 1544.5588189177215
+    },
+    {
+      "mode": "prepared",
+      "round": 4,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 524.4544290471822
+    },
+    {
+      "mode": "prepared",
+      "round": 4,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.5912439469248
+    },
+    {
+      "mode": "prepared",
+      "round": 4,
+      "variant": "baseline",
+      "ms": 1542.848720913753
+    },
+    {
+      "mode": "prepared",
+      "round": 5,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 524.0186168812215
+    },
+    {
+      "mode": "prepared",
+      "round": 5,
+      "variant": "baseline",
+      "ms": 1543.4639051090926
+    },
+    {
+      "mode": "prepared",
+      "round": 5,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.4649240095168
+    },
+    {
+      "mode": "prepared",
+      "round": 6,
+      "variant": "baseline",
+      "ms": 1543.5925249475986
+    },
+    {
+      "mode": "prepared",
+      "round": 6,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 523.8860468380153
+    },
+    {
+      "mode": "prepared",
+      "round": 6,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 532.4896080419421
+    },
+    {
+      "mode": "prepared",
+      "round": 7,
+      "variant": "baseline",
+      "ms": 1537.6145460177213
+    },
+    {
+      "mode": "prepared",
+      "round": 7,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.6482851263136
+    },
+    {
+      "mode": "prepared",
+      "round": 7,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 525.0002508983016
+    },
+    {
+      "mode": "prepared",
+      "round": 8,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 529.0201408788562
+    },
+    {
+      "mode": "prepared",
+      "round": 8,
+      "variant": "baseline",
+      "ms": 1542.8917119279504
+    },
+    {
+      "mode": "prepared",
+      "round": 8,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 524.5471489615738
+    },
+    {
+      "mode": "full",
+      "round": 0,
+      "variant": "baseline",
+      "ms": 1593.3266540523618
+    },
+    {
+      "mode": "full",
+      "round": 0,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 580.7931299787015
+    },
+    {
+      "mode": "full",
+      "round": 0,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 583.7440539617091
+    },
+    {
+      "mode": "full",
+      "round": 1,
+      "variant": "baseline",
+      "ms": 1600.7561790756881
+    },
+    {
+      "mode": "full",
+      "round": 1,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 584.1640559956431
+    },
+    {
+      "mode": "full",
+      "round": 1,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 578.7907298654318
+    },
+    {
+      "mode": "full",
+      "round": 2,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 583.9488448109478
+    },
+    {
+      "mode": "full",
+      "round": 2,
+      "variant": "baseline",
+      "ms": 1596.834850963205
+    },
+    {
+      "mode": "full",
+      "round": 2,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 578.6355789750814
+    },
+    {
+      "mode": "full",
+      "round": 3,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 586.1367848701775
+    },
+    {
+      "mode": "full",
+      "round": 3,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 580.447118030861
+    },
+    {
+      "mode": "full",
+      "round": 3,
+      "variant": "baseline",
+      "ms": 1598.2112069614232
+    },
+    {
+      "mode": "full",
+      "round": 4,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 582.3346071410924
+    },
+    {
+      "mode": "full",
+      "round": 4,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 588.1500449031591
+    },
+    {
+      "mode": "full",
+      "round": 4,
+      "variant": "baseline",
+      "ms": 1596.5390889905393
+    },
+    {
+      "mode": "full",
+      "round": 5,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 578.313817968592
+    },
+    {
+      "mode": "full",
+      "round": 5,
+      "variant": "baseline",
+      "ms": 1599.0425010677427
+    },
+    {
+      "mode": "full",
+      "round": 5,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 586.1667050048709
+    },
+    {
+      "mode": "full",
+      "round": 6,
+      "variant": "baseline",
+      "ms": 1575.4325180314481
+    },
+    {
+      "mode": "full",
+      "round": 6,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 579.2530728504062
+    },
+    {
+      "mode": "full",
+      "round": 6,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 585.332902148366
+    },
+    {
+      "mode": "full",
+      "round": 7,
+      "variant": "baseline",
+      "ms": 1600.4952578805387
+    },
+    {
+      "mode": "full",
+      "round": 7,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 583.8799148332328
+    },
+    {
+      "mode": "full",
+      "round": 7,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 585.3002620860934
+    },
+    {
+      "mode": "full",
+      "round": 8,
+      "variant": "row_native_transpose_tree_offsets_groups",
+      "ms": 586.5637480746955
+    },
+    {
+      "mode": "full",
+      "round": 8,
+      "variant": "baseline",
+      "ms": 1601.0951111093163
+    },
+    {
+      "mode": "full",
+      "round": 8,
+      "variant": "row_native_transpose_tree_offsets",
+      "ms": 580.7622498832643
+    }
+  ],
+  "device": "Ascend910ProB",
+  "scope": "saved single-card real input",
+  "timings_ms": {
+    "baseline": {
+      "prepared": {
+        "median": 1543.374584056437,
+        "min": 1537.6145460177213,
+        "max": 1544.5588189177215
+      },
+      "full": {
+        "median": 1598.2112069614232,
+        "min": 1575.4325180314481,
+        "max": 1601.0951111093163
+      }
+    },
+    "row_native_transpose_tree_offsets": {
+      "prepared": {
+        "median": 524.5388699695468,
+        "min": 523.8860468380153,
+        "max": 526.7345109023154
+      },
+      "full": {
+        "median": 580.447118030861,
+        "min": 578.313817968592,
+        "max": 585.3002620860934
+      }
+    },
+    "row_native_transpose_tree_offsets_groups": {
+      "prepared": {
+        "median": 529.5912439469248,
+        "min": 529.0201408788562,
+        "max": 532.4896080419421
+      },
+      "full": {
+        "median": 585.332902148366,
+        "min": 583.7440539617091,
+        "max": 588.1500449031591
+      }
+    }
+  },
+  "fastest_full": "row_native_transpose_tree_offsets",
+  "baseline_sources_unchanged": true
+}

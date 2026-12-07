@@ -1,0 +1,177 @@
+{
+  "passed": true,
+  "ranks": 8,
+  "scope": "actual 768P TP8 block1 replay, with real rank-local inputs and TP collectives",
+  "median_slowest_rank_ms": {
+    "reference": 1661.3258414436132,
+    "candidate": 1643.5684214811772
+  },
+  "pairs": [
+    {
+      "repeat": 0,
+      "reference": 1690.8039581030607,
+      "candidate": 1661.7220879998058,
+      "saved_ms": 29.081870103254914
+    },
+    {
+      "repeat": 1,
+      "reference": 1660.1533910725266,
+      "candidate": 1659.4431770499796,
+      "saved_ms": 0.7102140225470066
+    },
+    {
+      "repeat": 2,
+      "reference": 1668.782542925328,
+      "candidate": 1636.616368079558,
+      "saved_ms": 32.16617484577
+    },
+    {
+      "repeat": 3,
+      "reference": 1644.3672948516905,
+      "candidate": 1664.7075829096138,
+      "saved_ms": -20.340288057923317
+    },
+    {
+      "repeat": 4,
+      "reference": 1648.9180161152035,
+      "candidate": 1633.633352816105,
+      "saved_ms": 15.28466329909861
+    },
+    {
+      "repeat": 5,
+      "reference": 1625.3773940261453,
+      "candidate": 1612.3886811546981,
+      "saved_ms": 12.988712871447206
+    },
+    {
+      "repeat": 6,
+      "reference": 1660.4487020522356,
+      "candidate": 1633.495673071593,
+      "saved_ms": 26.953028980642557
+    },
+    {
+      "repeat": 7,
+      "reference": 1669.8948780540377,
+      "candidate": 1644.8761278297752,
+      "saved_ms": 25.018750224262476
+    },
+    {
+      "repeat": 8,
+      "reference": 1666.7655729688704,
+      "candidate": 1642.2607151325792,
+      "saved_ms": 24.504857836291194
+    },
+    {
+      "repeat": 9,
+      "reference": 1655.4832980036736,
+      "candidate": 1646.201784024015,
+      "saved_ms": 9.281513979658484
+    },
+    {
+      "repeat": 10,
+      "reference": 1665.7161877956241,
+      "candidate": 1641.7277220170945,
+      "saved_ms": 23.988465778529644
+    },
+    {
+      "repeat": 11,
+      "reference": 1662.2029808349907,
+      "candidate": 1645.0750790536404,
+      "saved_ms": 17.127901781350374
+    }
+  ],
+  "reduction_percent": 1.0688703877022476,
+  "positive_pairs": 11,
+  "paired_savings_median_ms": 20.55818377994001,
+  "peak_allocated_bytes": {
+    "reference": 29847685120,
+    "candidate": 29847685120
+  },
+  "comparisons": {
+    "0": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "1": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "2": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "3": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "4": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "5": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "6": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    },
+    "7": {
+      "attention_bf16_bitwise_equal": true,
+      "block_bf16_bitwise_equal": true
+    }
+  },
+  "native_trace_rows": [
+    {
+      "Step Id": "0",
+      "Device_id": "0",
+      "Model ID": "4294967295",
+      "Task ID": "4323",
+      "Stream ID": "44",
+      "Name": "prob_native_h7_q37760_k37760_v37745_12f22cd871__kernel0",
+      "Type": "prob_native_h7_q37760_k37760_v37745_12f22cd871__kernel0",
+      "OP State": "N/A",
+      "Accelerator Core": "AI_CORE",
+      "Start Time(us)": "1796462639480385.053\t",
+      "Duration(us)": "501816.223",
+      "Wait Time(us)": "290.053",
+      "Block Num": "32",
+      "HF32 Eligible": "N/A",
+      "Input Shapes": "N/A",
+      "Input Data Types": "N/A",
+      "Input Formats": "N/A",
+      "Output Shapes": "N/A",
+      "Output Data Types": "N/A",
+      "Output Formats": "N/A"
+    },
+    {
+      "Step Id": "0",
+      "Device_id": "0",
+      "Model ID": "4294967295",
+      "Task ID": "13355",
+      "Stream ID": "44",
+      "Name": "prob_native_h7_q37760_k37760_v37745_20eb7482c6__kernel0",
+      "Type": "prob_native_h7_q37760_k37760_v37745_20eb7482c6__kernel0",
+      "OP State": "N/A",
+      "Accelerator Core": "AI_CORE",
+      "Start Time(us)": "1796462641474870.708\t",
+      "Duration(us)": "480002.395",
+      "Wait Time(us)": "307.413",
+      "Block Num": "32",
+      "HF32 Eligible": "N/A",
+      "Input Shapes": "N/A",
+      "Input Data Types": "N/A",
+      "Input Formats": "N/A",
+      "Output Shapes": "N/A",
+      "Output Data Types": "N/A",
+      "Output Formats": "N/A"
+    }
+  ],
+  "snapshot_hashes_verified": true,
+  "eight_idle_npus": true,
+  "limits": [
+    "Single real block replay; not a full eight-step generation.",
+    "Profiler capture is separate from the twelve timing pairs.",
+    "Kernel busy counters overlap and cannot be added."
+  ]
+}

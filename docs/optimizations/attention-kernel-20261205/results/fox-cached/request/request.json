@@ -1,0 +1,14 @@
+{
+  "model": "/models/MiniMax-H3/FL2VA",
+  "prompt": "A red fox walks through a misty forest at dawn. The camera slowly follows at ground level, with soft birdsong and the rustling of leaves under its paws.",
+  "width": "1344",
+  "height": "768",
+  "fps": "24",
+  "seconds": "5",
+  "num_frames": "124",
+  "num_inference_steps": "8",
+  "seed": "1101",
+  "aspect_ratio": "16:9",
+  "flow_shift": "12",
+  "extra_params": "{\"task\": \"t2va\", \"duration\": 5.0, \"aspect_ratio\": \"16:9\", \"audio_flow_shift\": 3.0}"
+}

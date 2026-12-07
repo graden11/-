@@ -1,0 +1,6 @@
+{
+  "health_http": 200,
+  "server_started_at_unix": 1796611609.153168,
+  "observed_healthy_at_unix": 1796611955.5178962,
+  "startup_to_observed_health_s": 346.36472821235657
+}

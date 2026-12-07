@@ -10,7 +10,7 @@ import time
 import torch
 import torch.distributed as distributed
 import torch_npu
-from native_attention.native_operator import NativeAttention, ROOT
+import prob_native_attention
 from native_helpers import compare, reference
 
 
@@ -49,7 +49,7 @@ def main():
                     for start in range(0, queries, 128):
                         assert torch.all(saved['kwargs']['attn_mask'][..., start:start + 128, :] == prefix)
                     values = [saved[name].npu() for name in ['query', 'key', 'value']]
-                operator = NativeAttention(heads, queries, keys, valid)
+                operator = prob_native_attention._module().NativeAttention(heads, queries, keys, valid)
                 operators.append(operator)
                 expected = reference(values, valid).cpu()
                 actual = operator(*values, direct_store=True).cpu()

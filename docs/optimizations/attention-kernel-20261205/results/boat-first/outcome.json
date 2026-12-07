@@ -1,0 +1,33 @@
+{
+  "client_returncode": 0,
+  "finished_at_unix": 1796465589.3566601,
+  "validation": {
+    "path": "/opt/h3-prob/logs/attention-new-prompt-20261205/full8/request/output.mp4",
+    "bytes": 4807235,
+    "num_inference_steps": 8,
+    "server_inference_s": 1263.4594925199635,
+    "client_total_s": 1275.5918367311824,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": 5.166666666666667
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": 5.175
+      }
+    ],
+    "frames": 124,
+    "sizes": [
+      [
+        1344,
+        768
+      ]
+    ],
+    "audio_samples_per_channel": 165600,
+    "first_frame_rgb_std": 52.21174875396183,
+    "peak_memory_mb_api": 29786.0
+  }
+}

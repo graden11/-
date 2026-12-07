@@ -1,0 +1,536 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        0
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        0
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        0
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        0
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        0
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        0
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "nondefault_stream_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        1
+      ],
+      "variant": "postmax_vector_broadcast",
+      "nondefault_stream_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 0,
+      "value": "nan"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 0,
+      "value": "inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 0,
+      "value": "-inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 1,
+      "value": "nan"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 1,
+      "value": "inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 1,
+      "value": "-inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 2,
+      "value": "nan"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 2,
+      "value": "inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "input_rejected": true,
+      "operand": 2,
+      "value": "-inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "internal_guard_rejected": true,
+      "operand": 0,
+      "value": "65504.0"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "internal_guard_rejected": true,
+      "operand": 3,
+      "value": "nan"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "internal_guard_rejected": true,
+      "operand": 3,
+      "value": "inf"
+    },
+    {
+      "variant": "row_native_transpose_tree_offsets",
+      "internal_guard_rejected": true,
+      "operand": 3,
+      "value": "-inf"
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "nondefault_stream_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 0,
+      "value": "nan"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 0,
+      "value": "inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 0,
+      "value": "-inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 1,
+      "value": "nan"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 1,
+      "value": "inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 1,
+      "value": "-inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 2,
+      "value": "nan"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 2,
+      "value": "inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "input_rejected": true,
+      "operand": 2,
+      "value": "-inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "internal_guard_rejected": true,
+      "operand": 0,
+      "value": "65504.0"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "internal_guard_rejected": true,
+      "operand": 3,
+      "value": "nan"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "internal_guard_rejected": true,
+      "operand": 3,
+      "value": "inf"
+    },
+    {
+      "variant": "postmax_vector_broadcast",
+      "internal_guard_rejected": true,
+      "operand": 3,
+      "value": "-inf"
+    },
+    {
+      "shape": [
+        1,
+        17,
+        143,
+        113
+      ],
+      "variant": "postmax_vector_broadcast",
+      "nondefault_stream_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "row_native_transpose_tree_offsets",
+      "nondefault_stream_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": null,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": 0.0,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "postmax_vector_broadcast",
+      "scale": -0.08838834764831845,
+      "fp32_exact": true,
+      "bf16_exact": true,
+      "packed_flags_exact": true
+    },
+    {
+      "shape": [
+        7,
+        37760,
+        37760,
+        37745
+      ],
+      "variant": "postmax_vector_broadcast",
+      "nondefault_stream_exact": true
+    }
+  ],
+  "full_real_capture_tested": true,
+  "packaged_runtime": "/opt/h3-prob/compat/native_attention/optimized_operator.py",
+  "baseline_prepare_launch_finish_reused": true
+}

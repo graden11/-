@@ -1,0 +1,615 @@
+{
+  "completed": true,
+  "server_inference_s": 970.1346899820492,
+  "stage_durations": {
+    "MiniMaxH3Pipeline.encode_prompt": 21.782947591040283,
+    "MiniMaxH3Pipeline._encode_local_media": 0.9326751830521971,
+    "MiniMaxH3Pipeline.diffuse": 799.7508157361299,
+    "MiniMaxH3Pipeline.video_vae.decode_latent": 95.25025988090783,
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": 44.5819940159563,
+    "MiniMaxH3Pipeline.decode": 143.1945247980766,
+    "queue_wait_ms": 0.8854849729686975,
+    "stage_0_gen_ms": 969018.9523696899
+  },
+  "media": {
+    "path": "/opt/h3-prob/logs/rowmax-full8-20261205/full8/request/output.mp4",
+    "bytes": 5620450,
+    "num_inference_steps": 8,
+    "server_inference_s": 970.1346899820492,
+    "client_total_s": 975.5736731041688,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": 5.166666666666667
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": 5.175
+      }
+    ],
+    "frames": 124,
+    "sizes": [
+      [
+        1344,
+        768
+      ]
+    ],
+    "audio_samples_per_channel": 165600,
+    "first_frame_rgb_std": 36.002397303655705,
+    "peak_memory_mb_api": 29786.0,
+    "5090_reference_s": 60.582,
+    "ratio_vs_5090": 16.013579775874835
+  },
+  "startup_s": 340.11791801452637,
+  "ranks": {
+    "5": {
+      "pid": 620655,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620655,
+        "rank": "5",
+        "device": 5,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.685674786567688,
+      "step_boundaries_s": [
+        17.788519859313965,
+        8.7624671459198,
+        7.0112364292144775,
+        6.91257381439209,
+        6.90003776550293,
+        6.798830986022949,
+        6.865894079208374
+      ],
+      "release": {
+        "rank": "5",
+        "device": 5,
+        "seconds": 3.6310727919917554,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620655_20261205074636695.log",
+          "sha256": "205b5cd0ca390c85f031b8798cb8fd2cdd2e59ed8b19380fc16888d6355246bc"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620655_20261205080656878.log",
+          "sha256": "41b4727386672787c9e2e4b3482edceee46529a17d63906558039a170e4539ab"
+        }
+      ]
+    },
+    "0": {
+      "pid": 620650,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620650,
+        "rank": "0",
+        "device": 0,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.6867597103118896,
+      "step_boundaries_s": [
+        17.79201316833496,
+        8.760648488998413,
+        7.008329391479492,
+        6.911401987075806,
+        6.902260065078735,
+        6.7993786334991455,
+        6.867395401000977
+      ],
+      "release": {
+        "rank": "0",
+        "device": 0,
+        "seconds": 3.3454487898852676,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31140610048,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31232884736,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 1,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620650_20261205074636665.log",
+          "sha256": "e825e458e1b7fb264a5556420247137eae4cd9e8e7a9c86cab84cd7867f6eab8"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620650_20261205075835825.log",
+          "sha256": "87be1e0ec13e310f1a1547cc2aefc37603eefb6faf1330d7f1adc6e13d3b5246"
+        }
+      ]
+    },
+    "2": {
+      "pid": 620652,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620652,
+        "rank": "2",
+        "device": 2,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.6864432096481323,
+      "step_boundaries_s": [
+        17.790610551834106,
+        8.759599685668945,
+        7.007170677185059,
+        6.9112162590026855,
+        6.900434732437134,
+        6.801311254501343,
+        6.863804817199707
+      ],
+      "release": {
+        "rank": "2",
+        "device": 2,
+        "seconds": 3.5236815861426294,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620652_20261205074636510.log",
+          "sha256": "f53e013b73d3e1ec2ef9d15442c0c3ad7a678d1cdf46ad4b208106e2cd5e505e"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620652_20261205080654707.log",
+          "sha256": "e90f179630765c57fbc3e492cefb09dfb450819acefd6b17470735cb3abe3359"
+        }
+      ]
+    },
+    "7": {
+      "pid": 620657,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620657,
+        "rank": "7",
+        "device": 7,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.6864111423492432,
+      "step_boundaries_s": [
+        17.792478799819946,
+        8.761459112167358,
+        7.009042024612427,
+        6.911699533462524,
+        6.901873350143433,
+        6.802171468734741,
+        6.865655899047852
+      ],
+      "release": {
+        "rank": "7",
+        "device": 7,
+        "seconds": 3.5963797059375793,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620657_20261205074636544.log",
+          "sha256": "247adb762317b6928b688f979d14312c3650f1cb840041d7b998589fc785d347"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620657_20261205080657860.log",
+          "sha256": "90380d7537934bfb2cf5746e894c90a140e348046dc48201c100f75371d1721d"
+        }
+      ]
+    },
+    "6": {
+      "pid": 620656,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620656,
+        "rank": "6",
+        "device": 6,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.6863993406295776,
+      "step_boundaries_s": [
+        17.789674997329712,
+        8.763651132583618,
+        7.007999897003174,
+        6.919124603271484,
+        6.903787612915039,
+        6.799630880355835,
+        6.8632097244262695
+      ],
+      "release": {
+        "rank": "6",
+        "device": 6,
+        "seconds": 3.603328980039805,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620656_20261205074636717.log",
+          "sha256": "60fee688492e070ef034f28b79d3b97df6fa89ec735c5023c7509c7599403367"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620656_20261205080655876.log",
+          "sha256": "1f2aeb4c6070e842b80bc6c8d0d0981d33a697921df312f50b5d6da457ccffa8"
+        }
+      ]
+    },
+    "1": {
+      "pid": 620651,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620651,
+        "rank": "1",
+        "device": 1,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.6866246461868286,
+      "step_boundaries_s": [
+        17.791869401931763,
+        8.755759477615356,
+        7.010773420333862,
+        6.910911560058594,
+        6.901271820068359,
+        6.8042380809783936,
+        6.8624653816223145
+      ],
+      "release": {
+        "rank": "1",
+        "device": 1,
+        "seconds": 3.538447308121249,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620651_20261205074636510.log",
+          "sha256": "05d9a67b0525859ccef2afced2918e0665766c48b0ae6c93421b4e7e42d45b04"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620651_20261205080655029.log",
+          "sha256": "bc8dcc5f2197627a08b369917800aaa0fef6f9e02d782fafb8cb889db841d3ce"
+        }
+      ]
+    },
+    "4": {
+      "pid": 620654,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620654,
+        "rank": "4",
+        "device": 4,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.686048150062561,
+      "step_boundaries_s": [
+        17.790984630584717,
+        8.761078357696533,
+        7.012464284896851,
+        6.911686182022095,
+        6.905001163482666,
+        6.795581340789795,
+        6.869532108306885
+      ],
+      "release": {
+        "rank": "4",
+        "device": 4,
+        "seconds": 3.70760684995912,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620654_20261205074636510.log",
+          "sha256": "30b2c56b43fe93c1ae94f837e6ce7b853e6e86171e5d9b49a7538079472d97ed"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620654_20261205080656745.log",
+          "sha256": "0ffce5733b8d2dafb8f11b4a459b60560cd1997d599bcaf10359119fdd60787f"
+        }
+      ]
+    },
+    "3": {
+      "pid": 620653,
+      "attention_calls": 400,
+      "rowmax_kernel": {
+        "pid": 620653,
+        "rank": "3",
+        "device": 3,
+        "variant": "row_native_transpose_tree_offsets",
+        "config": {
+          "heads": 7,
+          "queries": 37760,
+          "keys": 37760,
+          "valid_keys": 37745,
+          "query_padded": 37760,
+          "key_padded": 37760,
+          "cores": 32,
+          "query_tile": 32,
+          "key_tile": 128,
+          "name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1"
+        },
+        "kernel_name": "prob_native_h7_q37760_k37760_v37745_8b7f0ef6a1__kernel0",
+        "kernel_sha256": "71c90f9e99b89efd1fb44db7e574852ff72dbfa9147c39f704c53048b7c04a00",
+        "builder_sha256": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+        "checks_retained": true,
+        "calls": 400
+      },
+      "regular_layer_interval_median_s": 1.685932993888855,
+      "step_boundaries_s": [
+        17.787513971328735,
+        8.764002323150635,
+        7.008071422576904,
+        6.9080705642700195,
+        6.902630567550659,
+        6.800006866455078,
+        6.861236333847046
+      ],
+      "release": {
+        "rank": "3",
+        "device": 3,
+        "seconds": 3.6302925788331777,
+        "allocated_before_bytes": 26953063424,
+        "reserved_before_bytes": 31622955008,
+        "peak_allocated_before_bytes": 30050836992,
+        "peak_reserved_before_bytes": 31622955008,
+        "allocated_after_bytes": 12230500864,
+        "reserved_after_bytes": 12364808192,
+        "all_dit_text_cpu": true
+      },
+      "allocation_failure_lines": 0,
+      "large_norm_failure_lines": 0,
+      "plog_sources": [
+        {
+          "path": "/var/log/ascend/run/plog/plog-620653_20261205074636574.log",
+          "sha256": "48e2875c6da190d849be3dcaed6bfab9690269fe770ffd98c15774ccc7d97239"
+        },
+        {
+          "path": "/var/log/ascend/debug/plog/plog-620653_20261205080655695.log",
+          "sha256": "cd4318da23fef162e2d9010af9a53c374046b543a238f8caeb23ca0f397c240c"
+        }
+      ]
+    }
+  },
+  "sampled_hbm_peak_mb": {
+    "0": 32408,
+    "1": 32646,
+    "2": 32646,
+    "3": 32648,
+    "4": 32648,
+    "5": 32646,
+    "6": 32644,
+    "7": 32646
+  },
+  "comparison": {
+    "server_inference_s": {
+      "historical_s": 1399.7195022460073,
+      "current_s": 970.1346899820492,
+      "saved_s": 429.58481226395816,
+      "reduction_percent": 30.69077851488394
+    },
+    "MiniMaxH3Pipeline.encode_prompt": {
+      "historical_s": 22.14958821912296,
+      "current_s": 21.782947591040283,
+      "saved_s": 0.3666406280826777,
+      "reduction_percent": 1.6552932020927447
+    },
+    "MiniMaxH3Pipeline._encode_local_media": {
+      "historical_s": 0.990333282854408,
+      "current_s": 0.9326751830521971,
+      "saved_s": 0.05765809980221093,
+      "reduction_percent": 5.822090482107667
+    },
+    "MiniMaxH3Pipeline.diffuse": {
+      "historical_s": 1213.542149350047,
+      "current_s": 799.7508157361299,
+      "saved_s": 413.79133361391723,
+      "reduction_percent": 34.09781307023715
+    },
+    "MiniMaxH3Pipeline.video_vae.decode_latent": {
+      "historical_s": 108.43646427593194,
+      "current_s": 95.25025988090783,
+      "saved_s": 13.186204395024106,
+      "reduction_percent": 12.160304638364028
+    },
+    "MiniMaxH3Pipeline.audio_vae.decode_latent": {
+      "historical_s": 46.40253662900068,
+      "current_s": 44.5819940159563,
+      "saved_s": 1.8205426130443811,
+      "reduction_percent": 3.9233687321881816
+    },
+    "MiniMaxH3Pipeline.decode": {
+      "historical_s": 158.39153149398044,
+      "current_s": 143.1945247980766,
+      "saved_s": 15.197006695903838,
+      "reduction_percent": 9.594582836950083
+    },
+    "queue_wait_ms": {
+      "historical_s": 0.9061640594154596,
+      "current_s": 0.8854849729686975,
+      "saved_s": 0.020679086446762085,
+      "reduction_percent": 2.2820466373497106
+    },
+    "stage_0_gen_ms": {
+      "historical_s": 1398410.6726646423,
+      "current_s": 969018.9523696899,
+      "saved_s": 429391.7202949524,
+      "reduction_percent": 30.705695307427494
+    }
+  },
+  "output_sha256": "72eddb10a37220acf5c2ab1b9bce2390a0d8e6c3a8cba1de0e4f394dc60289c8",
+  "source_snapshot_hashes_verified": true,
+  "historical_reference": {
+    "path": "/opt/h3-prob/logs/cumulative-acceptance-20261204/full8/request/status.json",
+    "sha256": "4aeda53c5568c0352a077d78a714cf65f7bb98016549df96074770e42841c2f3"
+  },
+  "limits": [
+    "Historical reference is a single different-process run with different cache state.",
+    "Decode changes cannot be attributed to denoising changes.",
+    "Media validity does not establish full-output numerical equivalence.",
+    "Host interval logs are not exclusive device timings.",
+    "Sampled HBM may miss transient peaks; allocator metrics exclude some external allocations."
+  ]
+}
