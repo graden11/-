@@ -1,8 +1,29 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
-**当前版本：v0.5，融合 Attention 内核优化及累积转换优化已接入根 `compat/`，新增路径默认关闭。** 显式执行 `scripts/start-v05-single.sh` 启用四项 Attention 改进、v0.4 转换/布局/外围融合，以及 Linear 输入展开和检查标志批量归约。原安装流程、历史标签和运行时回退保留。[版本演进](docs/VERSION_HISTORY.md) · [v0.5 说明与验收](docs/optimizations/attention-kernel-20261205/README.md) · [新请求及缓存完整对照](docs/optimizations/attention-kernel-20261205/REQUEST_CACHE_MATRIX_20261206.md) · [v0.4 转换与布局](docs/optimizations/conversion-layout-20261204/README.md) · [v0.3 融合 Attention](docs/optimizations/native-attention-20261203/README.md)。
+**v0.6预发布：首次准备、运行时长度复用及Query64融合Attention。** 在v0.5基础上累积接入，历史版本入口与标签保留。新增路径通过`scripts/start-v06-single.sh`显式启用，原v0.5入口保留。[v0.6范围、测试与限制](docs/optimizations/runtime-attention-20261210/README.md) · [版本记录](docs/VERSION_HISTORY.md)。
 
-同一最终版本的768P、8卡、8步实测：已有对应磁盘缓存的木船、狐狸和火车请求分别约 **15分30秒、16分07秒、15分50秒**；陌生45-token火车请求首次 **21分04秒**。这些是服务端单次请求、不含约6分钟启动的实测记录，不是任意提示词的固定耗时承诺。每条请求重新启动服务，保留磁盘缓存；新规格首次准备尚未消除，解码前权重卸载仍保留。
+在8×Ascend910ProB（原始910/C100/SoC103）上，1344×768、124帧、8步、seed1101完整请求实测：
+
+| 请求条件 | 服务端请求耗时 | 服务启动，另计 |
+|---|---:|---:|
+| 灯塔提示词49 tokens，已有对应磁盘编译缓存 | **805.465秒，13分25秒** | 294.100秒 |
+| 全新制琴师提示词46 tokens，保留现有缓存，新长度按需准备 | **974.148秒，16分14秒** | 291.105秒 |
+| 全部用户编译缓存为空，含自研算子与C++扩展首次构建 | 3201.721秒，53分22秒 | 360.110秒 |
+
+这是三条不同缓存条件的单次完整请求。新提示词测试保留缓存；53分钟属于全冷源码首次运行，不能代替新请求成绩。尚无同日、同初始缓存的旧内核完整请求A/B，不能将历史差值全部归因于Query64，也不承诺任意新长度15分钟。单独Query64的同轮增量为完整Attention约11.65%、TP8完整层约3.38%。[数据与审计摘要](docs/optimizations/runtime-attention-20261210/results.json)。
+
+已有环境运行候选版：
+
+```bash
+cd /opt/h3-prob
+export H3_PROB_VENV_PATH=/opt/.venv-h3-prob
+export H3_RUN_DIR=/opt/h3-runs/v06-first-request
+bash scripts/start-v06-single.sh
+```
+
+`H3_RUN_DIR`必须是新的绝对目录。既有`runtime/`及CANN编译缓存会保留并按需增长；不要为换提示词清空它们。模型默认`/models/MiniMax-H3/FL2VA`，可用`MODEL_DIR`覆盖。每个服务进程目前只执行一条请求；解码前DiT/文本权重卸载保留，权重恢复未启用。框架、软件包和模型安装仍按后文第5节。
+
+本版新增运行文件集中在`compat/precompiled_norm/`、`compat/runtime_movement/`、`compat/runtime_cast/`、`compat/runtime_rope/`及`compat/native_attention/build_query64.py`，并更新对应hook与启动器。下文历史目录说明和安装说明继续适用；新文件职责与候选验收范围见[v0.6说明](docs/optimizations/runtime-attention-20261210/README.md)。
 
 ## 1. 项目介绍与适用范围
 
@@ -145,7 +166,7 @@
 | `prob_attention.py` | Attention 适配主体。SoC103 上使用分块计算，Query 每块128；开启FP16后，对Q/K/V做二次幂缩放，QK、PV使用FP16矩阵乘，softmax和缩放恢复使用FP32。v0.2在满足保护和形状条件时，直接写入预分配BF16输出；关闭开关则逐块转换后cat。 |
 | `prob_direct_output.py` | BF16写回路由、形状/设备缓存及目标块定位，不依赖历史实验目录。 |
 | `bf16_direct_store/` | FP32→BF16整数RNE TIK内核、动态构建/注册及GIL安全的任务队列桥接。Tensor捕获和recordStream保留，生成内容写入`runtime/`。 |
-| `native_attention/` | SoC103独立QK/在线Softmax/PV TIK融合及队列桥接。保留 `build_native.py` 与原运行时；v0.5 增加精确行max和最终检查/广播内核及包内运行时，默认缓存分别位于 `runtime/native-attention/`、`runtime/optimized-attention/`。 |
+| `native_attention/` | v0.6另加入`build_query64.py`，启用时缓存位于`runtime/query64-attention/`。SoC103独立QK/在线Softmax/PV TIK融合及队列桥接。保留 `build_native.py` 与原运行时；v0.5 增加精确行max和最终检查/广播内核及包内运行时，默认缓存分别位于 `runtime/native-attention/`、`runtime/optimized-attention/`。 |
 | `prob_native_attention.py` | 默认关闭的SDPA入口路由，逐次核验前缀mask；不支持的dtype、形状、causal/GQA等条件回退。 |
 | `prob_checks.py` | 数值保护。检查 NaN、Inf、FP16 范围及饱和边界，发现异常时报错。 |
 | `bf16_expand/`、`bf16_finite/`、`bf16_io/` | 精确BF16输入展开、指数位有限值检查、FP32输出RNE舍入和带stride原始位复制；不满足条件时回退。 |
@@ -915,6 +936,14 @@ bash scripts/start-v05-single.sh > "$ARTIFACT_ROOT/run-001-server.log" 2>&1
 模型内 TP8 增量 A/B 及单卡测量范围另见[v0.5报告](docs/optimizations/attention-kernel-20261205/README.md)。打包后核心builder与实测源码逐字节一致，补做包内精度/异常/回退和八rank检查；完整请求记录来自原实验部署，不代表新容器或调整包内导入后重新跑过完整模型。
 
 显存峰值仍高：API allocator29786MiB，HBM采样约32.65GB；上述每条当前请求rank0均有一次20MiB分配失败后回收重试，最终成功。卸载策略保留。首次规格准备、连续请求生命周期及已知文本归约波动尚未解决；媒体完整校验不代表全量数值或视觉等价。
+
+### 8.8 v0.6 首次准备、运行时外围与Query64（预发布）
+
+本轮启用预编译FP32文本Norm、Refiner布局处理、指定CANN辅助进程精简、runtime movement/Cast/RoPE，以及QK/V/PV流水、检查状态拆分和Query64。新增入口为`scripts/start-v06-single.sh`，核心代码在`compat/`内独立运行，不引用本地实验目录。
+
+完整8步两条主要记录：49-token已有规格缓存请求805.465秒，46-token新长度、保留缓存请求974.148秒。全空用户编译缓存、包含自研算子和扩展源码构建时为3201.721秒；这不是新提示词测试。启动分别294.100、291.105、360.110秒另计。视频、音频、八卡实际调用、保护开关及退出状态均审计通过。
+
+局部打包检查与原实验完整生成分开记录，未在新容器重新跑完整模型。[本版内容和限制](docs/optimizations/runtime-attention-20261210/README.md) · [精选结果](docs/optimizations/runtime-attention-20261210/results.json)。
 
 ## 9. 已知限制与常见问题
 

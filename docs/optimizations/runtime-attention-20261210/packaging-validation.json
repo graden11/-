@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "candidate_version": "0.6-runtime-attention",
+  "published": false,
+  "packaged_single_card_checks": 66,
+  "check_categories": {
+    "attention_fp32": 21,
+    "attention_bf16_stream": 7,
+    "internal_guard": 4,
+    "nonfinite_input": 3,
+    "text_norm": 9,
+    "text_norm_layout": 9,
+    "movement": 3,
+    "cast": 3,
+    "rope": 6,
+    "router_fallback": 1
+  },
+  "full_real_fp32_bf16_and_stream_exact": true,
+  "query64_source_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+  "packaged_real_query64_binary_matches_measured": true,
+  "measured_real_query64_binary_sha256": "aa0d7b2ac7c58b27e35afc8b74413273008a89a3612da11f8e54c509b939f872",
+  "original_v05_core_and_launchers_unchanged": [
+    "compat/native_attention/build_native.py",
+    "compat/native_attention/build_optimized.py",
+    "compat/native_attention/build_rowmax.py",
+    "compat/native_attention/native_operator.py",
+    "compat/native_attention/queued_native.cpp",
+    "scripts/enable-v05.sh",
+    "scripts/start-v05-single.sh"
+  ],
+  "launcher": {
+    "passed": true,
+    "launcher_flags": {
+      "H3_PROB_NATIVE_ROWMAX": "query64_split",
+      "H3_PROB_PRECOMPILED_NORM": "1",
+      "H3_PROB_PRECOMPILED_NORM_LAYOUT": "1",
+      "H3_PROB_COMPILER_MINIMAL_STARTUP": "1",
+      "H3_PROB_RUNTIME_MOVEMENT": "1",
+      "H3_PROB_RUNTIME_CAST": "1",
+      "H3_PROB_RUNTIME_ROPE": "1",
+      "H3_PROB_LINEAR_INPUT_CORE": "1",
+      "H3_PROB_BATCH_FINITE_FLAGS": "1",
+      "H3_PROB_MODULATION_FUSION": "all",
+      "H3_PROB_RESTORE_RELEASED_WEIGHTS": "0",
+      "ASCEND_GLOBAL_LOG_LEVEL": "3"
+    },
+    "fp16_checks_retained": true,
+    "diagnostics_cleared": true,
+    "existing_run_dir_rejected": true,
+    "stage_release_helper_imports_no_torch": true,
+    "model_executed": false,
+    "environment_activation_stubbed": true
+  },
+  "concurrent_eight_rank_hccl": {
+    "passed": true,
+    "ranks": 8,
+    "hccl": true,
+    "real_full_tested": false,
+    "scope": "Concurrent rank-local attention plus synthetic projection/all-reduce, not model service"
+  },
+  "eight_npus_idle_after_checks": true,
+  "changed_python_static_checks": {
+    "passed": true,
+    "files": 26
+  },
+  "tp8_reference_relative_rms_max": 0.0015104517806321383,
+  "tp8_reduce_relative_rms_max": 0.001536980620585382,
+  "packaged_full_model_rerun": false,
+  "fresh_container_install": false,
+  "full_request_evidence": "results.json",
+  "full_video_bitwise_comparison": false,
+  "initial_harness_error_excluded": "First single-card attempt omitted CANN Python paths before device initialization; corrected in counted run.",
+  "scope": "Package-level local integration checks plus separately identified historical full-request measurements."
+}

@@ -35,7 +35,7 @@ def main():
                 else:
                     values = [torch.randn(1, shape[0], length, 128, device='npu').bfloat16()
                               for length in [shape[1], shape[2], shape[2]]]
-                for variant in optimized_operator.BUILDERS:
+                for variant in ['row_native_transpose_tree_offsets', 'postmax_vector_broadcast']:
                     os.environ['H3_PROB_NATIVE_ROWMAX'] = variant
                     candidate = optimized_operator.NativeAttention(*shape)
                     operators.append(candidate)

@@ -1,0 +1,157 @@
+[
+  {
+    "source": "compat/runtime_cast/__init__.py",
+    "packaged": "compat/runtime_cast/__init__.py",
+    "source_sha256": "c2a8d7608e7398a263c05cd6a0eff725cbe74c5a2cf40f12538f78f482056046",
+    "packaged_sha256": "c2a8d7608e7398a263c05cd6a0eff725cbe74c5a2cf40f12538f78f482056046",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_cast/build.py",
+    "packaged": "compat/runtime_cast/build.py",
+    "source_sha256": "69f139ac639e0e0b65737d96ebd51a710eceecf0cabdbd24aa6476d71b038da4",
+    "packaged_sha256": "69f139ac639e0e0b65737d96ebd51a710eceecf0cabdbd24aa6476d71b038da4",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_cast/queued.cpp",
+    "packaged": "compat/runtime_cast/queued.cpp",
+    "source_sha256": "4d46d3d6b547feb46e192f41467114978e6a332d9704f278b2725a8c0d936ce6",
+    "packaged_sha256": "4d46d3d6b547feb46e192f41467114978e6a332d9704f278b2725a8c0d936ce6",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_cast/runtime.py",
+    "packaged": "compat/runtime_cast/runtime.py",
+    "source_sha256": "7623745037401a4b6b913a1beedc5becf847ccfdf7c648840cdb79b159dfecf6",
+    "packaged_sha256": "7623745037401a4b6b913a1beedc5becf847ccfdf7c648840cdb79b159dfecf6",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_rope/__init__.py",
+    "packaged": "compat/runtime_rope/__init__.py",
+    "source_sha256": "4e60351b5433249116489f3cfca14d5fcf86f65da239708a573d5e12f75c5749",
+    "packaged_sha256": "4e60351b5433249116489f3cfca14d5fcf86f65da239708a573d5e12f75c5749",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_rope/build.py",
+    "packaged": "compat/runtime_rope/build.py",
+    "source_sha256": "344a671a638ecde3abf09bf5da916476c6991e4abb9b1813fd0b94641b06843a",
+    "packaged_sha256": "344a671a638ecde3abf09bf5da916476c6991e4abb9b1813fd0b94641b06843a",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_rope/queued.cpp",
+    "packaged": "compat/runtime_rope/queued.cpp",
+    "source_sha256": "3d13a1dbf585afb60034fe5b2db6f09b75ec7b9ac43e92e43578b69516960581",
+    "packaged_sha256": "3d13a1dbf585afb60034fe5b2db6f09b75ec7b9ac43e92e43578b69516960581",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_rope/runtime.py",
+    "packaged": "compat/runtime_rope/runtime.py",
+    "source_sha256": "fecb7e556b045c6b20708cfbfd55777618e73dc5a63444ea9b52a20ee31ee8c5",
+    "packaged_sha256": "fecb7e556b045c6b20708cfbfd55777618e73dc5a63444ea9b52a20ee31ee8c5",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_movement/__init__.py",
+    "packaged": "compat/runtime_movement/__init__.py",
+    "source_sha256": "23a0658566eb7885ebaa5ee804107f75993c94b0d4f61f7ab3366b038cabb3fb",
+    "packaged_sha256": "23a0658566eb7885ebaa5ee804107f75993c94b0d4f61f7ab3366b038cabb3fb",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_movement/queued.cpp",
+    "packaged": "compat/runtime_movement/queued.cpp",
+    "source_sha256": "66a2b2a411c9df3677a154c87f0442b219322cf7809790128e713dce1941029f",
+    "packaged_sha256": "66a2b2a411c9df3677a154c87f0442b219322cf7809790128e713dce1941029f",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/runtime_movement/runtime.py",
+    "packaged": "compat/runtime_movement/runtime.py",
+    "source_sha256": "228ac4f1d681e1852337a2518dbdec84cfd72789a62b0026b17891b43618d400",
+    "packaged_sha256": "228ac4f1d681e1852337a2518dbdec84cfd72789a62b0026b17891b43618d400",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/prob_runtime_cast.py",
+    "packaged": "compat/prob_runtime_cast.py",
+    "source_sha256": "d8fac7b1960a5188c1aaa5e424d4fd206e41719f7fb1b43a92ad8fe8d28f9f65",
+    "packaged_sha256": "d8fac7b1960a5188c1aaa5e424d4fd206e41719f7fb1b43a92ad8fe8d28f9f65",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/prob_runtime_rope.py",
+    "packaged": "compat/prob_runtime_rope.py",
+    "source_sha256": "234181d7147ccf87e4e625d0b5a730ffde59a7d9e5cf58b0116894e6c90cd220",
+    "packaged_sha256": "234181d7147ccf87e4e625d0b5a730ffde59a7d9e5cf58b0116894e6c90cd220",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/prob_runtime_movement.py",
+    "packaged": "compat/prob_runtime_movement.py",
+    "source_sha256": "f3b020f09dd78772a76146b4ea04f88456c7c118a5b17e9bef09b022aceccca9",
+    "packaged_sha256": "f3b020f09dd78772a76146b4ea04f88456c7c118a5b17e9bef09b022aceccca9",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/prob_layout_paths.py",
+    "packaged": "compat/prob_layout_paths.py",
+    "source_sha256": "c04df287fcd6781c3b7ea53c3148048dd34f5dd8034adcd83dde64f96487767a",
+    "packaged_sha256": "c04df287fcd6781c3b7ea53c3148048dd34f5dd8034adcd83dde64f96487767a",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/prob_precompiled_norm.py",
+    "packaged": "compat/prob_precompiled_norm.py",
+    "source_sha256": "01bd29fee648b0f2cde6d7fbc0482b45c4f167b6ab66ff240c5744c7aea57bac",
+    "packaged_sha256": "eddbcb0798c2c0b20ef100a19eafb37612fba9a78bc9d28ecbccf7f55033ee9f",
+    "identical_to_source": false,
+    "adaptation": "Replace local experiment import with packaged precompiled_norm import."
+  },
+  {
+    "source": "compat/bf16_expand/runtime.py",
+    "packaged": "compat/bf16_expand/runtime.py",
+    "source_sha256": "3e32b3af10f1f1c7d877af0362e7f4245639825b6bd527fc7892c28e9a1be673",
+    "packaged_sha256": "3e32b3af10f1f1c7d877af0362e7f4245639825b6bd527fc7892c28e9a1be673",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/bf16_io/runtime.py",
+    "packaged": "compat/bf16_io/runtime.py",
+    "source_sha256": "958017667696fa5e1fdcdffab592e80b33f664170c17625031255a27fc5de77b",
+    "packaged_sha256": "958017667696fa5e1fdcdffab592e80b33f664170c17625031255a27fc5de77b",
+    "identical_to_source": true
+  },
+  {
+    "source": "experiments/attention-baseline-20261205/queued_rmsnorm.py",
+    "packaged": "compat/precompiled_norm/queued_rmsnorm.py",
+    "source_sha256": "a1b2711a6d74e8cf55503435db9d4104e9a98a4a4e0b2ad4cb8939afe6111e43",
+    "packaged_sha256": "a1b2711a6d74e8cf55503435db9d4104e9a98a4a4e0b2ad4cb8939afe6111e43",
+    "identical_to_source": true
+  },
+  {
+    "source": "experiments/attention-baseline-20261205/queued_rmsnorm.cpp",
+    "packaged": "compat/precompiled_norm/queued_rmsnorm.cpp",
+    "source_sha256": "11451acac46c6621b856f564f7feb04d63947a0ae71c13ba20c5186989c63090",
+    "packaged_sha256": "11451acac46c6621b856f564f7feb04d63947a0ae71c13ba20c5186989c63090",
+    "identical_to_source": true
+  },
+  {
+    "source": "logs/query64-new-request-20261210/query64-cache/generated/query64_split/build_native.py",
+    "packaged": "compat/native_attention/build_query64.py",
+    "source_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+    "packaged_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+    "identical_to_source": true
+  },
+  {
+    "source": "compat/sitecustomize.py",
+    "packaged": "compat/sitecustomize.py",
+    "source_sha256": "931be27f5cc4767318db8986ac1e3cb4ac6073cf560b018db84164c8d9d37882",
+    "packaged_sha256": "931be27f5cc4767318db8986ac1e3cb4ac6073cf560b018db84164c8d9d37882",
+    "identical_to_source": true
+  }
+]

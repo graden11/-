@@ -124,6 +124,11 @@ class IO:
 
 
 def convert(source, dtype, *, enabled):
+    if enabled and dtype == torch.bfloat16 and os.environ.get('H3_PROB_RUNTIME_CAST', '0') == '1':
+        from runtime_cast.runtime import convert as runtime_convert, supported as runtime_supported
+
+        if source.dtype == torch.float32 and runtime_supported(source):
+            return runtime_convert(source, dtype)
     if (not enabled or dtype != torch.bfloat16 or source.dtype != torch.float32 or not supported(source)
             or not source.is_contiguous() or source.numel() == 0 or source.numel() % 256):
         return source.to(dtype)
@@ -139,6 +144,10 @@ def convert(source, dtype, *, enabled):
 
 
 def copy_view(source, output=None):
+    if os.environ.get('H3_PROB_RUNTIME_MOVEMENT', '0') == '1':
+        from runtime_movement.runtime import copy_view as runtime_copy
+
+        return runtime_copy(source, output)
     layout = row_layout(source)
     if (source.dtype != torch.bfloat16 or not supported(source) or layout is None
             or layout[1] % 16 or layout[2] % 16 or layout[2] < layout[1] or layout[1] > 32768

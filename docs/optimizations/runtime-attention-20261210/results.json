@@ -1,0 +1,396 @@
+{
+  "cached_request": {
+    "completed": true,
+    "server_inference_s": 805.464946490014,
+    "client_total_s": 810.503131889971,
+    "service_startup_s": 294.1002035140991,
+    "under_900s_request": true,
+    "peak_memory_mb_api": 29478.0,
+    "historical_inference_s": 1061.531271534972,
+    "observed_savings_s": 256.0663250449579,
+    "observed_reduction_percent": 24.122353425790887,
+    "stages": {
+      "encode_prompt": {
+        "current_s": 23.049387644976377,
+        "historical_s": 93.62868839711882
+      },
+      "denoise": {
+        "current_s": 662.2277351960074,
+        "historical_s": 800.7741622820031
+      },
+      "video_decode": {
+        "current_s": 66.6213802290149,
+        "historical_s": 107.87636543205008
+      },
+      "audio_decode": {
+        "current_s": 44.653150690952316,
+        "historical_s": 48.40902740997262
+      },
+      "decode_total": {
+        "current_s": 114.89972383715212,
+        "historical_s": 159.9006084050052
+      }
+    },
+    "dispatch_counts": {
+      "4": {
+        "native": 400,
+        "fallback": 16
+      },
+      "0": {
+        "native": 400,
+        "fallback": 16
+      },
+      "5": {
+        "native": 400,
+        "fallback": 16
+      },
+      "6": {
+        "native": 400,
+        "fallback": 16
+      },
+      "2": {
+        "native": 400,
+        "fallback": 16
+      },
+      "1": {
+        "native": 400,
+        "fallback": 16
+      },
+      "7": {
+        "native": 400,
+        "fallback": 16
+      },
+      "3": {
+        "native": 400,
+        "fallback": 16
+      }
+    },
+    "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+    "all_8_source_media_dispatch_release_idle_checks_passed": true,
+    "video_sha256": "eb0c03776e3e0e533c02f3df93d23aab1db71d8c73654f470c5d0e1c5943c8e2",
+    "cache_policy": "Fresh service; reuse disk cache cloned from the completed TP8 experiment; no extra target warmup, no disk cache flush.",
+    "comparison_limit": "Same prompt, seed and request geometry; historical cache state and kernel version differ. Contextual observation, not isolated Query64 causal A/B.",
+    "precision_limit": "Full-request internal checks and media validation passed; no extra per-layer reference replay or whole-video bitwise comparison in this performance run."
+  },
+  "new_request": {
+    "completed": true,
+    "scope": "New prompt and new 46-token length, existing disk caches retained, fresh service; no target warmup.",
+    "inference_time_s": 974.1482838101219,
+    "startup_s": 291.105318069458,
+    "client_total_s": 975.5767447929829,
+    "previous_prompt_inference_s": 805.464946490014,
+    "extra_vs_previous_prompt_s": 168.68333732010797,
+    "stages": {
+      "encode_prompt": {
+        "new_prompt_s": 93.00648796604946,
+        "previous_prompt_s": 23.049387644976377
+      },
+      "denoise": {
+        "new_prompt_s": 746.7388556620572,
+        "previous_prompt_s": 662.2277351960074
+      },
+      "video_decode": {
+        "new_prompt_s": 71.74085509986617,
+        "previous_prompt_s": 66.6213802290149
+      },
+      "audio_decode": {
+        "new_prompt_s": 51.512976760044694,
+        "previous_prompt_s": 44.653150690952316
+      },
+      "decode_total": {
+        "new_prompt_s": 127.20814410503954,
+        "previous_prompt_s": 114.89972383715212
+      }
+    },
+    "request_differences": {
+      "prompt": [
+        "A lighthouse keeper climbs a winding stone staircase during a storm. Through narrow windows, waves crash against dark rocks while the rotating beacon sweeps across the sea. The camera follows from behind, capturing echoing footsteps, rattling glass, and strong wind.",
+        "A violin maker carefully carves a wooden instrument inside a quiet workshop. Afternoon sunlight falls across tools and curled shavings on the bench. The camera moves slowly around the craftsman as soft scraping sounds mix with distant footsteps outside."
+      ]
+    },
+    "query64_compile_seconds": 28.713542734039947,
+    "query64_preparation_max_seconds": 28.859373430954292,
+    "kernel_sha256": "cb69f32676c88fbb4b4a7a2cdc9e258bf6a5e397b341e28a1cc128def7a976b8",
+    "dispatch_counts": {
+      "0": {
+        "native": 400,
+        "fallback": 16
+      },
+      "2": {
+        "native": 400,
+        "fallback": 16
+      },
+      "1": {
+        "native": 400,
+        "fallback": 16
+      },
+      "4": {
+        "native": 400,
+        "fallback": 16
+      },
+      "7": {
+        "native": 400,
+        "fallback": 16
+      },
+      "5": {
+        "native": 400,
+        "fallback": 16
+      },
+      "6": {
+        "native": 400,
+        "fallback": 16
+      },
+      "3": {
+        "native": 400,
+        "fallback": 16
+      }
+    },
+    "peripheral_record_counts": {
+      "0": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "1": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "2": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "3": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "4": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "5": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "6": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      },
+      "7": {
+        "movement": 8,
+        "cast": 30,
+        "rope": 3
+      }
+    },
+    "cache_counts_after": {
+      "cann-cache": {
+        "files": 5292,
+        "objects": 1653
+      },
+      "query64-cache": {
+        "files": 16,
+        "objects": 2
+      }
+    },
+    "peak_memory_mb_api": 29458.0,
+    "source_media_release_idle_audit_passed": true,
+    "video_sha256": "9636857a76fe528b7b6026b5d59899bd99bb061fd1e35589eae757c6e4cca580",
+    "limits": "One request. Prompt values, token length and available caches differ from 805s run; no universal latency or strict isolated performance A/B claim. Media checks are not bitwise whole-video reference validation."
+  },
+  "source_first_use": {
+    "completed": true,
+    "cold_request_s": 3201.7205893560313,
+    "cached_request_s": 805.464946490014,
+    "extra_s": 2396.2556428660173,
+    "ratio": 3.974996805644013,
+    "cold_startup_s": 360.11022424697876,
+    "client_total_s": 3211.2903418289497,
+    "stages": {
+      "text": {
+        "cold_s": 309.0051591210067,
+        "cached_s": 23.049387644976377
+      },
+      "denoise": {
+        "cold_s": 1657.459349677898,
+        "cached_s": 662.2277351960074
+      },
+      "video": {
+        "cold_s": 554.654680035077,
+        "cached_s": 66.6213802290149
+      },
+      "audio": {
+        "cold_s": 660.7027873850893,
+        "cached_s": 44.653150690952316
+      },
+      "decode_total": {
+        "cold_s": 1219.0006433259696,
+        "cached_s": 114.89972383715212
+      }
+    },
+    "peak_memory_mb_api": 29478.0,
+    "same_request_json": true,
+    "same_compute_flags": true,
+    "same_query64_binary_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+    "empty_cache_roots_before_launch": 12,
+    "initial_compiled_artifacts": 0,
+    "source_isolation_records": 70,
+    "source_leaks": 0,
+    "query64_compile_s": 30.56425791187212,
+    "native_extension_first_prepare_max_s": 39.584906028117985,
+    "dispatch_counts": {
+      "0": {
+        "native": 400,
+        "fallback": 16
+      },
+      "3": {
+        "native": 400,
+        "fallback": 16
+      },
+      "4": {
+        "native": 400,
+        "fallback": 16
+      },
+      "2": {
+        "native": 400,
+        "fallback": 16
+      },
+      "6": {
+        "native": 400,
+        "fallback": 16
+      },
+      "7": {
+        "native": 400,
+        "fallback": 16
+      },
+      "5": {
+        "native": 400,
+        "fallback": 16
+      },
+      "1": {
+        "native": 400,
+        "fallback": 16
+      }
+    },
+    "cache_counts_after": {
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/cann-cache": {
+        "files": 4822,
+        "objects": 1497,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/query64-cache": {
+        "files": 12,
+        "objects": 1,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/rowmax-cache": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/ascend-cache": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/work": {
+        "files": 206,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/torch-extensions": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/xdg-cache": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/inductor-cache": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/triton-cache": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/pytorch-kernel-cache": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/project/runtime": {
+        "files": 117,
+        "objects": 25,
+        "extensions": 9
+      },
+      "/opt/h3-prob/logs/query64-full8-cold-20261210/project/logs": {
+        "files": 0,
+        "objects": 0,
+        "extensions": 0
+      }
+    },
+    "media_validated": true,
+    "all_8_npus_idle": true,
+    "scope": "Empty user-generated CANN, Query64, project device-kernel and C++ extension caches, including first source builds. Model files, installed libraries and OS page cache retained. No JIT or precision-check disabling.",
+    "precision_limit": "Media integrity and existing guards passed; full-video numerical/perceptual equivalence between cold/cached runs was not tested."
+  },
+  "tp8_increment": [
+    {
+      "baseline": "split_check_state",
+      "candidate": "expanded_correction",
+      "baseline_median_ms": 2549.203735543415,
+      "candidate_median_ms": 2515.0975099531934,
+      "reduction_percent": 1.3379168214246784,
+      "median_paired_savings_ms": 19.087812630459666,
+      "positive_pairs": 9,
+      "pairs": 12,
+      "paired_savings_ms": [
+        29.131991090252995,
+        148.49434792995453,
+        60.659504029899836,
+        -20.751770120114088,
+        140.92428190633655,
+        8.11940897256136,
+        106.21827375143766,
+        46.38730501756072,
+        5.131533835083246,
+        9.043634170666337,
+        -61.72214890830219,
+        -28.74958887696266
+      ]
+    },
+    {
+      "baseline": "split_check_state",
+      "candidate": "query64_split",
+      "baseline_median_ms": 2549.203735543415,
+      "candidate_median_ms": 2462.929322500713,
+      "reduction_percent": 3.3843671198100833,
+      "median_paired_savings_ms": 65.66258787643164,
+      "positive_pairs": 12,
+      "pairs": 12,
+      "paired_savings_ms": [
+        107.8300210647285,
+        123.83398902602494,
+        186.51612428948283,
+        207.72544480860233,
+        136.94012188352644,
+        37.008438957855105,
+        65.11080474592745,
+        66.21437100693583,
+        47.11043694987893,
+        43.93870220519602,
+        42.73022711277008,
+        60.2158410474658
+      ]
+    }
+  ]
+}

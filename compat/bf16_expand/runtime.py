@@ -112,6 +112,11 @@ class Expand:
 def expand_or_float(source, enabled=None, *, diagnostics=True):
     if enabled is None:
         enabled = os.environ.get('H3_PROB_NORM_INPUT_CORE', '0') == '1'
+    if enabled and os.environ.get('H3_PROB_RUNTIME_CAST', '0') == '1':
+        from runtime_cast.runtime import convert, supported as runtime_supported
+
+        if source.dtype == torch.bfloat16 and runtime_supported(source):
+            return convert(source, torch.float32)
     if not enabled or not supported(source):
         return source.float()
     key = (os.getpid(), source.device.index, source.numel())

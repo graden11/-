@@ -1,6 +1,7 @@
 import functools
 import importlib.abc
 import importlib.machinery
+import os
 import sys
 
 import torch
@@ -34,6 +35,11 @@ def patch(module):
 
     @functools.wraps(old_rope)
     def rope(source, rope_table, rotary_dim):
+        if os.environ.get('H3_PROB_RUNTIME_ROPE', '0') == '1':
+            from prob_runtime_rope import dit_forward, dit_supported
+
+            if dit_supported(source, rope_table, rotary_dim):
+                return dit_forward(source, rope_table)
         if (not enabled('QK_LAYOUT_CORE') or source.device.type != 'npu' or source.dtype != torch.bfloat16
                 or source.ndim != 3 or source.shape[-1] != 128 or rotary_dim != 96):
             return old_rope(source, rope_table, rotary_dim)

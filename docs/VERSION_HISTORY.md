@@ -1,3 +1,9 @@
+# 版本演进
+
+## v0.6-runtime-attention（2026-12-10，预发布）
+
+在v0.5上加入首次准备三项、runtime movement/Cast/RoPE及QK前瞻/V预取/PV重叠、检查状态拆分、Query64。缓存请求805.465秒，新长度保留缓存请求974.148秒，全冷源码首次请求3201.721秒，启动均另计。入口`scripts/start-v06-single.sh`；保留v0.5及历史tag。[范围、证据和限制](optimizations/runtime-attention-20261210/README.md)。
+
 # 部署版本演进
 
 `main`维护唯一一套当前部署代码。每项优化在该代码上独立提交，已发布阶段用不可覆盖的Git标签保存；历史报告位于`docs/optimizations/`，不再提供需要手动拼装的另一套runtime。

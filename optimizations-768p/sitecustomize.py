@@ -12,6 +12,6 @@ if spec is None or spec.loader is None:
 base = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(base)
 
-from prob_stage_release import install
-
-install()
+if not getattr(base, 'skip_service', False):
+    from prob_stage_release import install
+    install()

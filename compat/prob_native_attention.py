@@ -38,7 +38,7 @@ def enabled():
 
 def _module():
     variant = os.environ.get('H3_PROB_NATIVE_ROWMAX', 'off')
-    if variant not in {'off', 'row_native_transpose_tree_offsets', 'postmax_vector_broadcast'}:
+    if variant not in {'off', 'row_native_transpose_tree_offsets', 'postmax_vector_broadcast', 'query64_split'}:
         raise ValueError('Unsupported Attention variant')
     if variant not in _MODULES:
         if variant == 'off':

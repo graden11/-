@@ -1,4 +1,4 @@
-"""Guarded v0.5 Attention kernels sharing the retained input/output runtime."""
+"""Guarded versioned Attention kernels sharing the retained input/output runtime."""
 import ctypes
 import fcntl
 import hashlib
@@ -16,6 +16,7 @@ from . import native_operator
 
 
 BUILDERS = {
+    'query64_split': ('build_query64.py', '3a56fac795'),
     'row_native_transpose_tree_offsets': ('build_rowmax.py', '8b7f0ef6a1'),
     'postmax_vector_broadcast': ('build_optimized.py', '20eb7482c6'),
 }
@@ -28,7 +29,7 @@ class NativeAttention(native_operator.NativeAttention):
             raise ValueError('Requires original910 SoC103')
         variant = os.environ.get('H3_PROB_NATIVE_ROWMAX', 'off')
         if variant not in BUILDERS:
-            raise ValueError('A validated v0.5 Attention variant is required')
+            raise ValueError('A validated Attention variant is required')
         filename, revision = BUILDERS[variant]
         path = Path(__file__).with_name(filename)
         builder_hash = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -113,3 +114,9 @@ class NativeAttention(native_operator.NativeAttention):
             self.evidence['calls'] = self.calls
             self.record()
         return output
+
+    def close(self):
+        if not self.closed:
+            self.evidence['calls'] = self.calls
+            self.record()
+        super().close()
