@@ -2,6 +2,8 @@
 
 **v0.6预发布：首次准备、运行时长度复用及Query64融合Attention。** 在v0.5基础上累积接入，历史版本入口与标签保留。新增路径通过`scripts/start-v06-single.sh`显式启用，原v0.5入口保留。[v0.6范围、测试与限制](docs/optimizations/runtime-attention-20261210/README.md) · [版本记录](docs/VERSION_HISTORY.md)。
 
+**优化总账：** [从55分钟完整请求到v0.6：有效优化与未采用实验](docs/optimizations/OPTIMIZATION_REVIEW_AFTER_55MIN_20261210.md)。分两类详述8组已接入优化和22项尝试，包含执行原理、实验数据、精度边界和采用结论。
+
 在8×Ascend910ProB（原始910/C100/SoC103）上，1344×768、124帧、8步、seed1101完整请求实测：
 
 | 请求条件 | 服务端请求耗时 | 服务启动，另计 |
