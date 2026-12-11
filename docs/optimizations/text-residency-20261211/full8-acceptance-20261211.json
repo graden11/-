@@ -1,0 +1,1091 @@
+{
+  "passed": true,
+  "released_commit": "22d97f5203a955b079c454cf3bee67fc532a2165",
+  "tag": "h3-prob-v0.6.1-text-residency",
+  "entry": "scripts/start-v061-sequential.sh",
+  "cache_policy": "Fresh service; retain disk CANN/Query64/Ascend caches and already-built release runtime extensions; no target inference warmup.",
+  "startup_seconds": 375.1184096336365,
+  "all_released_files_match": true,
+  "same_eight_workers": {
+    "0": 3720440,
+    "1": 3720441,
+    "2": 3720442,
+    "3": 3720443,
+    "4": 3720444,
+    "5": 3720445,
+    "6": 3720446,
+    "7": 3720447
+  },
+  "all_optimizations_and_precision_flags_verified": true,
+  "no_hidden_warmup_exactly_three_requests": true,
+  "native_counts_by_device": {
+    "7": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "4": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "3": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "1": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "2": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "5": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "6": {
+      "fallback": 48,
+      "native": 1200
+    },
+    "0": {
+      "fallback": 48,
+      "native": 1200
+    }
+  },
+  "native_counts_per_request": {
+    "1": {
+      "7": 400,
+      "4": 400,
+      "3": 400,
+      "1": 400,
+      "2": 400,
+      "5": 400,
+      "6": 400,
+      "0": 400
+    },
+    "2": {
+      "7": 400,
+      "4": 400,
+      "3": 400,
+      "1": 400,
+      "2": 400,
+      "5": 400,
+      "6": 400,
+      "0": 400
+    },
+    "3": {
+      "7": 400,
+      "4": 400,
+      "3": 400,
+      "1": 400,
+      "2": 400,
+      "5": 400,
+      "6": 400,
+      "0": 400
+    }
+  },
+  "rank0_shapes": [
+    {
+      "status": "fallback",
+      "shape": "[1, 49, 7, 128]",
+      "count": 32
+    },
+    {
+      "status": "native",
+      "shape": "[1, 37760, 7, 128]",
+      "count": 1200
+    },
+    {
+      "status": "fallback",
+      "shape": "[1, 33, 7, 128]",
+      "count": 16
+    }
+  ],
+  "requests": [
+    {
+      "case": {
+        "name": "first-A-eight",
+        "prompt": "A lighthouse keeper climbs a winding stone staircase during a storm. Through narrow windows, waves crash against dark rocks while the rotating beacon sweeps across the sea. The camera follows from behind, capturing echoing footsteps, rattling glass, and strong wind.",
+        "width": 1344,
+        "height": 768,
+        "frames": 124,
+        "steps": 8,
+        "aspect_ratio": "16:9",
+        "duration": 5.0,
+        "cpu_token_count": 49
+      },
+      "started_at_unix": 1796957069.1818674,
+      "finished_at_unix": 1796957915.199991,
+      "client_total_seconds": 846.0181471819524,
+      "server_inference_seconds": 842.069755357923,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 24.701206338824704,
+        "MiniMaxH3Pipeline._encode_local_media": 0.9930162099190056,
+        "MiniMaxH3Pipeline.diffuse": 698.4121158469934,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 68.48917240207084,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 44.93770186393522,
+        "MiniMaxH3Pipeline.decode": 113.68757220194675,
+        "queue_wait_ms": 0.4721821751445532,
+        "stage_0_gen_ms": 840892.4186229706
+      },
+      "peak_memory_mb": 24798.0,
+      "frames": 124,
+      "sizes": [
+        [
+          1344,
+          768
+        ]
+      ],
+      "audio_samples_per_channel": 165600,
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264"
+        },
+        {
+          "type": "audio",
+          "codec": "aac"
+        }
+      ],
+      "bytes": 5701549,
+      "mp4_sha256": "b4641928bc0b1f78946034cb8757632a682974965d347a889f8d0b341d934672",
+      "max_rank_restore_seconds": 0,
+      "max_rank_release_seconds": 1.5134752348531038,
+      "adaln_hits_delta_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adaln_misses_delta_by_rank": [
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408
+      ],
+      "decode_begin_allocated_gib_by_rank": [
+        17.13766050338745,
+        17.13766050338745,
+        17.13766050338745,
+        17.13766050338745,
+        17.13766050338745,
+        17.13766050338745,
+        17.13766050338745,
+        17.13766050338745
+      ],
+      "steps": {
+        "loop_elapsed_seconds_rounded": {
+          "0": 0,
+          "1": 129,
+          "2": 235,
+          "3": 312,
+          "4": 389,
+          "5": 467,
+          "6": 543,
+          "7": 620,
+          "8": 697
+        },
+        "per_step_seconds_rounded": [
+          129,
+          106,
+          77,
+          77,
+          78,
+          76,
+          77,
+          77
+        ],
+        "scope": "Original progress bar loop elapsed rounded to whole seconds; includes loop preparation, excludes preparation outside progress bar. No added synchronization."
+      },
+      "under_900_seconds_excluding_service_startup": true
+    },
+    {
+      "case": {
+        "name": "warm-A-eight",
+        "prompt": "A lighthouse keeper climbs a winding stone staircase during a storm. Through narrow windows, waves crash against dark rocks while the rotating beacon sweeps across the sea. The camera follows from behind, capturing echoing footsteps, rattling glass, and strong wind.",
+        "width": 1344,
+        "height": 768,
+        "frames": 124,
+        "steps": 8,
+        "aspect_ratio": "16:9",
+        "duration": 5.0,
+        "cpu_token_count": 49
+      },
+      "started_at_unix": 1796957915.2082639,
+      "finished_at_unix": 1796958555.9780104,
+      "client_total_seconds": 640.7697484479286,
+      "server_inference_seconds": 637.7289320358541,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 5.085880562895909,
+        "MiniMaxH3Pipeline._encode_local_media": 0.16433677915483713,
+        "MiniMaxH3Pipeline.diffuse": 606.2797019379213,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 21.88756598904729,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.22547752992250025,
+        "MiniMaxH3Pipeline.decode": 22.374711591983214,
+        "queue_wait_ms": 0.5146318580955267,
+        "stage_0_gen_ms": 636982.1338653564
+      },
+      "peak_memory_mb": 24798.0,
+      "frames": 124,
+      "sizes": [
+        [
+          1344,
+          768
+        ]
+      ],
+      "audio_samples_per_channel": 165600,
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264"
+        },
+        {
+          "type": "audio",
+          "codec": "aac"
+        }
+      ],
+      "bytes": 5842553,
+      "mp4_sha256": "93a2de5ad83b6fdfc2240ec20b04d5e8715e77462b4b23cf51c925e7e1c16a3d",
+      "max_rank_restore_seconds": 1.4352449630387127,
+      "max_rank_release_seconds": 1.391807186184451,
+      "adaln_hits_delta_by_rank": [
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408
+      ],
+      "adaln_misses_delta_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decode_begin_allocated_gib_by_rank": [
+        17.13766098022461,
+        17.13766098022461,
+        17.13766098022461,
+        17.13766098022461,
+        17.13766098022461,
+        17.13766098022461,
+        17.13766098022461,
+        17.13766098022461
+      ],
+      "steps": {
+        "loop_elapsed_seconds_rounded": {
+          "0": 0,
+          "1": 75,
+          "2": 151,
+          "3": 227,
+          "4": 302,
+          "5": 378,
+          "6": 454,
+          "7": 530,
+          "8": 606
+        },
+        "per_step_seconds_rounded": [
+          75,
+          76,
+          76,
+          75,
+          76,
+          76,
+          76,
+          76
+        ],
+        "scope": "Original progress bar loop elapsed rounded to whole seconds; includes loop preparation, excludes preparation outside progress bar. No added synchronization."
+      },
+      "under_900_seconds_excluding_service_startup": true
+    },
+    {
+      "case": {
+        "name": "new-B-eight",
+        "prompt": "At sunrise, a ceramic artist shapes a clay bowl beside an open window. Birds call outside while the camera circles the spinning wheel and follows the movement of her hands.",
+        "width": 1344,
+        "height": 768,
+        "frames": 124,
+        "steps": 8,
+        "aspect_ratio": "16:9",
+        "duration": 5.0,
+        "cpu_token_count": 33
+      },
+      "started_at_unix": 1796958555.9837675,
+      "finished_at_unix": 1796959361.88451,
+      "client_total_seconds": 805.9007452519145,
+      "server_inference_seconds": 805.387407517992,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 87.23716924712062,
+        "MiniMaxH3Pipeline._encode_local_media": 0.13635001494549215,
+        "MiniMaxH3Pipeline.diffuse": 690.3218436578754,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 21.43429998285137,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.2124970299191773,
+        "MiniMaxH3Pipeline.decode": 21.923289079917595,
+        "queue_wait_ms": 0.684353057295084,
+        "stage_0_gen_ms": 804100.0573635101
+      },
+      "peak_memory_mb": 25218.0,
+      "frames": 124,
+      "sizes": [
+        [
+          1344,
+          768
+        ]
+      ],
+      "audio_samples_per_channel": 165600,
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264"
+        },
+        {
+          "type": "audio",
+          "codec": "aac"
+        }
+      ],
+      "bytes": 5036613,
+      "mp4_sha256": "ad469f7eed61f2ea02cbe8c31adcfaed6824c6787d57fdd6a05d3d0b37222e8f",
+      "max_rank_restore_seconds": 0.969713545171544,
+      "max_rank_release_seconds": 1.2708399309776723,
+      "adaln_hits_delta_by_rank": [
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408
+      ],
+      "adaln_misses_delta_by_rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decode_begin_allocated_gib_by_rank": [
+        17.137508392333984,
+        17.137508392333984,
+        17.137508392333984,
+        17.137508392333984,
+        17.137508392333984,
+        17.137508392333984,
+        17.137508392333984,
+        17.137508392333984
+      ],
+      "steps": {
+        "loop_elapsed_seconds_rounded": {
+          "0": 0,
+          "1": 161,
+          "2": 236,
+          "3": 312,
+          "4": 387,
+          "5": 464,
+          "6": 539,
+          "7": 615,
+          "8": 690
+        },
+        "per_step_seconds_rounded": [
+          161,
+          75,
+          76,
+          75,
+          77,
+          75,
+          76,
+          75
+        ],
+        "scope": "Original progress bar loop elapsed rounded to whole seconds; includes loop preparation, excludes preparation outside progress bar. No added synchronization."
+      },
+      "under_900_seconds_excluding_service_startup": true
+    }
+  ],
+  "comparison": {
+    "first_to_warm_saved_seconds": 204.3408233220689,
+    "new_prompt_minus_warm_seconds": 167.65847548213787,
+    "scope": "Single first/warm/new-prompt sequence; not old-vs-new A/B or a latency distribution."
+  },
+  "kernel_preparation": [
+    {
+      "pid": 3720443,
+      "rank": "3",
+      "device": 3,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957130.5367289,
+      "preparation": {
+        "extension_prepare_seconds": 0.03505557798780501,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 0.0001317812129855156,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.000739383976906538
+      }
+    },
+    {
+      "pid": 3720446,
+      "rank": "6",
+      "device": 6,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957130.736761,
+      "preparation": {
+        "extension_prepare_seconds": 0.03265271708369255,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 9.71001572906971e-05,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0005969519261270761
+      }
+    },
+    {
+      "pid": 3720447,
+      "rank": "7",
+      "device": 7,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957130.9704485,
+      "preparation": {
+        "extension_prepare_seconds": 0.033770912094041705,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 0.00010700104758143425,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0006101829931139946
+      }
+    },
+    {
+      "pid": 3720444,
+      "rank": "4",
+      "device": 4,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957131.1405046,
+      "preparation": {
+        "extension_prepare_seconds": 0.0317651629447937,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 0.00010736100375652313,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0006101930048316717
+      }
+    },
+    {
+      "pid": 3720441,
+      "rank": "1",
+      "device": 1,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957131.1659377,
+      "preparation": {
+        "extension_prepare_seconds": 0.037807470886036754,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 9.761983528733253e-05,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0005684229545295238
+      }
+    },
+    {
+      "pid": 3720442,
+      "rank": "2",
+      "device": 2,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957131.3864338,
+      "preparation": {
+        "extension_prepare_seconds": 0.036275103921070695,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 0.0001159000676125288,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0007034230511635542
+      }
+    },
+    {
+      "pid": 3720440,
+      "rank": "0",
+      "device": 0,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957131.6889303,
+      "preparation": {
+        "extension_prepare_seconds": 0.032147203804925084,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 0.00010611000470817089,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0005550829228013754
+      }
+    },
+    {
+      "pid": 3720445,
+      "rank": "5",
+      "device": 5,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37759,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37759_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37759_3a56fac795__kernel0",
+      "kernel_sha256": "255b8d88d0100b6753334975ab716fa1c6735aac8dbd733d47155cd9e28a2e07",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 800,
+      "started_at_unix": 1796957132.5488322,
+      "preparation": {
+        "extension_prepare_seconds": 0.034216174157336354,
+        "metadata_present_before_lock": true,
+        "compile_lock_wait_seconds": 0.00010793004184961319,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0006559430621564388
+      }
+    },
+    {
+      "pid": 3720446,
+      "rank": "6",
+      "device": 6,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.5921612,
+      "preparation": {
+        "extension_prepare_seconds": 7.4999406933784485e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 0.0003272120375186205,
+        "compiled_in_this_process": true,
+        "compile_seconds": 29.016360769048333,
+        "binary_load_register_seconds": 0.0010962658561766148
+      }
+    },
+    {
+      "pid": 3720444,
+      "rank": "4",
+      "device": 4,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.5944479,
+      "preparation": {
+        "extension_prepare_seconds": 4.7299545258283615e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.01453985995613,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.001258996082469821
+      }
+    },
+    {
+      "pid": 3720443,
+      "rank": "3",
+      "device": 3,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.594928,
+      "preparation": {
+        "extension_prepare_seconds": 5.41098415851593e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.014421889092773,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0011883759871125221
+      }
+    },
+    {
+      "pid": 3720440,
+      "rank": "0",
+      "device": 0,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.5959227,
+      "preparation": {
+        "extension_prepare_seconds": 2.169981598854065e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.013606725027785,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0011821959633380175
+      }
+    },
+    {
+      "pid": 3720447,
+      "rank": "7",
+      "device": 7,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.5999167,
+      "preparation": {
+        "extension_prepare_seconds": 4.43984754383564e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.010160458041355,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.00103445490822196
+      }
+    },
+    {
+      "pid": 3720442,
+      "rank": "2",
+      "device": 2,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.5979722,
+      "preparation": {
+        "extension_prepare_seconds": 6.349990144371986e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.011681705946103,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0014457670040428638
+      }
+    },
+    {
+      "pid": 3720441,
+      "rank": "1",
+      "device": 1,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.5996995,
+      "preparation": {
+        "extension_prepare_seconds": 3.200024366378784e-06,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.01016485807486,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.00142814707942307
+      }
+    },
+    {
+      "pid": 3720445,
+      "rank": "5",
+      "device": 5,
+      "variant": "query64_split",
+      "config": {
+        "heads": 7,
+        "queries": 37760,
+        "keys": 37760,
+        "valid_keys": 37743,
+        "query_padded": 37760,
+        "key_padded": 37760,
+        "cores": 32,
+        "query_tile": 64,
+        "key_tile": 128,
+        "name": "prob_native_h7_q37760_k37760_v37743_3a56fac795"
+      },
+      "kernel_name": "prob_native_h7_q37760_k37760_v37743_3a56fac795__kernel0",
+      "kernel_sha256": "010a85576c57943350857837ef5688a36ca7aca2b05dd9cc69cab90ba59a60f0",
+      "builder_sha256": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+      "checks_retained": true,
+      "calls": 400,
+      "started_at_unix": 1796958708.601577,
+      "preparation": {
+        "extension_prepare_seconds": 1.7530051991343498e-05,
+        "metadata_present_before_lock": false,
+        "compile_lock_wait_seconds": 29.008536289911717,
+        "compiled_in_this_process": false,
+        "compile_seconds": 0.0,
+        "binary_load_register_seconds": 0.0020836209878325462
+      }
+    }
+  ],
+  "vendor_allocation_messages": [],
+  "cleanup": {
+    "service_closed": true,
+    "eight_npus_idle": true,
+    "server_group_live_pids": [],
+    "client_group_live_pids": []
+  },
+  "api_port_closed": true,
+  "limits": [
+    "Existing dependency environment; not a fresh-container install.",
+    "First request has no process warmup but retains disk caches; not empty-cache deployment.",
+    "Media integrity and model checks; no whole-video numerical equivalence claim.",
+    "Three serial eight-step requests; not concurrent serving or a long stability test."
+  ],
+  "scope": "Released v0.6.1 code, A first / identical A warm / unseen B, three serial full-eight-step requests; not old-vs-new A/B.",
+  "request_forms": [
+    {
+      "model": "/models/MiniMax-H3/FL2VA",
+      "prompt": "A lighthouse keeper climbs a winding stone staircase during a storm. Through narrow windows, waves crash against dark rocks while the rotating beacon sweeps across the sea. The camera follows from behind, capturing echoing footsteps, rattling glass, and strong wind.",
+      "width": "1344",
+      "height": "768",
+      "num_frames": "124",
+      "fps": "24",
+      "seconds": "5",
+      "num_inference_steps": "8",
+      "seed": "1101",
+      "aspect_ratio": "16:9",
+      "flow_shift": "12",
+      "extra_params": "{\"task\": \"t2va\", \"duration\": 5.0, \"aspect_ratio\": \"16:9\", \"audio_flow_shift\": 3.0}"
+    },
+    {
+      "model": "/models/MiniMax-H3/FL2VA",
+      "prompt": "A lighthouse keeper climbs a winding stone staircase during a storm. Through narrow windows, waves crash against dark rocks while the rotating beacon sweeps across the sea. The camera follows from behind, capturing echoing footsteps, rattling glass, and strong wind.",
+      "width": "1344",
+      "height": "768",
+      "num_frames": "124",
+      "fps": "24",
+      "seconds": "5",
+      "num_inference_steps": "8",
+      "seed": "1101",
+      "aspect_ratio": "16:9",
+      "flow_shift": "12",
+      "extra_params": "{\"task\": \"t2va\", \"duration\": 5.0, \"aspect_ratio\": \"16:9\", \"audio_flow_shift\": 3.0}"
+    },
+    {
+      "model": "/models/MiniMax-H3/FL2VA",
+      "prompt": "At sunrise, a ceramic artist shapes a clay bowl beside an open window. Birds call outside while the camera circles the spinning wheel and follows the movement of her hands.",
+      "width": "1344",
+      "height": "768",
+      "num_frames": "124",
+      "fps": "24",
+      "seconds": "5",
+      "num_inference_steps": "8",
+      "seed": "1101",
+      "aspect_ratio": "16:9",
+      "flow_shift": "12",
+      "extra_params": "{\"task\": \"t2va\", \"duration\": 5.0, \"aspect_ratio\": \"16:9\", \"audio_flow_shift\": 3.0}"
+    }
+  ],
+  "hardware": "8xAscend910ProB / original 910 / C100 / SoC103",
+  "runner_sha256": "f80245cc4ad2e591f4a2b845def3f09ba1e7b1bc7d4f151a2f20ba7b4c58f79c",
+  "client_sha256": "6b901fa5551f80377e0f602e5f8383300479af105c23428bc8b209bac9b7b182",
+  "tested_runtime_files_sha256": {
+    "compat/bf16_direct_store/__init__.py": "5d9545d0ab996599fc6e67c950cdb69ebfcfef03a790d21797defae78c51b0dc",
+    "compat/bf16_direct_store/build_store.py": "483b7b5a726435c68d7e4be8cfbb651b44f37798eb67e746ea182c50ffeb347b",
+    "compat/bf16_direct_store/direct_store.py": "84e134fdec8732a079825e57d4076439e102ecdf9e8c0a1de96a319de77dbf8d",
+    "compat/bf16_direct_store/queued_store.cpp": "c97aac9834211c4abc95c7940c2f2dc247bed1e156e4a94ce177e220b49adadc",
+    "compat/bf16_direct_store/queued_store.py": "daa97817b6a2aba76238069e5e03670733d75b067e82e271a7f1c8b29e001da1",
+    "compat/bf16_expand/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "compat/bf16_expand/build_expand.py": "65c4ff99a304e9d6c97711667152444228da7db47863bcccbfb33dd5bee0fbdc",
+    "compat/bf16_expand/queued_expand.cpp": "7fbc6635b1db99c9f7a2e1171cd7bbf4c0b62ce2b187874b8ea666cff4557899",
+    "compat/bf16_expand/runtime.py": "3e32b3af10f1f1c7d877af0362e7f4245639825b6bd527fc7892c28e9a1be673",
+    "compat/bf16_finite/__init__.py": "1318b5dbe0e9e804c02043cb2bca38b47457b323bbf08d6bfecbcd71ecb09090",
+    "compat/bf16_finite/build_check.py": "00e523910a9931bbc9cfb3308d7df78c2ab39579c0c3a0d09fa489e6efe86c95",
+    "compat/bf16_finite/queued_check.cpp": "5dfda7fe074d7f7e90984636c542a3c8b89c9f8c89b776c225ba50c6e7b89e45",
+    "compat/bf16_finite/runtime.py": "04d81a3a9408b3fc667dd0da95d614f2443ae5f7ffc455f54b7f9c52ad0055d2",
+    "compat/bf16_io/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "compat/bf16_io/build_io.py": "479ca1e70a3c1b504f1809b22403dc83e1edfc5fe90729ea99be5dc68fee290c",
+    "compat/bf16_io/queued_io.cpp": "7ca5633736a0fdb963a1c2ad16e81358604e031eba16b594a41e0025166a585b",
+    "compat/bf16_io/runtime.py": "958017667696fa5e1fdcdffab592e80b33f664170c17625031255a27fc5de77b",
+    "compat/modulation_fusion/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "compat/modulation_fusion/affine_runtime.py": "67d441143e97dacb165fa25f364bfa393727a350ef37939ff4feae61b7ffc002",
+    "compat/modulation_fusion/bit_math.py": "b8a3e60e556b1e3c31c503e8ff6f6d9ce75f250113f168feb3de61d7dd7075c8",
+    "compat/modulation_fusion/build_affine.py": "023c71434dbd85944987df77fa3f91c5b67d42c6f9064583e9adc065b2328b3f",
+    "compat/modulation_fusion/build_gate.py": "58c08cef786e1ba4b8093904c3ef8d4d5b2f359cf4f0a1d45ca97d82de228f98",
+    "compat/modulation_fusion/build_norm.py": "0942122ee37588841cafce63a1c42f47b7bccadb310d941eca8dc7f26053c0ab",
+    "compat/modulation_fusion/fusion.py": "123bc869846453f451d98234d297d46829cc1e8f8a56a91ffc58da3b314797a6",
+    "compat/modulation_fusion/norm_runtime.py": "b87972a47299bb3b036f4dd0bb95ffbe52d2e5655ead741ed42d9553ea34c8c9",
+    "compat/modulation_fusion/queued_affine.cpp": "a96b030052268852b5d0fd6b92b255f65e8524f667df671eec2d2d4cc62fc35f",
+    "compat/modulation_fusion/queued_gate.cpp": "6ee8302fa4db0d3b2821c9ce7e1e5f1678151ceb82eb2aef5ef49d3169a64827",
+    "compat/modulation_fusion/queued_norm.cpp": "1b934b27874e892509bfe60ca17588ccc8c371d71fe7654b3c44d07bee26638b",
+    "compat/modulation_fusion/runtime.py": "32f82be405bccc2c0bd4a51f9209352045d4353a0ef21a4b572a05065344732d",
+    "compat/native_attention/__init__.py": "2ee174a0a3a7bdf91eb123fda6c2c83f1e744fc91d76acd9725f6179806333f8",
+    "compat/native_attention/build_native.py": "31e0c14493329e9f4a7bb93f23a75e90c2811c7fd14aac3953d63a8b49a95d0c",
+    "compat/native_attention/build_optimized.py": "20eb7482c696061da51bb67020209fc132151e97e21711baf78a5fe9df55ac75",
+    "compat/native_attention/build_query64.py": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
+    "compat/native_attention/build_rowmax.py": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
+    "compat/native_attention/native_operator.py": "d66d9559d1a3664acd3237cdfe3d72e5d823a07ebcf88bc38c875269b985bc82",
+    "compat/native_attention/optimized_operator.py": "5974ef47f152c83d34b886c96bf0717eb9ea221601121d017fc155c2d980beff",
+    "compat/native_attention/queued_native.cpp": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b",
+    "compat/precompiled_norm/__init__.py": "c5556106d1e3bd6d6c856206c370756d992762e545d7b70034d8865fecc5140d",
+    "compat/precompiled_norm/queued_rmsnorm.cpp": "11451acac46c6621b856f564f7feb04d63947a0ae71c13ba20c5186989c63090",
+    "compat/precompiled_norm/queued_rmsnorm.py": "a1b2711a6d74e8cf55503435db9d4104e9a98a4a4e0b2ad4cb8939afe6111e43",
+    "compat/prob_attention.py": "4a94369fcc45a29de8e0956dd7e462f4f19fd62647a8718937277743cde21639",
+    "compat/prob_bf16_checks.py": "c9fea072413511073977bd28fe6cca83d3c3acc1337dabb3f34150eb802f280f",
+    "compat/prob_checks.py": "d92323fd4f146cd10b9bf809c745804d9947927ed40ca926ce29d65edf92448b",
+    "compat/prob_denoise_timing.py": "6e9daea92e1b29fb264f4aa0d74b7fa9e6524b20e4d951ac99d464898a3b35d9",
+    "compat/prob_direct_output.py": "710137717565c818b093f1c5d60ac84399879fc1c912ccc6cf70a8839b1c947e",
+    "compat/prob_final_norm.py": "c67576df33b8b5841b0d7580f30e9395144c3388813f837547c1a2cbb4836307",
+    "compat/prob_layout_io.py": "49e62a90d9661659d93f07c651852e251c494e4c3b1d90f3e7623ebcd8ccad85",
+    "compat/prob_layout_paths.py": "c04df287fcd6781c3b7ea53c3148048dd34f5dd8034adcd83dde64f96487767a",
+    "compat/prob_linear.py": "357dc7c6c6271b89051e7bea1fbbffbd039acd85e091b4c1d2c7c1b4d6965e25",
+    "compat/prob_linear_reference.py": "9abc026baab3aa591f9839b1ca901d852e86758cf9a7700854f232fef6894dcf",
+    "compat/prob_modulation.py": "a9269c0acb5f0b877de3d975b86ea89bde7f3321fcf547a30fd19f8968f572fd",
+    "compat/prob_modulation_fusion.py": "5c18ac31b493331fdfb7818b68b0176033847b07834a3cf8af1ec1de65f8ba23",
+    "compat/prob_native_attention.py": "1f6e92f24bd6564b9d4a0ea4809908b34431c78c5704f30227a7a700bac24dff",
+    "compat/prob_operator_ab.py": "663edcb23bbbeace2e6dcf04e5e3fd4edab83239493d3e932e746cd94202d102",
+    "compat/prob_precompiled_norm.py": "eddbcb0798c2c0b20ef100a19eafb37612fba9a78bc9d28ecbccf7f55033ee9f",
+    "compat/prob_runtime_cast.py": "d8fac7b1960a5188c1aaa5e424d4fd206e41719f7fb1b43a92ad8fe8d28f9f65",
+    "compat/prob_runtime_movement.py": "f3b020f09dd78772a76146b4ea04f88456c7c118a5b17e9bef09b022aceccca9",
+    "compat/prob_runtime_rope.py": "234181d7147ccf87e4e625d0b5a730ffde59a7d9e5cf58b0116894e6c90cd220",
+    "compat/prob_service_setup.py": "5f2b09289ef58e9d0285a13ebfe4e55f1b189a76339f38e99724c59bf0ef1e24",
+    "compat/prob_t2va_idle_cpu.py": "6694fc152cdd5899f6d31320de12e9db8068f31dd82e7b64cc4b6340ff1c371e",
+    "compat/prob_weight_metadata.py": "701099f8cddd776fb96636940c44c9f8f80cebe7dad89c7a3cabf944ae2c5a9b",
+    "compat/runtime_cast/__init__.py": "c2a8d7608e7398a263c05cd6a0eff725cbe74c5a2cf40f12538f78f482056046",
+    "compat/runtime_cast/build.py": "69f139ac639e0e0b65737d96ebd51a710eceecf0cabdbd24aa6476d71b038da4",
+    "compat/runtime_cast/queued.cpp": "4d46d3d6b547feb46e192f41467114978e6a332d9704f278b2725a8c0d936ce6",
+    "compat/runtime_cast/runtime.py": "7623745037401a4b6b913a1beedc5becf847ccfdf7c648840cdb79b159dfecf6",
+    "compat/runtime_movement/__init__.py": "23a0658566eb7885ebaa5ee804107f75993c94b0d4f61f7ab3366b038cabb3fb",
+    "compat/runtime_movement/queued.cpp": "66a2b2a411c9df3677a154c87f0442b219322cf7809790128e713dce1941029f",
+    "compat/runtime_movement/runtime.py": "228ac4f1d681e1852337a2518dbdec84cfd72789a62b0026b17891b43618d400",
+    "compat/runtime_rope/__init__.py": "4e60351b5433249116489f3cfca14d5fcf86f65da239708a573d5e12f75c5749",
+    "compat/runtime_rope/build.py": "344a671a638ecde3abf09bf5da916476c6991e4abb9b1813fd0b94641b06843a",
+    "compat/runtime_rope/queued.cpp": "3d13a1dbf585afb60034fe5b2db6f09b75ec7b9ac43e92e43578b69516960581",
+    "compat/runtime_rope/runtime.py": "fecb7e556b045c6b20708cfbfd55777618e73dc5a63444ea9b52a20ee31ee8c5",
+    "compat/sitecustomize.py": "931be27f5cc4767318db8986ac1e3cb4ac6073cf560b018db84164c8d9d37882",
+    "env.sh": "ca52ec694081402d21f7f64c45f44da15afed3252edb8b7507bcc39567d99980",
+    "optimizations-768p/prob_stage_release.py": "7956e1b355ac6d978fdb9b8612ffed61b1c8e3dc83b4c4baa2f3ecbe26025ae5",
+    "optimizations-768p/sitecustomize.py": "b3c829c4b87f891fc51a6af5b487631329ab5d131ab993bb0b0ceb1855918dae",
+    "optimizations-768p/start-recorded-single.sh": "4e70332eec494a9fd56f68c19394b1daff58f9d9fcd18ea24696448a7dd87be6",
+    "optimizations-768p/start-stage-release.sh": "9b0d463ccfa784bffe57d882c436cf126db3145b2fbbcc9cd6702131bf177fdd",
+    "scripts/enable-v04.sh": "4f2207956619c67bfa7012ae52038eb9dc136c190414b7b756d5a14fc8e63c7a",
+    "scripts/enable-v05.sh": "bbd034cf55767123e275305c9490210a5ae00da19242257508c0986f9388724b",
+    "scripts/enable-v06.sh": "fa8b0a34b139cf090b6c2f5ba8cecd528ffd2440aa5afd0fd5219714f325833f",
+    "scripts/start-v05-single.sh": "13d9c39863d30a90710592d14f3a7342ea5017e8653c0bb5fb394768114eac7b",
+    "scripts/start-v06-single.sh": "ea8f71155a858340edfe8390beef94bfd4b3b4643cb77fdc327097e07963879a",
+    "optimizations-768p/prob_residency.py": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a",
+    "optimizations-768p/residency-site/sitecustomize.py": "040dd623eaeff7d92efbd15c3527376b895676ec88161e46a6f061fe67a495fb",
+    "optimizations-768p/start-residency.sh": "fe25b92d11aebedfcd8b44c99859791e176611b5e11d7dfbc7228127994093cf",
+    "scripts/start-v061-sequential.sh": "f1ddca8c0341458a38eea24c57f3c0f0d96a5990534e97d2cdbbf214b084f667"
+  }
+}

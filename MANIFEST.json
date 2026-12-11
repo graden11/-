@@ -173,17 +173,35 @@
     "request_shape_specialized": false,
     "model_math_changed": false,
     "historical_full8_experiment": "docs/optimizations/text-residency-20261211/experiment-results.json",
-    "packaged_service_validation": "docs/optimizations/text-residency-20261211/packaged-service-validation.json",
+    "packaged_service_validation": "docs/optimizations/text-residency-20261211/full8-acceptance-20261211.json",
     "long_running_or_concurrent_serving_validated": false,
     "packaged_entry_serial_requests_passed": true,
     "packaged_entry_request_steps": [
+      8,
+      8,
+      8
+    ],
+    "packaged_entry_full8_rerun": true,
+    "all_eight_npus_released_after_validation": true,
+    "experiment_source_sha256": "47dff1e671156249f1fd629b7450905ab3105b4c408e7a9e9b52820b095f383f",
+    "production_adapter_sha256": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a",
+    "initial_packaged_service_validation": "docs/optimizations/text-residency-20261211/packaged-service-validation.json",
+    "initial_packaged_entry_request_steps": [
       1,
       1,
       2
     ],
-    "packaged_entry_full8_rerun": false,
-    "all_eight_npus_released_after_validation": true,
-    "experiment_source_sha256": "47dff1e671156249f1fd629b7450905ab3105b4c408e7a9e9b52820b095f383f",
-    "production_adapter_sha256": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a"
+    "full8_acceptance_report": "docs/optimizations/text-residency-20261211/full8-acceptance-20261211.md",
+    "full8_tested_release_commit": "22d97f5203a955b079c454cf3bee67fc532a2165",
+    "full8_acceptance_same_process_requests": 3,
+    "full8_target_request_warmup": false,
+    "full8_disk_compilation_caches_retained": true,
+    "full8_acceptance_is_version_performance_ab": false,
+    "full8_server_request_seconds": [
+      842.069755357923,
+      637.7289320358541,
+      805.387407517992
+    ],
+    "full8_service_startup_seconds": 375.1184096336365
   }
 }
