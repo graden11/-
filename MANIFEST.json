@@ -109,37 +109,45 @@
     "scripts/enable-v05.sh": "bbd034cf55767123e275305c9490210a5ae00da19242257508c0986f9388724b",
     "scripts/enable-v06.sh": "fa8b0a34b139cf090b6c2f5ba8cecd528ffd2440aa5afd0fd5219714f325833f",
     "scripts/start-v05-single.sh": "13d9c39863d30a90710592d14f3a7342ea5017e8653c0bb5fb394768114eac7b",
-    "scripts/start-v06-single.sh": "ea8f71155a858340edfe8390beef94bfd4b3b4643cb77fdc327097e07963879a"
+    "scripts/start-v06-single.sh": "ea8f71155a858340edfe8390beef94bfd4b3b4643cb77fdc327097e07963879a",
+    "optimizations-768p/prob_residency.py": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a",
+    "optimizations-768p/residency-site/sitecustomize.py": "040dd623eaeff7d92efbd15c3527376b895676ec88161e46a6f061fe67a495fb",
+    "optimizations-768p/start-residency.sh": "fe25b92d11aebedfcd8b44c99859791e176611b5e11d7dfbc7228127994093cf",
+    "scripts/start-v061-sequential.sh": "f1ddca8c0341458a38eea24c57f3c0f0d96a5990534e97d2cdbbf214b084f667"
   },
   "historical_success_job": "video_gen_afaa94c7f4d54c71aecea9fb67de41b3",
   "runtime_modified_during_repository_slimming": false,
   "fresh_install_and_inference_verified": false,
-  "deployment_version": "0.6-runtime-attention",
+  "deployment_version": "0.6.1-text-residency",
   "baseline_tag": "h3-prob-v0.1-baseline",
-  "release_tag": "h3-prob-v0.6-runtime-attention",
+  "release_tag": "h3-prob-v0.6.1-text-residency",
   "runtime_integration": {
-    "optimization": "First-use preparation, runtime peripherals and Query64 pipelined Attention",
+    "optimization": "v0.6 cumulative optimizations plus sequential text residency",
     "default_enabled": false,
-    "enable": "scripts/start-v06-single.sh",
+    "enable": "scripts/start-v061-sequential.sh",
     "baseline_kernel_retained": true,
-    "restore_released_weights": false,
-    "one_request_per_service_process": true
+    "restore_released_weights": true,
+    "one_request_per_service_process": false,
+    "default_residency_policy": "text",
+    "optional_full_offload_policy": "H3_PROB_STAGE_POLICY=full",
+    "concurrent_requests_validated": false,
+    "automatic_oom_fallback": false
   },
-  "previous_release_tag": "h3-prob-v0.5-attention-kernel",
+  "previous_release_tag": "h3-prob-v0.6-runtime-attention",
   "native_attention_integration": {
     "default_enabled": false,
     "enable": "H3_PROB_NATIVE_ATTN=1",
     "disable": "H3_PROB_NATIVE_ATTN=0",
     "bf16_direct_store_retained": true,
     "startup_warmup_implemented": false,
-    "continuous_request_weight_reload": false,
+    "continuous_request_weight_reload": true,
     "fresh_container_full_generation_for_packaged_code": false,
     "historical_model_evidence": "docs/optimizations/native-attention-20261203/results/full8-result.json",
     "packaging_evidence": "docs/optimizations/native-attention-20261203/results/packaging-20261203/summary.json",
     "kernel_scope": "QK, prefix mask, online FP32 Softmax statistics and PV; input/output preparation separate",
     "reports": "docs/optimizations/native-attention-20261203/README.md"
   },
-  "reports_root": "docs/optimizations/runtime-attention-20261210/",
+  "reports_root": "docs/optimizations/text-residency-20261211/",
   "attention_v05_integration": {
     "variant": "postmax_vector_broadcast",
     "builder_revision": "20eb7482c6",
@@ -158,5 +166,24 @@
     "cached_request_s": 805.464946490014,
     "new_prompt_retained_cache_request_s": 974.1482838101219,
     "empty_user_compilation_cache_request_s": 3201.7205893560313
+  },
+  "residency_v061_integration": {
+    "entry": "scripts/start-v061-sequential.sh",
+    "policy_read_once_at_worker_installation": true,
+    "request_shape_specialized": false,
+    "model_math_changed": false,
+    "historical_full8_experiment": "docs/optimizations/text-residency-20261211/experiment-results.json",
+    "packaged_service_validation": "docs/optimizations/text-residency-20261211/packaged-service-validation.json",
+    "long_running_or_concurrent_serving_validated": false,
+    "packaged_entry_serial_requests_passed": true,
+    "packaged_entry_request_steps": [
+      1,
+      1,
+      2
+    ],
+    "packaged_entry_full8_rerun": false,
+    "all_eight_npus_released_after_validation": true,
+    "experiment_source_sha256": "47dff1e671156249f1fd629b7450905ab3105b4c408e7a9e9b52820b095f383f",
+    "production_adapter_sha256": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a"
   }
 }

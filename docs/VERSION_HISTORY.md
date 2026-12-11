@@ -1,5 +1,11 @@
 # 版本演进
 
+## v0.6.1-text-residency（2026-12-11，预发布）
+
+在 v0.6 上增加 `scripts/start-v061-sequential.sh`：默认文本编码后卸载文本模型，DiT 与 VAE 解码器保持驻留；下一条自动恢复文本模型。`H3_PROB_STAGE_POLICY=full` 在新服务中选择全卸载/恢复策略。策略固定于启动，不按请求配置特化，未改算术、精度检查、Attention 或 VAE 算法。
+
+原实验同一服务连续九条请求通过，其中两条候选为完整 768P、5 秒、8 步，耗时 628.189/624.148 秒；配对基线 658.563/633.560 秒。已有缓存且提示词已用过，启动另计，不宣称陌生请求或长期稳定性。最终发布目录入口另做连续请求验收，见[实现、验收与限制](optimizations/text-residency-20261211/README.md)。原标签和旧入口不覆盖。
+
 ## v0.6-runtime-attention（2026-12-10，预发布）
 
 在v0.5上加入首次准备三项、runtime movement/Cast/RoPE及QK前瞻/V预取/PV重叠、检查状态拆分、Query64。缓存请求805.465秒，新长度保留缓存请求974.148秒，全冷源码首次请求3201.721秒，启动均另计。入口`scripts/start-v06-single.sh`；保留v0.5及历史tag。[范围、证据和限制](optimizations/runtime-attention-20261210/README.md)。
@@ -16,6 +22,8 @@
 | `h3-prob-v0.3-native-attention` | 在v0.2上增加独立C100的QK/在线Softmax/PV融合，默认关闭，保留BF16写回 | 按根README显式设置`H3_PROB_NATIVE_ATTN=1` |
 | `h3-prob-v0.4-conversion-layout` | 在v0.3上接入转换、布局、外围融合和最终Norm分块 | `source scripts/enable-v04.sh` 后配置单请求启动 |
 | `h3-prob-v0.5-attention-kernel` | 精确行max、检查准备和两阶段广播改进；累积启用Linear输入展开及标志批量归约 | 根README第8.7节，`bash scripts/start-v05-single.sh` |
+| `h3-prob-v0.6-runtime-attention` | 运行时外围、首次准备与 Query64 Attention | `bash scripts/start-v06-single.sh` |
+| `h3-prob-v0.6.1-text-residency` | v0.6 累积优化＋文本模型阶段卸载/恢复、DiT 常驻、串行连续请求 | `bash scripts/start-v061-sequential.sh` |
 
 基础版标签对应`2167a8101f267f96c720e71dedf2da25524e8312`；实验资料标签对应`00c0921beadafe02d9404799c36ff629a27ba780`。v0.2标签对应本次集成提交，不把之前的资料发布追认为已集成。
 

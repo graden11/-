@@ -1,0 +1,487 @@
+{
+  "passed": true,
+  "all_rank_residency_and_text_bit_checks_passed": true,
+  "no_framework_allocator_retries_or_ooms": true,
+  "startup_seconds": 294.09677505493164,
+  "paired_results": [
+    {
+      "baseline": "full-eight-lighthouse",
+      "candidate": "text-eight-lighthouse",
+      "saved_seconds": 30.374663084978238,
+      "reduction_percent": 4.61226058057298
+    },
+    {
+      "baseline": "full-eight-violin",
+      "candidate": "text-eight-violin",
+      "saved_seconds": 9.412106449948624,
+      "reduction_percent": 1.485590676220916
+    }
+  ],
+  "requests": [
+    {
+      "name": "qualify-text-768p-first",
+      "policy": "text",
+      "measured": false,
+      "server_seconds": 287.9679950468708,
+      "client_seconds": 290.4321673088707,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 29.651122630108148,
+        "MiniMaxH3Pipeline._encode_local_media": 1.068760426947847,
+        "MiniMaxH3Pipeline.diffuse": 134.35393876815215,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 70.82728350581601,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 47.477739359019324,
+        "MiniMaxH3Pipeline.decode": 118.55801162519492,
+        "queue_wait_ms": 0.5007819272577763,
+        "stage_0_gen_ms": 286966.50314331055
+      },
+      "peak_memory_mb": 25088.0,
+      "max_rank_restore_seconds": 0,
+      "max_rank_release_seconds": 1.5369276539422572,
+      "decode_begin_allocated_gib_range": [
+        17.011038780212402,
+        17.011038780212402
+      ],
+      "cache_hits_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cache_misses_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "name": "qualify-text-768p-next-prompt",
+      "policy": "text",
+      "measured": false,
+      "server_seconds": 131.1845695208758,
+      "client_seconds": 136.3146047189366,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 20.627443350153044,
+        "MiniMaxH3Pipeline._encode_local_media": 0.5822744341567159,
+        "MiniMaxH3Pipeline.diffuse": 83.55837621400133,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 21.200803270097822,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.21260227099992335,
+        "MiniMaxH3Pipeline.decode": 21.692603274947032,
+        "queue_wait_ms": 0.8991740178316832,
+        "stage_0_gen_ms": 130028.7094116211
+      },
+      "peak_memory_mb": 25088.0,
+      "max_rank_restore_seconds": 1.7173042381182313,
+      "max_rank_release_seconds": 1.490865739993751,
+      "decode_begin_allocated_gib_range": [
+        17.01101064682007,
+        17.01101064682007
+      ],
+      "cache_hits_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "cache_misses_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "qualify-text-new-length-small",
+      "policy": "text",
+      "measured": false,
+      "server_seconds": 266.0542503220495,
+      "client_seconds": 271.1173548148945,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 95.35638139699586,
+        "MiniMaxH3Pipeline._encode_local_media": 0.3942915918305516,
+        "MiniMaxH3Pipeline.diffuse": 126.54091835184954,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 9.225156255997717,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 28.953803886892274,
+        "MiniMaxH3Pipeline.decode": 38.294648555107415,
+        "queue_wait_ms": 0.5981330759823322,
+        "stage_0_gen_ms": 264866.783618927
+      },
+      "peak_memory_mb": 23520.0,
+      "max_rank_restore_seconds": 1.26700757490471,
+      "max_rank_release_seconds": 1.348956701112911,
+      "decode_begin_allocated_gib_range": [
+        17.01613426208496,
+        17.01613426208496
+      ],
+      "cache_hits_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "cache_misses_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "name": "prime-full",
+      "policy": "full",
+      "measured": false,
+      "server_seconds": 110.06144043710083,
+      "client_seconds": 110.20269830198959,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 3.817349551944062,
+        "MiniMaxH3Pipeline._encode_local_media": 0.030330346897244453,
+        "MiniMaxH3Pipeline.diffuse": 75.61833318998106,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 22.797261101892218,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.1843602037988603,
+        "MiniMaxH3Pipeline.decode": 26.376234887866303,
+        "queue_wait_ms": 0.686634099110961,
+        "stage_0_gen_ms": 109006.43730163574
+      },
+      "peak_memory_mb": 27490.0,
+      "max_rank_restore_seconds": 2.0742135089822114,
+      "max_rank_release_seconds": 4.215673383092508,
+      "decode_begin_allocated_gib_range": [
+        9.28474235534668,
+        9.28474235534668
+      ],
+      "cache_hits_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "cache_misses_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "full-eight-lighthouse",
+      "policy": "full",
+      "measured": true,
+      "server_seconds": 658.5634647989646,
+      "client_seconds": 660.78738849191,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 3.834414054173976,
+        "MiniMaxH3Pipeline._encode_local_media": 0.02897495008073747,
+        "MiniMaxH3Pipeline.diffuse": 623.3668212790508,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 22.344490218907595,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.20705760782584548,
+        "MiniMaxH3Pipeline.decode": 24.940319773042575,
+        "queue_wait_ms": 0.48737204633653164,
+        "stage_0_gen_ms": 657210.6311321259
+      },
+      "peak_memory_mb": 27592.0,
+      "max_rank_restore_seconds": 3.964115113951266,
+      "max_rank_release_seconds": 2.6121457039844245,
+      "decode_begin_allocated_gib_range": [
+        9.28474235534668,
+        9.28474235534668
+      ],
+      "cache_hits_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cache_misses_delta": [
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408
+      ]
+    },
+    {
+      "name": "full-eight-violin",
+      "policy": "full",
+      "measured": true,
+      "server_seconds": 633.5598762568552,
+      "client_seconds": 635.7925556730479,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 2.1034440458752215,
+        "MiniMaxH3Pipeline._encode_local_media": 0.02404882712289691,
+        "MiniMaxH3Pipeline.diffuse": 600.0585361931007,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 22.080993626033887,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.20610773377120495,
+        "MiniMaxH3Pipeline.decode": 27.432072560070083,
+        "queue_wait_ms": 1.0359948500990868,
+        "stage_0_gen_ms": 632401.2703895569
+      },
+      "peak_memory_mb": 27712.0,
+      "max_rank_restore_seconds": 1.7187446518801153,
+      "max_rank_release_seconds": 5.051438545109704,
+      "decode_begin_allocated_gib_range": [
+        9.284713745117188,
+        9.284713745117188
+      ],
+      "cache_hits_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cache_misses_delta": [
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408
+      ]
+    },
+    {
+      "name": "prime-text",
+      "policy": "text",
+      "measured": false,
+      "server_seconds": 105.32796812709421,
+      "client_seconds": 110.42786849895492,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 4.734824344050139,
+        "MiniMaxH3Pipeline._encode_local_media": 0.12648073607124388,
+        "MiniMaxH3Pipeline.diffuse": 74.89926732098684,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 21.35665184701793,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.19340177183039486,
+        "MiniMaxH3Pipeline.decode": 21.798648230032995,
+        "queue_wait_ms": 0.9600149933248758,
+        "stage_0_gen_ms": 104204.52356338501
+      },
+      "peak_memory_mb": 25088.0,
+      "max_rank_restore_seconds": 1.5434768788982183,
+      "max_rank_release_seconds": 1.0264291500207037,
+      "decode_begin_allocated_gib_range": [
+        17.01103925704956,
+        17.01103925704956
+      ],
+      "cache_hits_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cache_misses_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "name": "text-eight-lighthouse",
+      "policy": "text",
+      "measured": true,
+      "server_seconds": 628.1888017139863,
+      "client_seconds": 630.8172074998729,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 5.061944816028699,
+        "MiniMaxH3Pipeline._encode_local_media": 0.02283081109635532,
+        "MiniMaxH3Pipeline.diffuse": 598.2465576280374,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 21.545611534966156,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.20731994789093733,
+        "MiniMaxH3Pipeline.decode": 22.01074886508286,
+        "queue_wait_ms": 0.7811340037733316,
+        "stage_0_gen_ms": 627244.5302009583
+      },
+      "peak_memory_mb": 25218.0,
+      "max_rank_restore_seconds": 0.8271028390154243,
+      "max_rank_release_seconds": 1.2496624968480319,
+      "decode_begin_allocated_gib_range": [
+        17.13766098022461,
+        17.13766098022461
+      ],
+      "cache_hits_delta": [
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "cache_misses_delta": [
+        357,
+        357,
+        357,
+        357,
+        357,
+        357,
+        357,
+        357
+      ]
+    },
+    {
+      "name": "text-eight-violin",
+      "policy": "text",
+      "measured": true,
+      "server_seconds": 624.1477698069066,
+      "client_seconds": 625.8531662039459,
+      "stages": {
+        "MiniMaxH3Pipeline.encode_prompt": 2.9273551851511,
+        "MiniMaxH3Pipeline._encode_local_media": 0.11056187399663031,
+        "MiniMaxH3Pipeline.diffuse": 595.3766891269479,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 22.22754715383053,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.19445005687884986,
+        "MiniMaxH3Pipeline.decode": 22.675672149984166,
+        "queue_wait_ms": 0.7398738525807858,
+        "stage_0_gen_ms": 623320.100069046
+      },
+      "peak_memory_mb": 24938.0,
+      "max_rank_restore_seconds": 1.1516108699142933,
+      "max_rank_release_seconds": 0.9132018450181931,
+      "decode_begin_allocated_gib_range": [
+        17.137632369995117,
+        17.137632369995117
+      ],
+      "cache_hits_delta": [
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408,
+        408
+      ],
+      "cache_misses_delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "native_log_counts": {
+    "7": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "0": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "4": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "3": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "6": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "1": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "2": {
+      "fallback": 76,
+      "native": 1900
+    },
+    "5": {
+      "fallback": 76,
+      "native": 1900
+    }
+  },
+  "sampled_hbm_max_mb": {
+    "0": 30442,
+    "1": 30228,
+    "2": 30288,
+    "3": 30226,
+    "4": 30228,
+    "5": 30228,
+    "6": 30226,
+    "7": 30228
+  },
+  "cleanup": {
+    "service_closed": true,
+    "eight_npus_idle": true,
+    "server_group_live_pids": [],
+    "client_group_live_pids": []
+  },
+  "limits": [
+    "Baseline precedes candidate; identical disk seed and already-used shapes reduce preparation differences, but order and host drift still limit causal precision.",
+    "Sequential requests only; not a concurrent-serving or long leak test.",
+    "Media integrity plus local bitwise checks; no claim of full-video numerical equivalence.",
+    "HBM snapshots every 10 seconds can miss transient device peaks."
+  ],
+  "evidence_scope": "2026-12-10 experimental deployment, before production policy cleanup; not final package timing",
+  "model": "MiniMax-H3 FL2VA, pure T2VA",
+  "hardware": "8xAscend910ProB/C100/SoC103",
+  "dimensions": [
+    1344,
+    768
+  ],
+  "frames": 124,
+  "fps": 24,
+  "duration": 5.0,
+  "seed": 1101,
+  "vae_parallel_mode": "tile",
+  "vae_patch_parallel_size": 8
+}

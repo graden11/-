@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "scope": "Real single-NPU miniature pipeline; no H3 weights",
+  "records": [
+    {
+      "policy": "text",
+      "size": 17,
+      "external_conditioning": false,
+      "outputs": 1,
+      "decode_to_mp4": false,
+      "exact": true
+    },
+    {
+      "policy": "text",
+      "size": 33,
+      "external_conditioning": false,
+      "outputs": 2,
+      "decode_to_mp4": true,
+      "exact": true
+    },
+    {
+      "policy": "text",
+      "size": 23,
+      "external_conditioning": true,
+      "outputs": 2,
+      "decode_to_mp4": false,
+      "exact": true
+    },
+    {
+      "policy": "full",
+      "size": 17,
+      "external_conditioning": false,
+      "outputs": 1,
+      "decode_to_mp4": false,
+      "exact": true
+    },
+    {
+      "policy": "full",
+      "size": 33,
+      "external_conditioning": false,
+      "outputs": 2,
+      "decode_to_mp4": true,
+      "exact": true
+    },
+    {
+      "policy": "full",
+      "size": 23,
+      "external_conditioning": true,
+      "outputs": 2,
+      "decode_to_mp4": false,
+      "exact": true
+    }
+  ],
+  "parameters_buffers_and_outputs_bitwise": true,
+  "startup_policy_fixed": true,
+  "overlap_and_wrong_device_rejected": true,
+  "failed_worker_reuse_rejected": true,
+  "invalid_policy_rejected": true
+}
