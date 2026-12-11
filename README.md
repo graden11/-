@@ -2,7 +2,7 @@
 
 **v0.6.1 预发布：文本模型阶段卸载、DiT 常驻与连续请求。** 在 v0.6 全部优化之上，新增连续请求入口；文本编码完成后仅卸载文本模型，DiT 与 VAE 解码器保持驻留，下一条请求自动恢复文本模型。[本次实现、测试及限制](docs/optimizations/text-residency-20261211/README.md) · [版本历史](docs/VERSION_HISTORY.md)。
 
-**优化总账：** [从55分钟完整请求到v0.6：有效优化与未采用实验](docs/optimizations/OPTIMIZATION_REVIEW_AFTER_55MIN_20261210.md)。
+**优化总账：** [从55分钟完整请求到v0.6.1：有效优化与未采用实验](docs/optimizations/OPTIMIZATION_REVIEW_AFTER_55MIN_20261210.md)。汇总9组已接入优化和22项未采用或保留实验，补充模型驻留、连续请求、完整八步配对收益与支持边界。
 
 在 8×Ascend910ProB（原始 910/C100/SoC103）上，同进程、已有缓存，1344×768、124 帧、5 秒、8 步、seed=1101 的配对实测：
 
