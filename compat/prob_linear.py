@@ -30,10 +30,7 @@ _REFERENCED = set()
 _ORIGINAL_LINEAR = F.linear
 _CHUNK_ROWS = int(os.environ.get("H3_PROB_LINEAR_CHUNK_ROWS", "512"))
 _REUSE_FP32_INPUT = os.environ.get("H3_PROB_LINEAR_REUSE_FP32_INPUT", "0") == "1"
-_REUSE_WEIGHT_METADATA = os.environ.get("H3_PROB_LINEAR_WEIGHT_METADATA", "0") == "1"
-from prob_weight_metadata import WeightMetadata
 
-_WEIGHT_METADATA = WeightMetadata()
 _INPUT_PREPARE_ROWS = 2048
 if _CHUNK_ROWS not in {512, 1024, 2048}:
     raise ValueError("H3_PROB_LINEAR_CHUNK_ROWS must be 512, 1024 or 2048")
@@ -95,8 +92,7 @@ def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
         diagnostics = _ATTN_OUT_DIAGNOSTICS
         context = "ProB attention output"
     checks = DeferredChecks(context) if check_enabled else None
-    maximum = _WEIGHT_METADATA.maximum(weight, target) if _REUSE_WEIGHT_METADATA else None
-    wh, ws, wmax = _scaled_half(weight, target, "weight", maximum=maximum, checks=checks)
+    wh, ws, wmax = _scaled_half(weight, target, "weight", checks=checks)
     flat = x.reshape(-1, inner)
     output = torch.empty((*x.shape[:-1], weight.shape[0]), device=x.device, dtype=x.dtype)
     flat_output = output.reshape(-1, weight.shape[0])
@@ -107,29 +103,44 @@ def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
                 "input_absmax": 0.0, "input_divisors": [], "half_output_absmax": 0.0,
                 "restored_output_absmax": 0.0, "checks_enabled": check_enabled,
                 "chunk_rows": _CHUNK_ROWS, "reuse_fp32_input": _REUSE_FP32_INPUT,
-                "reuse_weight_metadata": _REUSE_WEIGHT_METADATA,
-                "weight_metadata_hits": _WEIGHT_METADATA.hits,
-                "weight_metadata_misses": _WEIGHT_METADATA.misses,
-                "weight_metadata_bypasses": _WEIGHT_METADATA.bypasses,
                 "input_prepare_rows": _INPUT_PREPARE_ROWS if _REUSE_FP32_INPUT else None}
     report = diagnostics and prefix not in _REPORTED
     half_maxima = []
     restored_maxima = []
+    from prob_layout_io import enabled
+
+    fused = None
+    fused_flags = None
+    fused_starts = []
+    if (enabled('LINEAR_EPILOGUE') and bias is None and x.dtype == torch.bfloat16
+            and checks is not None and not report and flat.shape[0] > 0
+            and x.device.type == 'npu' and not torch.is_grad_enabled()
+            and torch.npu.get_soc_version() == 103):
+        from linear_epilogue import runtime as fused
+
+        fused_flags = torch.empty(((flat.shape[0] + _CHUNK_ROWS - 1) // _CHUNK_ROWS, 32, 3, 16),
+                                  dtype=torch.int16, device=x.device)
     for start, end, xh, xs, xmax in _scaled_input_chunks(flat, target, checks):
         half_output = _ORIGINAL_LINEAR(xh, wh)
-        if checks is not None:
-            checks.require_finite(half_output, f"FP16 product at chunk {start}", fp16_range=True)
-        restored = half_output.float() * (xs * ws)
-        if bias is not None:
-            restored = restored + bias.float()
-        if checks is not None:
-            checks.require_finite(restored, f"restored FP32 output at chunk {start}")
-        from prob_layout_io import linear_output
+        destination = flat_output[start:end]
+        factor = xs * ws
+        if fused is not None and fused.can_enqueue(half_output, destination, factor):
+            fused.enqueue(half_output, destination, factor, fused_flags[len(fused_starts)])
+            fused_starts.append(start)
+        else:
+            if checks is not None:
+                checks.require_finite(half_output, f"FP16 product at chunk {start}", fp16_range=True)
+            restored = half_output.float() * (xs * ws)
+            if bias is not None:
+                restored = restored + bias.float()
+            if checks is not None:
+                checks.require_finite(restored, f"restored FP32 output at chunk {start}")
+            from prob_layout_io import linear_output
 
-        converted = linear_output(restored, x.dtype)
-        if checks is not None:
-            checks.require_finite(converted, f"model output at chunk {start}")
-        flat_output[start:end].copy_(converted)
+            converted = linear_output(restored, x.dtype)
+            if checks is not None:
+                checks.require_finite(converted, f"model output at chunk {start}")
+            flat_output[start:end].copy_(converted)
         if report:
             observed["input_absmax"] = max(observed["input_absmax"], xmax)
             observed["input_divisors"].append(xs)
@@ -137,6 +148,8 @@ def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
             restored_maxima.append(restored.abs().max())
     if checks is not None:
         checks.finish()
+    if fused is not None:
+        fused.finish(fused_flags, fused_starts, context)
     if (_MLP_UP_REFERENCE and mlp_up and x.device.index == 0
             and prefix not in _REPORTED
             and prefix in {"blocks.0.mlp.fc1", "blocks.25.mlp.fc1", "blocks.49.mlp.fc1"}):
