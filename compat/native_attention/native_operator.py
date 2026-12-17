@@ -49,7 +49,17 @@ def extension():
 
 
 def prepare_operand(tensor, padded_length):
-    wide = tensor.float()
+    wide = None
+    if os.environ.get('H3_PROB_ATTN_PREPARE_CORE', '0') == '1':
+        from runtime_cast import runtime as cast
+        from runtime_movement import runtime as movement
+
+        if movement.supported(tensor):
+            packed_input = tensor if tensor.is_contiguous() else movement.copy_view(tensor)
+            if cast.supported(packed_input):
+                wide = cast.convert(packed_input, torch.float32)
+    if wide is None:
+        wide = tensor.float()
     largest = float(wide.abs().max().item())
     if not math.isfinite(largest):
         raise FloatingPointError('Native attention: non-finite input')

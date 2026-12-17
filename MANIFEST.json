@@ -1,5 +1,5 @@
 {
-  "purpose": "Local SoC103 compatibility and performance patches; install base environment independently.",
+  "purpose": "Cumulative MiniMax-H3 deployment on original Ascend910ProB/SoC103; experimental v0.7 Linear epilogue and Attention preparation.",
   "baseline": {
     "vllm_tag": "v0.32.0",
     "omni_commit": "5917730a4b02aedb44d374173cdc1b10484ccd52",
@@ -61,7 +61,7 @@
     "compat/native_attention/build_optimized.py": "20eb7482c696061da51bb67020209fc132151e97e21711baf78a5fe9df55ac75",
     "compat/native_attention/build_query64.py": "3a56fac795da41c15a2893e379294c825c65dd608fa8e19b510e7aedc7bd4bd9",
     "compat/native_attention/build_rowmax.py": "8b7f0ef6a1fa6a3ae1b50d7256a656e123ca69370701712a0642778aba24e8ba",
-    "compat/native_attention/native_operator.py": "d66d9559d1a3664acd3237cdfe3d72e5d823a07ebcf88bc38c875269b985bc82",
+    "compat/native_attention/native_operator.py": "c7c0c12091cff9de2ddbd554957dcc544addd260e9460666e29aa936a8be9df3",
     "compat/native_attention/optimized_operator.py": "5974ef47f152c83d34b886c96bf0717eb9ea221601121d017fc155c2d980beff",
     "compat/native_attention/queued_native.cpp": "fc05e36de17a5890687498f65d09d0ac97deea89e3eee202ec1fbfa11a9fbe7b",
     "compat/precompiled_norm/__init__.py": "c5556106d1e3bd6d6c856206c370756d992762e545d7b70034d8865fecc5140d",
@@ -75,7 +75,7 @@
     "compat/prob_final_norm.py": "c67576df33b8b5841b0d7580f30e9395144c3388813f837547c1a2cbb4836307",
     "compat/prob_layout_io.py": "49e62a90d9661659d93f07c651852e251c494e4c3b1d90f3e7623ebcd8ccad85",
     "compat/prob_layout_paths.py": "c04df287fcd6781c3b7ea53c3148048dd34f5dd8034adcd83dde64f96487767a",
-    "compat/prob_linear.py": "357dc7c6c6271b89051e7bea1fbbffbd039acd85e091b4c1d2c7c1b4d6965e25",
+    "compat/prob_linear.py": "cddfaf8fbfe494f5859229a030d66bab9abd381b27211a1ef383908c2b54bc1a",
     "compat/prob_linear_reference.py": "9abc026baab3aa591f9839b1ca901d852e86758cf9a7700854f232fef6894dcf",
     "compat/prob_modulation.py": "a9269c0acb5f0b877de3d975b86ea89bde7f3321fcf547a30fd19f8968f572fd",
     "compat/prob_modulation_fusion.py": "5c18ac31b493331fdfb7818b68b0176033847b07834a3cf8af1ec1de65f8ba23",
@@ -113,14 +113,21 @@
     "optimizations-768p/prob_residency.py": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a",
     "optimizations-768p/residency-site/sitecustomize.py": "040dd623eaeff7d92efbd15c3527376b895676ec88161e46a6f061fe67a495fb",
     "optimizations-768p/start-residency.sh": "fe25b92d11aebedfcd8b44c99859791e176611b5e11d7dfbc7228127994093cf",
-    "scripts/start-v061-sequential.sh": "f1ddca8c0341458a38eea24c57f3c0f0d96a5990534e97d2cdbbf214b084f667"
+    "scripts/start-v061-sequential.sh": "f1ddca8c0341458a38eea24c57f3c0f0d96a5990534e97d2cdbbf214b084f667",
+    "compat/linear_epilogue/__init__.py": "f30a7576af1b4a42c49156c8ad6333eb55faf65c4fa0d7560be2f16bbda21185",
+    "compat/linear_epilogue/build.py": "9f21ca1c3ca5acdfb7aa4082ee0090179dfaf83aa5fbd9f9afa83ecccf49a95b",
+    "compat/linear_epilogue/queued.cpp": "77d35d1cc4568118aaefdcf527b0f06e8bdc905c515ac4758ef3bb4ad1283794",
+    "compat/linear_epilogue/runtime.py": "6e78389146194bcb9e2b2e6e887bd17c35be39e0d58cd3a1711a58029eb6f508",
+    "runtime_adapters/prob_residency.py": "a1387ddbe92dde602bf88dbb1d5006c6492ad32de513a00861e0351e387b677a",
+    "runtime_adapters/residency-site/sitecustomize.py": "9bbaca412cd3ff6c95e58829b6149d90706a135e27162a8f04ea27501edf6d3e",
+    "scripts/start-v07-sequential.sh": "1d9d132a643b898d0a947c474e7b89e268ab28bf27459da992605755d760c221"
   },
   "historical_success_job": "video_gen_afaa94c7f4d54c71aecea9fb67de41b3",
   "runtime_modified_during_repository_slimming": false,
   "fresh_install_and_inference_verified": false,
-  "deployment_version": "0.6.1-text-residency",
+  "deployment_version": "0.7",
   "baseline_tag": "h3-prob-v0.1-baseline",
-  "release_tag": "h3-prob-v0.6.1-text-residency",
+  "release_tag": "h3-prob-v0.7-linear-prepare",
   "runtime_integration": {
     "optimization": "v0.6 cumulative optimizations plus sequential text residency",
     "default_enabled": false,
@@ -133,7 +140,7 @@
     "concurrent_requests_validated": false,
     "automatic_oom_fallback": false
   },
-  "previous_release_tag": "h3-prob-v0.6-runtime-attention",
+  "previous_release_tag": "h3-prob-v0.6.1-text-residency",
   "native_attention_integration": {
     "default_enabled": false,
     "enable": "H3_PROB_NATIVE_ATTN=1",
@@ -203,5 +210,19 @@
       805.387407517992
     ],
     "full8_service_startup_seconds": 375.1184096336365
+  },
+  "linear_prepare_v07_integration": {
+    "entry": "scripts/start-v07-sequential.sh",
+    "linear_default": true,
+    "prepare_default": true,
+    "mlp_candidate": false,
+    "local_full8_natural_requests": 3,
+    "packaged_full_model_rerun": false,
+    "docs": "docs/optimizations/linear-prepare-20261217/README.md",
+    "cache_scope": "Existing disk caches; changed prompt B previously executed; no global-cold claim.",
+    "packaged_checks_passed": true,
+    "packaged_operator_checks": 56,
+    "packaged_eight_devices": true,
+    "legacy_launcher_checks_passed": true
   }
 }

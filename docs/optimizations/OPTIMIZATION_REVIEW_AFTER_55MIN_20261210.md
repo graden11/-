@@ -566,3 +566,8 @@ v0.6发布时包内完成66项单卡检查，覆盖保存真实QKV的FP32/BF16�
 实验依据：输出缓冲实验（本地原始报告：`ATTENTION_DIRECT_OUTPUT_EXPERIMENT_20261130.md`）、局部融合长序列退化（本地原始报告：`ATTENTION_FUSION_INTEGRATION_20261202.md`）、[Norm与外围](conversion-layout-20261204/MODULATION_FUSION_RESULTS.md)、[文本数值](conversion-layout-20261204/TEXT_NUMERICS_RESULTS_20261204.md)、[行max实验](attention-kernel-20261205/ROWMAX_BENCHMARK_20261205.md)、[检查与广播](attention-kernel-20261205/ATTENTION_POSTMAX_RESULTS_20261205.md)、[向量候选](attention-kernel-20261205/ATTENTION_VECTOR_RESULTS_20261205.md)、Norm与加锁实验（本地原始报告：`RMSNORM_ACCEPTANCE_RESULTS_20261207.md`）、首次准备与关闭JIT（本地原始报告：`FIRST_USE_EXECUTION_RESULTS_20261208.md`）、解码布局（本地原始报告：`VIDEO_LAYOUT_EXPERIMENTS_20261208.md`）、VAE候选（本地原始报告：`VAE_OPTIMIZATION_RESULTS_20261209.md`）、流水候选（本地原始报告：`LASER_MULTISTAGE_RESULTS_20261209.md`）、Vector内部诊断（本地原始报告：`VECTOR_INTERNAL_ANALYSIS_20261209.md`）、检查候选（本地原始报告：`CHECK_OPTIMIZATION_RESULTS_20261209.md`）、Query64组合（本地原始报告：`VECTOR_LAYOUT_RESULTS_20261210.md`）。
 
 当前采用结论以[v0.6.1发布提交](https://github.com/graden11/-/commit/22d97f5203a955b079c454cf3bee67fc532a2165)、[v0.6.1范围与验收](text-residency-20261211/README.md)及保留的历史版本记录为准。历史报告中的“未推送/候选”描述保留当时语境，不据此否认后续已完成的发布。正式优化继续遵守[跨请求复用规则](../../AGENTS.md)。
+
+
+## v0.7补充（2026-12-17）
+
+新增Linear后处理融合与Attention输入准备，MLP激活转换因整单增量不明确而舍弃。三条连续完整八步为719.299／539.081／555.963秒，启动另计，已有磁盘缓存且第三条红狐狸此前运行过。Linear同GEMM及受控完整视频精度验收、Attention多长度回退和跨规格完整请求通过；任意新规格首次等待与Linear跨规格完整轨迹重复性仍有限制。[原理、独立收益、精度及未采用项](linear-prepare-20261217/README.md)。

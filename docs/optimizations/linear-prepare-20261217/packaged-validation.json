@@ -1,0 +1,406 @@
+{
+  "passed": true,
+  "date": "2026-12-17",
+  "launcher": {
+    "passed": true,
+    "cases": [
+      {
+        "linear": "1",
+        "prepare": "1",
+        "policy": "text",
+        "passed": true
+      },
+      {
+        "linear": "0",
+        "prepare": "0",
+        "policy": "text",
+        "passed": true
+      },
+      {
+        "linear": "1",
+        "prepare": "1",
+        "policy": "full",
+        "passed": true
+      }
+    ],
+    "invalid_policy_rejected": true
+  },
+  "legacy_launcher": {
+    "passed": true,
+    "launcher_flags": {
+      "H3_PROB_NATIVE_ROWMAX": "query64_split",
+      "H3_PROB_PRECOMPILED_NORM": "1",
+      "H3_PROB_PRECOMPILED_NORM_LAYOUT": "1",
+      "H3_PROB_COMPILER_MINIMAL_STARTUP": "1",
+      "H3_PROB_RUNTIME_MOVEMENT": "1",
+      "H3_PROB_RUNTIME_CAST": "1",
+      "H3_PROB_RUNTIME_ROPE": "1",
+      "H3_PROB_LINEAR_INPUT_CORE": "1",
+      "H3_PROB_BATCH_FINITE_FLAGS": "1",
+      "H3_PROB_MODULATION_FUSION": "all",
+      "H3_PROB_STAGE_POLICY": "text",
+      "ASCEND_GLOBAL_LOG_LEVEL": "3"
+    },
+    "fp16_checks_retained": true,
+    "diagnostics_cleared": true,
+    "existing_run_dir_rejected": true,
+    "residency_helper_imports_no_torch": true,
+    "full_policy_and_invalid_policy_checked": true,
+    "model_executed": false,
+    "environment_activation_stubbed": true
+  },
+  "operators": {
+    "passed": true,
+    "checks": [
+      {
+        "rank": 0,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 0,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 0,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 0,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 0,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 0,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 0,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 1,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 1,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 1,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 1,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 1,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 1,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 1,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 2,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 2,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 2,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 2,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 2,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 2,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 2,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 3,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 3,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 3,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 3,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 3,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 3,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 3,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 4,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 4,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 4,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 4,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 4,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 4,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 4,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 5,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 5,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 5,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 5,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 5,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 5,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 5,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 6,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 6,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 6,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 6,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 6,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 6,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 6,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      },
+      {
+        "rank": 7,
+        "kind": "preparation",
+        "length": 17,
+        "bits_equal": true
+      },
+      {
+        "rank": 7,
+        "kind": "preparation",
+        "length": 113,
+        "bits_equal": true
+      },
+      {
+        "rank": 7,
+        "kind": "preparation",
+        "length": 769,
+        "bits_equal": true
+      },
+      {
+        "rank": 7,
+        "kind": "same_product_epilogue",
+        "count": 16,
+        "bits_equal": true
+      },
+      {
+        "rank": 7,
+        "kind": "same_product_epilogue",
+        "count": 4112,
+        "bits_equal": true
+      },
+      {
+        "rank": 7,
+        "kind": "same_product_epilogue",
+        "count": 8192,
+        "bits_equal": true
+      },
+      {
+        "rank": 7,
+        "kind": "linear_dispatch_and_same_gemm",
+        "enabled_calls": 1,
+        "disabled_calls": 0,
+        "range_rejection": true
+      }
+    ],
+    "packaged_import_paths_verified": true,
+    "scope": "Eight devices, real packaged operators and flags. Not a new full model benchmark."
+  },
+  "full_model_rerun_after_packaging": false,
+  "full8_source_snapshot": "docs/optimizations/linear-prepare-20261217/sequential-full8.json",
+  "scope": "Packaged imports and actual operations on eight NPUs; normal full8 results are from the December 16 local source and not a new-container rerun."
+}

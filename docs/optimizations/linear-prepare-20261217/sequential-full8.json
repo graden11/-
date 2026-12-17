@@ -1,0 +1,154 @@
+{
+  "complete": true,
+  "startup_seconds": 294.0996031318791,
+  "requests": [
+    {
+      "index": 0,
+      "case": "first-A-lighthouse",
+      "server_seconds": 719.2993457177654,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 24.79099487606436,
+        "MiniMaxH3Pipeline._encode_local_media": 1.0132787651382387,
+        "MiniMaxH3Pipeline.diffuse": 569.6267029508017,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 72.6112533127889,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 46.49542533606291,
+        "MiniMaxH3Pipeline.decode": 119.37237683031708,
+        "queue_wait_ms": 0.5810926668345928,
+        "stage_0_gen_ms": 718071.7136859894
+      },
+      "client_seconds": 720.8670373992063,
+      "per_step_seconds_rounded": [
+        113,
+        70,
+        64,
+        65,
+        64,
+        64,
+        64,
+        64
+      ],
+      "stable_step_mean_2_to_8_rounded": 65.0,
+      "peak_memory_mb_api": 24798.0,
+      "video_path": "/workspace/codex/h3-prob/logs/prepare-sequential-full8-20261216/requests/request-0/output.mp4",
+      "mp4_sha256": "b876b0764bb18533cebf4bc3ec4cbeefe2dbc6386be54bc6a0e0e83c50d9a039"
+    },
+    {
+      "index": 1,
+      "case": "warm-A-lighthouse",
+      "server_seconds": 539.0806571450084,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 5.155911905691028,
+        "MiniMaxH3Pipeline._encode_local_media": 0.13797853188589215,
+        "MiniMaxH3Pipeline.diffuse": 507.23405814822763,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 21.65117713296786,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.19915009522810578,
+        "MiniMaxH3Pipeline.decode": 22.1036890540272,
+        "queue_wait_ms": 0.5759727209806442,
+        "stage_0_gen_ms": 537940.5007362366
+      },
+      "client_seconds": 540.7079999218695,
+      "per_step_seconds_rounded": [
+        63,
+        64,
+        63,
+        63,
+        63,
+        63,
+        64,
+        64
+      ],
+      "stable_step_mean_2_to_8_rounded": 63.42857142857143,
+      "peak_memory_mb_api": 24798.0,
+      "video_path": "/workspace/codex/h3-prob/logs/prepare-sequential-full8-20261216/requests/request-1/output.mp4",
+      "mp4_sha256": "37498f042956bb67448c3676137aa10180600d084d296a110984ac726324bd53"
+    },
+    {
+      "index": 2,
+      "case": "new-B-fox-dawn",
+      "server_seconds": 555.9632538920268,
+      "stage_durations": {
+        "MiniMaxH3Pipeline.encode_prompt": 17.911284421104938,
+        "MiniMaxH3Pipeline._encode_local_media": 0.22337121097370982,
+        "MiniMaxH3Pipeline.diffuse": 512.7822676161304,
+        "MiniMaxH3Pipeline.video_vae.decode_latent": 20.85534249106422,
+        "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.19641981041058898,
+        "MiniMaxH3Pipeline.decode": 21.304354428779334,
+        "queue_wait_ms": 1.1021350510418415,
+        "stage_0_gen_ms": 554806.2407970428
+      },
+      "client_seconds": 561.1251365477219,
+      "per_step_seconds_rounded": [
+        71,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63
+      ],
+      "stable_step_mean_2_to_8_rounded": 63.0,
+      "peak_memory_mb_api": 24798.0,
+      "video_path": "/workspace/codex/h3-prob/logs/prepare-sequential-full8-20261216/requests/request-2/output.mp4",
+      "mp4_sha256": "02482ef29fb61bb0a6867e0d80d7ba3519c1e102d6720e613346acae84c8ecd3"
+    }
+  ],
+  "same_eight_worker_pids": [
+    1719641,
+    1719642,
+    1719643,
+    1719644,
+    1719645,
+    1719646,
+    1719647,
+    1719648
+  ],
+  "native_calls_by_rank": {
+    "0": 1200,
+    "6": 1200,
+    "4": 1200,
+    "7": 1200,
+    "1": 1200,
+    "3": 1200,
+    "5": 1200,
+    "2": 1200
+  },
+  "preparation_calls_all_requests_all_ranks": 28800,
+  "all_actual_preparation_casts_verified": true,
+  "source_snapshots_verified": true,
+  "all_media_verified": true,
+  "residency_and_no_oom_or_retry_verified": true,
+  "cleanup": {
+    "eight_npus_idle": true,
+    "service_closed": true
+  },
+  "four_private_disk_cache_manifests_unchanged": true,
+  "cache_changes": {
+    "cann-cache": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "ascend-cache": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "query64-attention": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "linear-epilogue-cache": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  },
+  "limits": [
+    "Natural text encoder outputs are not replaced; this run measures practical sequential requests, not isolated candidate accuracy.",
+    "Existing disk caches retained; dawn fox previously executed, so third prompt is new within this process, not globally unseen.",
+    "One request in each role, no simultaneous matched feature-OFF baseline; cannot attribute all historical timing differences to preparation.",
+    "Per-step times are integer-second tqdm differences, not kernel times or newly synchronized measurements."
+  ]
+}

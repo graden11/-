@@ -1,3 +1,7 @@
+# v0.7-linear-prepare（2026-12-17，实验性预发布）
+
+在v0.6.1累计实现上加入Linear输出后处理融合与Attention输入准备；默认入口为`scripts/start-v07-sequential.sh`，两项均可显式关闭。MLP候选不采用，主Attention核不变。保留所有旧标签与下载附件。[范围、验收及限制](optimizations/linear-prepare-20261217/README.md)。
+
 # 版本演进
 
 ## v0.6.1-text-residency（2026-12-11，预发布）

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "actual_same_input_checks": 3600,
+  "complete_requests": 2,
+  "eight_rank_source_and_dispatch_verified": true,
+  "no_oom_or_allocator_retry": true,
+  "sequential_request_residency_verified": true,
+  "cleanup": {
+    "eight_npus_idle": true,
+    "service_closed": true
+  }
+}

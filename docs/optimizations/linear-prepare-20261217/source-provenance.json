@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "full8_changed_computation_sources_sha256": {
+    "compat/prob_linear.py": "cddfaf8fbfe494f5859229a030d66bab9abd381b27211a1ef383908c2b54bc1a",
+    "compat/native_attention/native_operator.py": "c7c0c12091cff9de2ddbd554957dcc544addd260e9460666e29aa936a8be9df3",
+    "compat/linear_epilogue/__init__.py": "f30a7576af1b4a42c49156c8ad6333eb55faf65c4fa0d7560be2f16bbda21185",
+    "compat/linear_epilogue/build.py": "9f21ca1c3ca5acdfb7aa4082ee0090179dfaf83aa5fbd9f9afa83ecccf49a95b",
+    "compat/linear_epilogue/queued.cpp": "77d35d1cc4568118aaefdcf527b0f06e8bdc905c515ac4758ef3bb4ad1283794",
+    "compat/linear_epilogue/runtime.py": "6e78389146194bcb9e2b2e6e887bd17c35be39e0d58cd3a1711a58029eb6f508"
+  },
+  "v07_launcher_same_as_full8_local_launcher_except_default_and_comment": true,
+  "main_legacy_entry_and_files_retained": true,
+  "local_full8_request_flags": {
+    "H3_PROB_LINEAR_EPILOGUE": "1",
+    "H3_PROB_ATTN_PREPARE_CORE": "1"
+  },
+  "not_full_package_byte_identity": "Old optional modulation A/B hooks and unused full-Norm prototype remain as in main; these are not part of the two new optimizations. They were not copied from local cleanup.",
+  "full_package_model_rerun": false
+}

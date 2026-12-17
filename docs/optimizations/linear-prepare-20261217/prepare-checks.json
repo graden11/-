@@ -1,0 +1,3999 @@
+{
+  "complete": true,
+  "checks": [
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 64.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:0",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:0",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:0",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:0",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:0",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:0",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:0",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:0",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 64.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 64.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:1",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:1",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:1",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:1",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:1",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:1",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:1",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:1",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:1",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:1",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:1",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:2",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:2",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:2",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:2",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:2",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:2",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:2",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:2",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:2",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:2",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:2",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:3",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:3",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:3",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:3",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:3",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:3",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:3",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:3",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:3",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:3",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:3",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 64.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:4",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:4",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:4",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:4",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:4",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:4",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:4",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:4",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:4",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:4",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:4",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 64.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:5",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:5",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:5",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:5",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:5",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:5",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:5",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:5",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:5",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:5",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:5",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 64.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:6",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:6",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:6",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:6",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:6",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:6",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:6",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:6",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:6",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:6",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:6",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "qk-strided-h1-l17-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        2176,
+        128,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h1-l17-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        1,
+        17,
+        128
+      ],
+      "stride": [
+        6528,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 256,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h2-l65-scale128.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        16640,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h2-l65-scale128.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        2,
+        65,
+        128
+      ],
+      "stride": [
+        49920,
+        128,
+        768,
+        1
+      ],
+      "storage_offset": 512,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 128.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h3-l369-scale1e-06",
+      "device": "npu:7",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        141696,
+        128,
+        384,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h3-l369-scale1e-06",
+      "device": "npu:7",
+      "shape": [
+        1,
+        3,
+        369,
+        128
+      ],
+      "stride": [
+        425088,
+        128,
+        1152,
+        1
+      ],
+      "storage_offset": 768,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l3873-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        3470208,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l3873-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        3873,
+        128
+      ],
+      "stride": [
+        10410624,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l4993-scale16.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        4473728,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l4993-scale16.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        4993,
+        128
+      ],
+      "stride": [
+        13421184,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 16.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l9440-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        8458240,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l9440-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        9440,
+        128
+      ],
+      "stride": [
+        25374720,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "qk-strided-h7-l37760-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        33832960,
+        128,
+        896,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "v-qkv-slice-h7-l37760-scale1.0",
+      "device": "npu:7",
+      "shape": [
+        1,
+        7,
+        37760,
+        128
+      ],
+      "stride": [
+        101498880,
+        128,
+        2688,
+        1
+      ],
+      "storage_offset": 1792,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "contiguous",
+      "device": "npu:7",
+      "shape": [
+        1,
+        2,
+        53,
+        128
+      ],
+      "stride": [
+        13568,
+        6784,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "broadcast-stride-zero",
+      "device": "npu:7",
+      "shape": [
+        1,
+        3,
+        71,
+        128
+      ],
+      "stride": [
+        9088,
+        0,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "zero-input",
+      "device": "npu:7",
+      "shape": [
+        1,
+        1,
+        31,
+        128
+      ],
+      "stride": [
+        3968,
+        3968,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nondefault-stream",
+      "device": "npu:7",
+      "shape": [
+        1,
+        2,
+        77,
+        128
+      ],
+      "stride": [
+        19712,
+        128,
+        256,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": true
+    },
+    {
+      "case": "fp32-fallback",
+      "device": "npu:7",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.float32",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "unaligned-contiguous-fallback",
+      "device": "npu:7",
+      "shape": [
+        1,
+        1,
+        19,
+        128
+      ],
+      "stride": [
+        2432,
+        2432,
+        128,
+        1
+      ],
+      "storage_offset": 1,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "nan-rejection",
+      "device": "npu:7",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "inf-rejection",
+      "device": "npu:7",
+      "same_rejection": "Native attention: non-finite input"
+    },
+    {
+      "case": "cpu-fallback",
+      "device": "cpu",
+      "shape": [
+        1,
+        2,
+        49,
+        128
+      ],
+      "stride": [
+        12544,
+        6272,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "autograd-fallback",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        33,
+        128
+      ],
+      "stride": [
+        4224,
+        4224,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": false,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 1.0,
+      "stream": false
+    },
+    {
+      "case": "all-finite-bf16-patterns",
+      "device": "npu:0",
+      "shape": [
+        1,
+        1,
+        512,
+        128
+      ],
+      "stride": [
+        65536,
+        65536,
+        128,
+        1
+      ],
+      "storage_offset": 0,
+      "dtype": "torch.bfloat16",
+      "runtime_cast_used": true,
+      "enabled_bits_equal": true,
+      "disabled_bits_equal": true,
+      "source_unchanged": true,
+      "divisor": 4.253529586511731e+37,
+      "stream": false
+    }
+  ],
+  "source_sha256": "c7c0c12091cff9de2ddbd554957dcc544addd260e9460666e29aa936a8be9df3",
+  "scope": "Actual integrated entry versus frozen original; first calls at unseen lengths, no full model performance claim."
+}

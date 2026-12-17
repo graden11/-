@@ -1,0 +1,380 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "case": "1x128->16",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "17x128->272",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "513x128->256",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 2
+    },
+    {
+      "case": "527x128->257",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "1025x128->384",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 3
+    },
+    {
+      "case": "3377x128->512",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 7
+    },
+    {
+      "case": "9792x128->2688",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 20
+    },
+    {
+      "case": "9792x5376->2688",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": false,
+      "bits_equal_off_on": false,
+      "original_complete_linear_repeat_bits_equal": false,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 20
+    },
+    {
+      "case": "9792x5376->3584",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": false,
+      "bits_equal_off_on": false,
+      "original_complete_linear_repeat_bits_equal": false,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 20
+    },
+    {
+      "case": "17x2688->5376",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": false,
+      "bits_equal_off_on": false,
+      "original_complete_linear_repeat_bits_equal": false,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "17x1792->5376",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "17x64->64",
+      "dtype": "torch.bfloat16",
+      "bias": true,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 0
+    },
+    {
+      "case": "17x64->64",
+      "dtype": "torch.float16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 0
+    },
+    {
+      "case": "17x64->64",
+      "dtype": "torch.float32",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 0
+    },
+    {
+      "case": "17x64->64",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": true,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 0
+    },
+    {
+      "case": "17x64->64",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": true,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "17x64->64",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "cpu",
+      "chunk_rows": 512,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 0
+    },
+    {
+      "case": "1025x64->257",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 1024,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 1
+    },
+    {
+      "case": "1025x64->257",
+      "dtype": "torch.bfloat16",
+      "bias": false,
+      "strided_input": false,
+      "grad_enabled": false,
+      "device": "npu",
+      "chunk_rows": 2048,
+      "bits_equal_before_off": true,
+      "bits_equal_off_on": true,
+      "original_complete_linear_repeat_bits_equal": true,
+      "every_fused_block_same_gemm_bits_equal": true,
+      "fused_blocks": 0
+    },
+    {
+      "case": "diagnostic-first-call",
+      "fused_blocks": 0,
+      "original_report_preserved": true
+    },
+    {
+      "case": "flags-1.0-32.0",
+      "stage_accept": [
+        true,
+        true,
+        true
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "flags-65504.0-1.0",
+      "stage_accept": [
+        false,
+        true,
+        true
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "flags--65504.0-1.0",
+      "stage_accept": [
+        false,
+        true,
+        true
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "flags-inf-1.0",
+      "stage_accept": [
+        false,
+        true,
+        true
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "flags-nan-1.0",
+      "stage_accept": [
+        false,
+        true,
+        true
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "flags-1.0-1.329227995784916e+36",
+      "stage_accept": [
+        true,
+        true,
+        true
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "flags-65472.0-1.329227995784916e+36",
+      "stage_accept": [
+        true,
+        true,
+        false
+      ],
+      "rejection_equal": true,
+      "product_and_guards_intact": true
+    },
+    {
+      "case": "nondefault-tail-16",
+      "bits_equal": true
+    },
+    {
+      "case": "nondefault-tail-240",
+      "bits_equal": true
+    },
+    {
+      "case": "nondefault-tail-256",
+      "bits_equal": true
+    },
+    {
+      "case": "nondefault-tail-272",
+      "bits_equal": true
+    },
+    {
+      "case": "nondefault-tail-8192",
+      "bits_equal": true
+    },
+    {
+      "case": "input-rejection-nan",
+      "both_rejected": true
+    },
+    {
+      "case": "input-rejection-inf",
+      "both_rejected": true
+    },
+    {
+      "case": "unsupported-metadata",
+      "fallback_predicates_passed": true
+    }
+  ],
+  "enqueue_calls": 91,
+  "scope": "Actual local integrated Linear, on/off and preserved before-source comparison; cold runtime cache, tails and guards."
+}

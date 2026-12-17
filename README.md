@@ -1,5 +1,23 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
+**当前版本 v0.7 预发布：Linear 后处理融合＋Attention 输入准备。**
+
+两项在新入口默认开启，MLP 候选不接入。8卡768P、5秒、完整8步连续验收：首次灯塔 **11分59.30秒**、热态灯塔 **8分59.08秒**、换提示词清晨红狐狸 **9分15.96秒**；服务启动 **4分54.10秒另计**。保留已有磁盘缓存，第三条不是历史未见长度，不代表全冷部署成绩。
+
+```bash
+cd /opt/h3-prob
+export H3_PROB_VENV_PATH=/opt/.venv-h3-prob
+export H3_RUN_DIR=/opt/h3-runs/v07-service-001
+bash scripts/start-v07-sequential.sh
+```
+
+`H3_PROB_LINEAR_EPILOGUE=0` 或 `H3_PROB_ATTN_PREPARE_CORE=0` 分别恢复原路径；所有数值保护和不支持输入的回退保留。Linear其他规格完整成片重复性仍有待隔离，请按支持边界使用。
+
+[v0.7实现、测量口径与限制](docs/optimizations/linear-prepare-20261217/README.md) · [三条完整八步报告](docs/optimizations/linear-prepare-20261217/sequential-full8.md) · [版本历史](docs/VERSION_HISTORY.md)。旧tag和Release保留；本版只更新累计部署代码、局部检查和文档，不上传视频或缓存。
+
+下文 v0.6.1 及更早数据和启动命令属于历史版本说明；首次安装仍按后文环境、源码补丁和API步骤操作，已有环境使用上方v0.7入口。
+
+
 **v0.6.1 预发布：文本模型阶段卸载、DiT 常驻与连续请求。** 在 v0.6 全部优化之上，新增连续请求入口；文本编码完成后仅卸载文本模型，DiT 与 VAE 解码器保持驻留，下一条请求自动恢复文本模型。[本次实现、测试及限制](docs/optimizations/text-residency-20261211/README.md) · [版本历史](docs/VERSION_HISTORY.md)。
 
 **优化总账：** [从55分钟完整请求到v0.6.1：有效优化与未采用实验](docs/optimizations/OPTIMIZATION_REVIEW_AFTER_55MIN_20261210.md)。汇总9组已接入优化和22项未采用或保留实验，补充模型驻留、连续请求、策略实验、正式代码完整八步验收与支持边界。
