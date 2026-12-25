@@ -62,13 +62,22 @@ def _record(status, **fields):
             stream.write(json.dumps(record) + '\n')
 
 
+def length_limit():
+    # Query64 input DMA strides are padded_length minus 16 or 128 blocks.
+    # Output uses the existing per-group copy above a 16-bit DMA stride.
+    if (os.environ.get('H3_PROB_LONG_ATTENTION') == '1'
+            and os.environ.get('H3_PROB_NATIVE_ROWMAX') == 'query64_split'):
+        return 65536
+    return 37760
+
+
 def _eligible(query, key, value, causal, metadata):
     if (causal or torch.is_grad_enabled() or query.device.type != 'npu' or torch.npu.get_soc_version() != 103
             or any(tensor.requires_grad or tensor.dtype != torch.bfloat16 or tensor.device != query.device
                    or tensor.ndim != 4 for tensor in (query, key, value))):
         return None
     if (query.shape[0] != 1 or key.shape[0] != 1 or value.shape[0] != 1
-            or not 128 <= query.shape[1] <= 37760 or not 512 <= key.shape[1] <= 37760
+            or not 128 <= query.shape[1] <= length_limit() or not 512 <= key.shape[1] <= length_limit()
             or key.shape[1] != value.shape[1] or not 1 <= query.shape[2] <= 8
             or query.shape[2] != key.shape[2] or key.shape[2] != value.shape[2]
             or any(tensor.shape[-1] != 128 for tensor in (query, key, value))

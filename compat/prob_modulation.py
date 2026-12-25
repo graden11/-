@@ -87,13 +87,6 @@ def _patch(module):
             x[rows].copy_((values + shift_f.index_select(0, indices[rows])).to(x.dtype))
         return x
 
-    directory = os.environ.get('H3_PROB_MODULATION_AB_DIR')
-    if directory:
-        from prob_operator_ab import sampled_pair
-
-        norm = sampled_pair(old_norm, norm, 'rms_norm_indexed_scale_shift', directory)
-        gate = sampled_pair(old_gate, gate, 'indexed_gate', directory)
-        combined = sampled_pair(old_combined, combined, 'indexed_gate_rms_norm_scale_shift', directory)
     module.rms_norm_indexed_scale_shift = norm
     module.indexed_gate = gate
     module.indexed_gate_rms_norm_scale_shift = combined

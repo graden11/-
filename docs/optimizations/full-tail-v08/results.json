@@ -1,0 +1,662 @@
+{
+  "full_audio_video": [
+    {
+      "startup_seconds": 346.15000811219215,
+      "requests": [
+        {
+          "client": 1274.5025809630752,
+          "server": 1274.1920109330676,
+          "sha256": "d3e4b9553d69525c7ebd77985f7e9f554e116952293bdd75274431f3ff8fb407",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 24798.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 24.1685131220147,
+            "MiniMaxH3Pipeline._encode_local_media": 1.499286798760295,
+            "MiniMaxH3Pipeline.diffuse": 505.1770204962231,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 72.14585845824331,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 666.3661433779635,
+            "MiniMaxH3Pipeline.decode": 738.7744103069417,
+            "queue_wait_ms": 2.486531622707844,
+            "stage_0_gen_ms": 1273127.7165412903
+          },
+          "request": "A1"
+        },
+        {
+          "client": 478.28745458321646,
+          "server": 478.01125438604504,
+          "sha256": "d3e4b9553d69525c7ebd77985f7e9f554e116952293bdd75274431f3ff8fb407",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 24798.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 5.047242232132703,
+            "MiniMaxH3Pipeline._encode_local_media": 0.22454915288835764,
+            "MiniMaxH3Pipeline.diffuse": 443.4949390059337,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 25.026022295001894,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.20150353386998177,
+            "MiniMaxH3Pipeline.decode": 25.493675609119236,
+            "queue_wait_ms": 1.2488160282373428,
+            "stage_0_gen_ms": 476753.2992362976
+          },
+          "request": "A2"
+        },
+        {
+          "client": 618.7350342660211,
+          "server": 618.4583253981546,
+          "sha256": "4e2e832f4cbeddb10ff8bb4e32251d6f1552bc673f522b9df16816b877dc3d81",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 25218.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 76.89583526924253,
+            "MiniMaxH3Pipeline._encode_local_media": 0.2189368768595159,
+            "MiniMaxH3Pipeline.diffuse": 507.91056493576616,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 26.708494656719267,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.2256965870037675,
+            "MiniMaxH3Pipeline.decode": 27.191718451678753,
+            "queue_wait_ms": 1.5170169062912464,
+            "stage_0_gen_ms": 617225.7359027863
+          },
+          "request": "B1"
+        }
+      ]
+    },
+    {
+      "startup_seconds": 350.1435596868396,
+      "requests": [
+        {
+          "client": 665.6257742661983,
+          "server": 665.3101344350725,
+          "sha256": "d3e4b9553d69525c7ebd77985f7e9f554e116952293bdd75274431f3ff8fb407",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 24798.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 25.56246976228431,
+            "MiniMaxH3Pipeline._encode_local_media": 1.1777596352621913,
+            "MiniMaxH3Pipeline.diffuse": 510.67684792215005,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 79.453558226116,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 43.72206507390365,
+            "MiniMaxH3Pipeline.decode": 123.43535019736737,
+            "queue_wait_ms": 1.0072551667690277,
+            "stage_0_gen_ms": 664378.3822059631
+          },
+          "cache": {
+            "cann": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "ascend": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "query64": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "tail-cache": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            }
+          },
+          "request": "A1"
+        },
+        {
+          "client": 483.8859670702368,
+          "server": 483.6067886617966,
+          "sha256": "d3e4b9553d69525c7ebd77985f7e9f554e116952293bdd75274431f3ff8fb407",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 24798.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 4.758744798135012,
+            "MiniMaxH3Pipeline._encode_local_media": 0.8259775009937584,
+            "MiniMaxH3Pipeline.diffuse": 445.12969306483865,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 26.29531422490254,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.22252370091155171,
+            "MiniMaxH3Pipeline.decode": 26.775854896288365,
+            "queue_wait_ms": 0.5862531252205372,
+            "stage_0_gen_ms": 482600.857257843
+          },
+          "cache": {
+            "cann": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "ascend": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "query64": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "tail-cache": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            }
+          },
+          "request": "A2"
+        },
+        {
+          "client": 505.23167109582573,
+          "server": 504.95646627573296,
+          "sha256": "4e2e832f4cbeddb10ff8bb4e32251d6f1552bc673f522b9df16816b877dc3d81",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 25218.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 18.375904269050807,
+            "MiniMaxH3Pipeline._encode_local_media": 0.6632542633451521,
+            "MiniMaxH3Pipeline.diffuse": 454.7156113642268,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 26.64872347516939,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.20395556325092912,
+            "MiniMaxH3Pipeline.decode": 27.112635487224907,
+            "queue_wait_ms": 1.8208087421953678,
+            "stage_0_gen_ms": 503671.7653274536
+          },
+          "cache": {
+            "cann": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "ascend": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "query64": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "tail-cache": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            }
+          },
+          "request": "B1"
+        },
+        {
+          "client": 487.38837670814246,
+          "server": 487.10238159727305,
+          "sha256": "4e2e832f4cbeddb10ff8bb4e32251d6f1552bc673f522b9df16816b877dc3d81",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 24798.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 3.9665436963550746,
+            "MiniMaxH3Pipeline._encode_local_media": 0.48689329996705055,
+            "MiniMaxH3Pipeline.diffuse": 450.89095343789086,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 26.848509806673974,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.2000138950534165,
+            "MiniMaxH3Pipeline.decode": 27.300544182769954,
+            "queue_wait_ms": 1.7024078406393528,
+            "stage_0_gen_ms": 485853.2750606537
+          },
+          "cache": {
+            "cann": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "ascend": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "query64": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "tail-cache": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            }
+          },
+          "request": "B2"
+        },
+        {
+          "client": 674.1575078819878,
+          "server": 673.8809975651093,
+          "sha256": "e4599056a0519a926910207f6a27c4ffcb81856ad13f492225dbe7092a4efd72",
+          "frames": 124,
+          "samples": 165600,
+          "streams": [
+            [
+              "video",
+              "h264"
+            ],
+            [
+              "audio",
+              "aac"
+            ]
+          ],
+          "peak_mb": 24798.0,
+          "stages": {
+            "MiniMaxH3Pipeline.encode_prompt": 100.88066691393033,
+            "MiniMaxH3Pipeline._encode_local_media": 1.3179680677130818,
+            "MiniMaxH3Pipeline.diffuse": 537.2671795766801,
+            "MiniMaxH3Pipeline.video_vae.decode_latent": 26.756385010667145,
+            "MiniMaxH3Pipeline.audio_vae.decode_latent": 0.19583468465134501,
+            "MiniMaxH3Pipeline.decode": 27.201845396775752,
+            "queue_wait_ms": 0.9423838928341866,
+            "stage_0_gen_ms": 672490.5924797058
+          },
+          "cache": {
+            "cann": {
+              ".o": 151,
+              ".json": 152,
+              ".so": 0
+            },
+            "ascend": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            },
+            "query64": {
+              ".o": 1,
+              ".json": 1,
+              ".so": 0
+            },
+            "tail-cache": {
+              ".o": 0,
+              ".json": 0,
+              ".so": 0
+            }
+          },
+          "request": "C1"
+        }
+      ]
+    }
+  ],
+  "video_only": {
+    "B_tail_off": [
+      {
+        "name": "first-A-lighthouse",
+        "rows": 37760,
+        "frames": 124,
+        "server": 666.9736721711233,
+        "denoise": 565.7523790779524,
+        "client": 670.7920335656963,
+        "peak_mb": 24798.0,
+        "allocated_mib": 24505.2138671875,
+        "sha": "3b2c980a9af7507c4278f5f527c0bc306b7b8b79d7c8dc90364efc50af71e6c8",
+        "latent": "7895b29a31ecd69aadec44b2f5839669cb759bc8f3a539e95f0608d160207c70",
+        "run": "v08-20261224-B-r1",
+        "compile_s": 0.0,
+        "init_s": 366.11541064688936,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "a8aa375542d96b89d6b8cb1671590d60c204366b7d16f7dfb1f5ba006f2040ac"
+      },
+      {
+        "name": "warm-A-lighthouse",
+        "rows": 37760,
+        "frames": 124,
+        "server": 545.6279327911325,
+        "denoise": 509.04244102118537,
+        "client": 550.7385072028264,
+        "peak_mb": 24798.0,
+        "allocated_mib": 24505.2138671875,
+        "sha": "3b2c980a9af7507c4278f5f527c0bc306b7b8b79d7c8dc90364efc50af71e6c8",
+        "latent": "7895b29a31ecd69aadec44b2f5839669cb759bc8f3a539e95f0608d160207c70",
+        "run": "v08-20261224-B-r1",
+        "compile_s": 0.0,
+        "init_s": 366.11541064688936,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "a8aa375542d96b89d6b8cb1671590d60c204366b7d16f7dfb1f5ba006f2040ac"
+      },
+      {
+        "name": "384p-124",
+        "rows": 9792,
+        "frames": 124,
+        "server": 350.77685835119337,
+        "denoise": 196.0014384551905,
+        "client": 355.86535673588514,
+        "peak_mb": 23654.0,
+        "allocated_mib": 23587.62548828125,
+        "sha": "467563f22e71ab0a5854f0572e12ece9ef237bd52735bd021a9218f8a4b50c18",
+        "latent": "824a294e1a5c84abf8ecc0bb800a016a596bae47ea407fdf78ab83a492981731",
+        "run": "v08-20261224-B-r1",
+        "compile_s": 37.11482610600069,
+        "init_s": 366.11541064688936,
+        "size": [
+          672,
+          384
+        ],
+        "form_hash": "ea92b4c1b053d22c74e6af14d3a3c5e743a82c99962a221dacb5dfad47f12f01"
+      },
+      {
+        "name": "512p-124",
+        "rows": 17024,
+        "frames": 124,
+        "server": 372.1240704152733,
+        "denoise": 232.8679669201374,
+        "client": 375.4374494953081,
+        "peak_mb": 23798.0,
+        "allocated_mib": 23551.18408203125,
+        "sha": "8d032f1348f2279e31dde98b41acea376937d46866cbc18c2c077722c8376630",
+        "latent": "5c0eb840a41ea368c2c0f0f98050f612a73aed51af7db5605b8cf4dcc946e3d2",
+        "run": "v08-20261224-B-r1",
+        "compile_s": 0.0,
+        "init_s": 366.11541064688936,
+        "size": [
+          896,
+          512
+        ],
+        "form_hash": "275af026a8ee23c47f849caead1a5e0f9dcbd50f0fb039b1d3f4d734c7396336"
+      },
+      {
+        "name": "768p-107-long-prompt",
+        "rows": 32704,
+        "frames": 107,
+        "server": 584.1746645001695,
+        "denoise": 505.2918796213344,
+        "client": 585.7417422649451,
+        "peak_mb": 24878.0,
+        "allocated_mib": 24451.71337890625,
+        "sha": "96fbbd91d89f4be3254a1bc5041a7459f97dabad1fe88098b0a525a1bdb0b510",
+        "latent": "ae5b551bf6f0e719e6649046eb24752c57cacd20fba8ed7097b1f53fdaff1f05",
+        "run": "v08-20261224-B-r1",
+        "compile_s": 33.16694642463699,
+        "init_s": 366.11541064688936,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "4aae0597726ac29d1fbd825d7703664e5c2cddd19bf7577340887d0d144533c0"
+      },
+      {
+        "name": "384p-107-new",
+        "rows": 8448,
+        "frames": 107,
+        "server": 615.7418490559794,
+        "denoise": 438.7606408447027,
+        "client": 620.838760393206,
+        "peak_mb": 23574.0,
+        "allocated_mib": 23448.6904296875,
+        "sha": "918fd9aaf86d3dc67d485f03b53442253f6d98fcd618b5772161d74386cceeb9",
+        "latent": "465a714f50554d5c4214b2dff7781052d66b93bd4c9677e4e1cfdb80b22dc93b",
+        "run": "v08-20261224-B-r2",
+        "compile_s": 32.420692664105445,
+        "init_s": 366.11305977776647,
+        "size": [
+          672,
+          384
+        ],
+        "form_hash": "10e47dc934d79544f4fdf6313aef794551df84193dfeff149bd6fa353fe36cd8"
+      },
+      {
+        "name": "768p-175",
+        "rows": 53056,
+        "frames": 175,
+        "server": 934.1744657238014,
+        "denoise": 823.8184883981012,
+        "client": 936.1895342231728,
+        "peak_mb": 25298.0,
+        "allocated_mib": 24666.64501953125,
+        "sha": "fd11423b43052cc3c33e9c1bc3304523fd37bd33e1be26c0c9896ef2a551091e",
+        "latent": "720bb112e869ad58a5a23090fceacfec3505bf911e295bc79c5471b8ddae6fed",
+        "run": "v08-20261224-B-r2",
+        "compile_s": 0.0,
+        "init_s": 366.11305977776647,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "5d21b0f831a54d49fbb73f3907bf2fe4d14cc05dcf953c3ab0ef6877a7693058"
+      }
+    ],
+    "D_tail_on": [
+      {
+        "name": "first-A-lighthouse",
+        "rows": 37760,
+        "frames": 124,
+        "server": 612.4974610297941,
+        "denoise": 509.18016113573685,
+        "client": 615.697342867963,
+        "peak_mb": 24798.0,
+        "allocated_mib": 24505.2138671875,
+        "sha": "3b2c980a9af7507c4278f5f527c0bc306b7b8b79d7c8dc90364efc50af71e6c8",
+        "latent": "7895b29a31ecd69aadec44b2f5839669cb759bc8f3a539e95f0608d160207c70",
+        "run": "v08-20261224-D-r1",
+        "compile_s": 0.0,
+        "init_s": 360.107869499363,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "a8aa375542d96b89d6b8cb1671590d60c204366b7d16f7dfb1f5ba006f2040ac"
+      },
+      {
+        "name": "warm-A-lighthouse",
+        "rows": 37760,
+        "frames": 124,
+        "server": 478.7124045500532,
+        "denoise": 443.9458550908603,
+        "client": 480.5405992572196,
+        "peak_mb": 24798.0,
+        "allocated_mib": 24505.2138671875,
+        "sha": "3b2c980a9af7507c4278f5f527c0bc306b7b8b79d7c8dc90364efc50af71e6c8",
+        "latent": "7895b29a31ecd69aadec44b2f5839669cb759bc8f3a539e95f0608d160207c70",
+        "run": "v08-20261224-D-r1",
+        "compile_s": 0.0,
+        "init_s": 360.107869499363,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "a8aa375542d96b89d6b8cb1671590d60c204366b7d16f7dfb1f5ba006f2040ac"
+      },
+      {
+        "name": "warm-repeat",
+        "rows": 37760,
+        "frames": 124,
+        "server": 478.7880164179951,
+        "denoise": 444.7948207510635,
+        "client": 480.5752565879375,
+        "peak_mb": 24798.0,
+        "allocated_mib": 24505.2138671875,
+        "sha": "3b2c980a9af7507c4278f5f527c0bc306b7b8b79d7c8dc90364efc50af71e6c8",
+        "latent": "7895b29a31ecd69aadec44b2f5839669cb759bc8f3a539e95f0608d160207c70",
+        "run": "v08-20261224-D-r1",
+        "compile_s": 0.0,
+        "init_s": 360.107869499363,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "a8aa375542d96b89d6b8cb1671590d60c204366b7d16f7dfb1f5ba006f2040ac"
+      },
+      {
+        "name": "384p-124",
+        "rows": 9792,
+        "frames": 124,
+        "server": 335.16388710262254,
+        "denoise": 179.62816210929304,
+        "client": 335.76067229686305,
+        "peak_mb": 23654.0,
+        "allocated_mib": 23587.62548828125,
+        "sha": "467563f22e71ab0a5854f0572e12ece9ef237bd52735bd021a9218f8a4b50c18",
+        "latent": "824a294e1a5c84abf8ecc0bb800a016a596bae47ea407fdf78ab83a492981731",
+        "run": "v08-20261224-D-r1",
+        "compile_s": 35.67524846922606,
+        "init_s": 360.107869499363,
+        "size": [
+          672,
+          384
+        ],
+        "form_hash": "ea92b4c1b053d22c74e6af14d3a3c5e743a82c99962a221dacb5dfad47f12f01"
+      },
+      {
+        "name": "512p-124",
+        "rows": 17024,
+        "frames": 124,
+        "server": 341.24107920285314,
+        "denoise": 199.12448343168944,
+        "client": 346.32251216704026,
+        "peak_mb": 23798.0,
+        "allocated_mib": 23552.005859375,
+        "sha": "8d032f1348f2279e31dde98b41acea376937d46866cbc18c2c077722c8376630",
+        "latent": "5c0eb840a41ea368c2c0f0f98050f612a73aed51af7db5605b8cf4dcc946e3d2",
+        "run": "v08-20261224-D-r1",
+        "compile_s": 0.0,
+        "init_s": 360.107869499363,
+        "size": [
+          896,
+          512
+        ],
+        "form_hash": "275af026a8ee23c47f849caead1a5e0f9dcbd50f0fb039b1d3f4d734c7396336"
+      },
+      {
+        "name": "768p-107-long-prompt",
+        "rows": 32704,
+        "frames": 107,
+        "server": 523.1583822742105,
+        "denoise": 444.94295814214274,
+        "client": 525.6675978843123,
+        "peak_mb": 24878.0,
+        "allocated_mib": 24451.71337890625,
+        "sha": "96fbbd91d89f4be3254a1bc5041a7459f97dabad1fe88098b0a525a1bdb0b510",
+        "latent": "ae5b551bf6f0e719e6649046eb24752c57cacd20fba8ed7097b1f53fdaff1f05",
+        "run": "v08-20261224-D-r1",
+        "compile_s": 33.614892651792616,
+        "init_s": 360.107869499363,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "4aae0597726ac29d1fbd825d7703664e5c2cddd19bf7577340887d0d144533c0"
+      },
+      {
+        "name": "384p-107-new",
+        "rows": 8448,
+        "frames": 107,
+        "server": 618.4057467528619,
+        "denoise": 438.9869393329136,
+        "client": 620.6710175769404,
+        "peak_mb": 23574.0,
+        "allocated_mib": 23448.6904296875,
+        "sha": "918fd9aaf86d3dc67d485f03b53442253f6d98fcd618b5772161d74386cceeb9",
+        "latent": "465a714f50554d5c4214b2dff7781052d66b93bd4c9677e4e1cfdb80b22dc93b",
+        "run": "v08-20261224-D-r2",
+        "compile_s": 31.861162276007235,
+        "init_s": 339.0989465569146,
+        "size": [
+          672,
+          384
+        ],
+        "form_hash": "10e47dc934d79544f4fdf6313aef794551df84193dfeff149bd6fa353fe36cd8"
+      },
+      {
+        "name": "768p-175",
+        "rows": 53056,
+        "frames": 175,
+        "server": 897.0290158460848,
+        "denoise": 786.1277618375607,
+        "client": 901.0995338950306,
+        "peak_mb": 25298.0,
+        "allocated_mib": 24666.64501953125,
+        "sha": "fd11423b43052cc3c33e9c1bc3304523fd37bd33e1be26c0c9896ef2a551091e",
+        "latent": "720bb112e869ad58a5a23090fceacfec3505bf911e295bc79c5471b8ddae6fed",
+        "run": "v08-20261224-D-r2",
+        "compile_s": 0.0,
+        "init_s": 339.0989465569146,
+        "size": [
+          1344,
+          768
+        ],
+        "form_hash": "5d21b0f831a54d49fbb73f3907bf2fe4d14cc05dcf953c3ab0ef6877a7693058"
+      }
+    ]
+  }
+}

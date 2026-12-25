@@ -48,13 +48,17 @@ def _scaled_half(tensor, target, label, *, maximum=None, checks=None):
     return (wide / divisor).to(torch.float16), divisor, maximum
 
 
-def _scaled_input_chunks(flat, target, checks):
+def _scaled_input_chunks(flat, target, checks, *, prepare_rows=None):
+    if prepare_rows is None:
+        prepare_rows = _INPUT_PREPARE_ROWS
+    if prepare_rows <= 0 or prepare_rows % _CHUNK_ROWS:
+        raise ValueError("Input preparation must preserve complete GEMM chunks")
     if _REUSE_FP32_INPUT:
-        for window_start in range(0, flat.shape[0], _INPUT_PREPARE_ROWS):
+        for window_start in range(0, flat.shape[0], prepare_rows):
             from bf16_expand.runtime import expand_or_float
             from prob_layout_io import enabled
 
-            wide = expand_or_float(flat[window_start:window_start + _INPUT_PREPARE_ROWS],
+            wide = expand_or_float(flat[window_start:window_start + prepare_rows],
                                    enabled=enabled('LINEAR_INPUT_CORE'), diagnostics=False)
             maxima = [wide[offset:offset + _CHUNK_ROWS].abs().max()
                       for offset in range(0, wide.shape[0], _CHUNK_ROWS)]
@@ -77,7 +81,7 @@ def _scaled_input_chunks(flat, target, checks):
         yield start, min(start + _CHUNK_ROWS, flat.shape[0]), values, divisor, maximum
 
 
-def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
+def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone", prepare_rows=None, transport=False):
     """FP16 matmul with conservative absolute-product bound and FP32 restore."""
     inner = weight.shape[-1]
     target = math.sqrt(8192.0 / inner)
@@ -94,7 +98,11 @@ def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
     checks = DeferredChecks(context) if check_enabled else None
     wh, ws, wmax = _scaled_half(weight, target, "weight", checks=checks)
     flat = x.reshape(-1, inner)
-    output = torch.empty((*x.shape[:-1], weight.shape[0]), device=x.device, dtype=x.dtype)
+    if transport and (bias is not None or not (attn_out or mlp_down) or checks is None
+                      or x.dtype != torch.bfloat16 or diagnostics):
+        raise ValueError("FP32 transport requires checked BF16 row projections")
+    output = torch.empty((*x.shape[:-1], weight.shape[0]), device=x.device,
+                         dtype=torch.float32 if transport else x.dtype)
     flat_output = output.reshape(-1, weight.shape[0])
     observed = {"pid": os.getpid(), "prefix": prefix, "input_shape": list(x.shape),
                 "weight_shape": list(weight.shape), "registered_weight_dtype": str(weight.dtype),
@@ -103,7 +111,7 @@ def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
                 "input_absmax": 0.0, "input_divisors": [], "half_output_absmax": 0.0,
                 "restored_output_absmax": 0.0, "checks_enabled": check_enabled,
                 "chunk_rows": _CHUNK_ROWS, "reuse_fp32_input": _REUSE_FP32_INPUT,
-                "input_prepare_rows": _INPUT_PREPARE_ROWS if _REUSE_FP32_INPUT else None}
+                "input_prepare_rows": (prepare_rows or _INPUT_PREPARE_ROWS) if _REUSE_FP32_INPUT else None}
     report = diagnostics and prefix not in _REPORTED
     half_maxima = []
     restored_maxima = []
@@ -116,11 +124,14 @@ def scaled_fp16_linear(x, weight, bias=None, *, prefix="standalone"):
             and checks is not None and not report and flat.shape[0] > 0
             and x.device.type == 'npu' and not torch.is_grad_enabled()
             and torch.npu.get_soc_version() == 103):
-        from linear_epilogue import runtime as fused
+        if transport:
+            from tail_pipeline import epilogue as fused
+        else:
+            from linear_epilogue import runtime as fused
 
         fused_flags = torch.empty(((flat.shape[0] + _CHUNK_ROWS - 1) // _CHUNK_ROWS, 32, 3, 16),
                                   dtype=torch.int16, device=x.device)
-    for start, end, xh, xs, xmax in _scaled_input_chunks(flat, target, checks):
+    for start, end, xh, xs, xmax in _scaled_input_chunks(flat, target, checks, prepare_rows=prepare_rows):
         half_output = _ORIGINAL_LINEAR(xh, wh)
         destination = flat_output[start:end]
         factor = xs * ws

@@ -68,6 +68,9 @@ class Kernel:
                     subprocess.run([sys.executable, str(Path(__file__).with_name('build.py')),
                                     '--mode', mode, '--tile', str(tile)], cwd=directory,
                                    stdout=log, stderr=subprocess.STDOUT, timeout=240, check=True)
+        self._register(path)
+
+    def _register(self, path):
         metadata = json.loads(path.read_text())
         blob = path.with_suffix('.o').read_bytes()
         self.binary = ctypes.create_string_buffer(blob)
@@ -80,8 +83,12 @@ class Kernel:
         self.handle = ctypes.c_void_p()
         descriptor = Binary(0x43554245, 0, ctypes.cast(self.binary, ctypes.c_void_p), len(blob))
         self.check(self.lib.rtDevBinaryRegister, ctypes.byref(descriptor), ctypes.byref(self.handle))
-        self.check(self.lib.rtFunctionRegister, self.handle, ctypes.cast(self.stub, ctypes.c_void_p),
-                   metadata['kernelName'].encode(), ctypes.cast(self.stub, ctypes.c_void_p), 0)
+        try:
+            self.check(self.lib.rtFunctionRegister, self.handle, ctypes.cast(self.stub, ctypes.c_void_p),
+                       metadata['kernelName'].encode(), ctypes.cast(self.stub, ctypes.c_void_p), 0)
+        except BaseException:
+            self.check(self.lib.rtDevBinaryUnRegister, self.handle)
+            raise
         self.closed = False
 
     @staticmethod

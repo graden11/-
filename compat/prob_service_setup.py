@@ -5,7 +5,11 @@ install()
 
 # torch 2.10's generic allocator API does not dispatch to torch-npu post4.
 # Route cache release through the registered NPU API in this NPU-only venv.
+import os
 import torch
+
+if os.environ.get('H3_PROB_DETERMINISTIC') == '1':
+    torch.use_deterministic_algorithms(True)
 
 if hasattr(torch, "npu"):
     torch.accelerator.empty_cache = torch.npu.empty_cache
@@ -43,8 +47,6 @@ def _prob_nan_to_num(x, nan=0.0, posinf=None, neginf=None):
 torch.Tensor.nan_to_num = _prob_nan_to_num
 
 # Separate opt-in from attention. Registered parameters and H3 interfaces stay BF16.
-import os
-
 from prob_layout_paths import install as install_layout_paths
 
 install_layout_paths()
@@ -99,3 +101,8 @@ if os.environ.get("H3_PROB_RUNTIME_ROPE", "0") == "1":
 if os.environ.get("H3_PROB_CANN_CACHE_DIR"):
     torch_npu.npu.set_option({"ACL_OP_COMPILER_CACHE_MODE": "enable",
                               "ACL_OP_COMPILER_CACHE_DIR": os.environ["H3_PROB_CANN_CACHE_DIR"]})
+
+if os.environ.get('H3_PROB_TAIL_PIPELINE', '0') != '0' or os.environ.get('H3_PROB_V08') == '1':
+    from prob_tail_pipeline import install as install_tail_pipeline
+
+    install_tail_pipeline()

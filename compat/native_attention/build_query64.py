@@ -10,7 +10,7 @@ WIDTH = 128
 
 
 def configuration(heads, queries, keys, valid_keys):
-    if not (1 <= heads <= 8 and 1 <= queries <= 37760 and 1 <= keys <= 37760 and 0 <= valid_keys <= keys):
+    if not (1 <= heads <= 8 and 1 <= queries <= 65536 and 1 <= keys <= 65536 and 0 <= valid_keys <= keys):
         raise ValueError('Unsupported specialization')
     query_padded = (queries + QUERY_TILE - 1) // QUERY_TILE * QUERY_TILE
     key_padded = (keys + KEY_TILE - 1) // KEY_TILE * KEY_TILE

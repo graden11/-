@@ -1,6 +1,23 @@
 # MiniMax-H3：Ascend910ProB 部署、适配与使用说明
 
-**当前版本 v0.7 预发布：Linear 后处理融合＋Attention 输入准备。**
+## v0.8 RC1 · 八卡完整归约与尾部融合
+
+在 8×Ascend910ProB（SoC103）上，MiniMax-H3 FL2VA 的 1344×768、124 帧、8 步完整音视频请求，热态灯塔两轮分别为 **478.29 秒和 483.89 秒**。计时从客户端提交至下载完成，服务启动另计。首次请求和新长度可能需要现场编译。两轮首次灯塔分别为 1274.50 秒和 665.63 秒。
+
+已有 v0.7 部署环境可沿用框架补丁及虚拟环境。以下命令复现验收开关。每次启动使用新的绝对记录目录，连续请求共用同一服务。
+
+```bash
+cd /opt/h3-prob
+export H3_PROB_VENV_PATH=/opt/.venv-h3-prob
+export H3_RUN_DIR="/opt/h3-runs/v08-$(date +%Y%m%d-%H%M%S)"
+H3_PROB_DETERMINISTIC=1 H3_PROB_LONG_ATTENTION=1 bash scripts/start-v08-sequential.sh
+```
+
+新入口默认开启尾部优化，保留两次完整 FP32 求和。设置 `H3_PROB_V08=0` 可回退到原尾部。确定性和长序列开关相互独立，默认均关闭。仅在启用确定性的条件下验证了逐字节重复性。运行期间保留 `runtime/` 下的缓存，切换机器或重建容器时需重新检查缓存是否可用。
+
+[v0.8 开关、验证范围及分阶段实测](docs/optimizations/full-tail-v08/README.md) · [结构化数据](docs/optimizations/full-tail-v08/results.json) · [版本历史](docs/VERSION_HISTORY.md)
+
+## v0.7 历史版本 · Linear 后处理融合与 Attention 输入准备
 
 两项在新入口默认开启，MLP 候选不接入。8卡768P、5秒、完整8步连续验收：首次灯塔 **11分59.30秒**、热态灯塔 **8分59.08秒**、换提示词清晨红狐狸 **9分15.96秒**；服务启动 **4分54.10秒另计**。保留已有磁盘缓存，第三条不是历史未见长度，不代表全冷部署成绩。
 

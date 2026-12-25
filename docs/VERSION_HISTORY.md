@@ -1,3 +1,7 @@
+# v0.8-full-tail-rc1（2026-12-25 UTC，候选预发布）
+
+新增 `scripts/start-v08-sequential.sh`。八卡尾部保留两次完整 FP32 求和，融合通信缓冲区写回、门控和 SwiGLU，并扩大尾部输入准备窗口。提供独立的确定性和长序列开关。完整音视频的热态灯塔两轮分别为 478.29 秒、483.89 秒，首次和新长度仍会受编译影响。[实现、缓存和验收记录](optimizations/full-tail-v08/README.md)。
+
 # v0.7-linear-prepare（2026-12-17，实验性预发布）
 
 在v0.6.1累计实现上加入Linear输出后处理融合与Attention输入准备；默认入口为`scripts/start-v07-sequential.sh`，两项均可显式关闭。MLP候选不采用，主Attention核不变。保留所有旧标签与下载附件。[范围、验收及限制](optimizations/linear-prepare-20261217/README.md)。

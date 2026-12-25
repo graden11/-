@@ -16,7 +16,7 @@ from . import native_operator
 
 
 BUILDERS = {
-    'query64_split': ('build_query64.py', '3a56fac795'),
+    'query64_split': ('build_query64.py', '42b8376b76'),
     'row_native_transpose_tree_offsets': ('build_rowmax.py', '8b7f0ef6a1'),
     'postmax_vector_broadcast': ('build_optimized.py', '20eb7482c6'),
 }
@@ -51,6 +51,14 @@ class NativeAttention(native_operator.NativeAttention):
         cache = directory / 'build'
         cache.mkdir(parents=True, exist_ok=True)
         metadata_path = cache / 'kernel_meta' / (self.config['name'] + '.json')
+        # Revision 42b8376b76 changes only the accepted dimensions. Existing
+        # short-shape binaries still have the same instructions and ABI.
+        if variant == 'query64_split' and revision == '42b8376b76' and max(queries, keys) <= 37760:
+            previous = self.config['name'].removesuffix(revision) + '3a56fac795'
+            old_path = metadata_path.with_name(previous + '.json')
+            if not metadata_path.exists() and old_path.is_file() and old_path.with_suffix('.o').is_file():
+                self.config['name'] = previous
+                metadata_path = old_path
         self.preparation['metadata_present_before_lock'] = metadata_path.exists()
         began = time.perf_counter()
         with (cache / (self.config['name'] + '.lock')).open('a') as lock:
